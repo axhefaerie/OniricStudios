@@ -88,8 +88,7 @@ public class GameManager : MonoBehaviour
     public void UnlockCustomer(CustomerType type)
     {
         if (type == null) return;
-        if (!unlockedCustomers.Contains(type.customerName))
-            unlockedCustomers.Add(type.customerName);
+        if (!unlockedCustomers.Contains(type.customerName)) { unlockedCustomers.Add(type.customerName); }
     }
 
     public bool IsSpecialCustomer(CustomerType type)
@@ -98,5 +97,42 @@ public class GameManager : MonoBehaviour
         return type != null && type.isSpecial;
     }
 
+    // Se resetea todo todo del gameaManager
+    public void ResetRun()
+    {
+        // Cliente
+        customerType = null;
+        customerSprite = null;
+        requestedRecipe = null;
+        requestedFlower = null;
+        recipeText = "";
+        orderText = "";
+        hasCustomer = false;
+
+        // Temporizador
+        remainingTime = maxTime;
+        timerRunning = false;
+        customerTimedOut = false;
+
+        // Plato
+        plateIngredients.Clear();
+        bakedRecipe = null;
+        isBaked = false;
+        bakedSprite = null;
+        isBurnt = false;
+
+        // Contadores
+        normalCount = 0;
+        nextNormalsTarget = 0;
+        totalStarsEarned = 0;
+        totalStarsPossible = 0;
+        specialCustomersServed = 0;
+        totalSpecialCustomers = 0;
+
+        // Resultado
+        gameResult = "";
+        finalStars = 0;
+        maxStars = 0;
+    }
 }
 

@@ -77,4 +77,12 @@ public class ClientBlink : MonoBehaviour
         closedSprite = closed;
         if (spriteRenderer != null && open != null && !paused) {spriteRenderer.sprite = open; }
     }
+
+    // Método que se llama desde el Customer Component cuando se cambia de vuelta del sprite de comer
+    public void ForceOpen()
+    {
+        isBlinking = false;
+        if (spriteRenderer != null && openSprite != null){ spriteRenderer.sprite = openSprite; }
+        nextBlinkTime = Time.time + Random.Range(minInterval, maxInterval);
+    }
 }

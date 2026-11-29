@@ -23,12 +23,7 @@ public class ResultsScreen : MonoBehaviour
     public void RestartGame()
     {
         // Reiniciar el estado de la partida
-        GameManager.Instance.totalStarsEarned = 0;
-        GameManager.Instance.totalStarsPossible = 0;
-        GameManager.Instance.specialCustomersServed = 0;
-        GameManager.Instance.hasCustomer = false;
-        GameManager.Instance.remainingTime = GameManager.Instance.maxTime;
-
+        GameManager.Instance.ResetRun();
         SceneManager.LoadScene("TitleScreen");   // vuelves al inicio
     }
 }

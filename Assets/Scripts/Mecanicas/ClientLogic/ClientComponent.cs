@@ -9,12 +9,12 @@ public class ClientComponent : MonoBehaviour
     public SpriteRenderer sr;
     private Sprite normalSprite;
     private ClientBlink blink;
+    private SpriteShake shake;
 
     private void Awake()
     {
-       // sr = GetComponent<SpriteRenderer>();
-        if (sr != null) { normalSprite = sr.sprite; }
         blink = GetComponent<ClientBlink>();
+        shake = GetComponent<SpriteShake>();
     }
 
     private void Start()
@@ -56,26 +56,34 @@ public class ClientComponent : MonoBehaviour
 
     public void SetEating(bool eating)
     {
-        if (sr == null) {return; }
+        if (sr == null) { return; }
 
         var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
-        if (type == null) {return; }
+        if (type == null) { return; }
 
         if (eating && type.eatSprite != null)
         {
-            if (blink != null) {blink.SetPaused(true); }
-            sr.sprite = type.eatSprite;
+            // Se para el pestañeo para que no haya cambios a ese sprite
+            if (blink != null) { blink.SetPaused(true); }
+            sr.sprite = type.eatSprite; // Se cambia al sprite compiendo
+            if (shake != null) { shake.Shake(); }
         }
         else
         {
-            if (normalSprite != null) { sr.sprite = normalSprite; }
-            if (blink != null) {blink.SetPaused(false); }
+            if (blink != null)  // Si blink está asignado
+            {
+                // Se reactiva el blink
+                blink.SetPaused(false);
+                // Se llama a este metodo para que se active directamente y se sobreponga
+                blink.ForceOpen();
+            }
+            else if (type.sprite != null)
+            {
+                sr.sprite = type.sprite;    // Se pone el sprite normal
+            }
+            // Se aplica la vibración
+            if (shake != null) { shake.Shake(); }
         }
-    }
-
-    public void SetNormalSprite(Sprite s)
-    {
-        if (s != null) normalSprite = s;
     }
 }
 

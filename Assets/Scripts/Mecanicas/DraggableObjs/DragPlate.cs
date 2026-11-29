@@ -30,7 +30,7 @@ public class DragPlate : Draggable
             {
                 if (plate != null)
                 {
-                    bool delivered = plate.Delivery(client); plate.Delivery(client);
+                    bool delivered = plate.Delivery(client); 
                     if (!delivered) { ReturnToOrigin(); }
                 }
 

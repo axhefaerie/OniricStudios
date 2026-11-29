@@ -2017,6 +2017,7 @@ MonoBehaviour:
   burntSprite: {fileID: -4874306897608974326, guid: b0938466a5bc9534b8254acc020bc1bf, type: 3}
   ingredients: []
   counterPoint: {fileID: 2126555185}
+  counterScale: 0.65
   eatingDuration: 2
 --- !u!212 &476761010
 SpriteRenderer:
@@ -13889,7 +13890,7 @@ Transform:
   m_GameObject: {fileID: 2126555184}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.41, y: 0.61, z: 2.5203414}
+  m_LocalPosition: {x: -1.64, y: 0.97, z: 2.5203414}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

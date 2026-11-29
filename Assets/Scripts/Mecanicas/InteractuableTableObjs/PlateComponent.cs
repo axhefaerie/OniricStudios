@@ -24,13 +24,12 @@ public class PlateComponent : MonoBehaviour
 
     private Vector3 plateHomePos;
     public Transform counterPoint;      // punto de la encimera donde se queda el plato
+    public float counterScale = 0.65f;
     public float eatingDuration = 2f;
 
     private bool hasBeenBaked = false;//para saber si un plato ha sido cocinado ya
-    public bool HasBeenBaked
-    {
-        get { return hasBeenBaked; }
-    }
+    public bool HasBeenBaked => hasBeenBaked;
+
     private bool isBeingDelivered = false;
     public bool IsBeingDelivered => isBeingDelivered;
 
@@ -127,7 +126,6 @@ public class PlateComponent : MonoBehaviour
         {
             hasBeenBaked = true;
             GameManager.Instance.isBurnt = false;
-            Debug.Log("No se puede hornear: ingredientes no forman una receta");
 
             // Borrar ingredientes y mostrar el sprite "pocho"
             for (int i = ingredientParent.childCount - 1; i >= 0; i--)
@@ -311,6 +309,7 @@ public class PlateComponent : MonoBehaviour
         // Se limpia el plato después de que se lo coma
         ClearPlateAndGameManager();
         transform.position = plateHomePos;
+        transform.localScale = Vector3.one;
         ShowPlateSprite();  // Se vuelve a mostrar el plato en suposición original (vacio)
 
         var col = GetComponent<Collider2D>();
