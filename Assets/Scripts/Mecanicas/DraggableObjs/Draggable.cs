@@ -18,7 +18,7 @@ public abstract class Draggable : MonoBehaviour
 
     // MÉTODOS
     // Se ejecuta cuando se pulsa el botón del ratón (mantener)
-    private void OnMouseDown()
+    protected virtual void OnMouseDown()
     {
         isDragging = true;          // El bool se passa a true, para indicar que está siendo arrastrado
         offset = transform.position - GetMouseWorldPos();    // Se calcula el desplazamietno inicial
@@ -59,5 +59,34 @@ public abstract class Draggable : MonoBehaviour
         Vector3 mouse = Input.mousePosition;        // Coge la posicón del ratón
         mouse.z = transform.position.z - camera.transform.position.z;       // Se calcula la posición
         return camera.ScreenToWorldPoint(mouse);        // Se devuelve la posición en base a la cámara
+    }
+
+    protected Vector3 GetMouseWorldPosAtZ(float z)
+    {
+        Vector3 mouse = Input.mousePosition;
+        mouse.z = z - camera.transform.position.z;
+        Vector3 world = camera.ScreenToWorldPoint(mouse);
+        world.z = z;
+        return world;
+    }
+
+    public void StartDrag()
+    {
+        if (isDragging) return;
+        isDragging = true;
+        offset = transform.position - GetMouseWorldPos();
+    }
+
+    public void DragToMouse()
+    {
+        if (isDragging) transform.position = GetMouseWorldPos() + offset;
+    }
+
+    public void EndDrag()
+    {
+        if (!isDragging) return;
+        isDragging = false;
+        OnDrop();
+        GetComponent<TrayComponent>()?.RestoreSortingOrder();
     }
 }

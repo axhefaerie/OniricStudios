@@ -3,10 +3,7 @@ using UnityEngine.EventSystems;
 
 public class SFXComponent : MonoBehaviour, IPointerClickHandler
 {
-    [Header("Configuración del sonido")]
     [SerializeField] private string sfxSound;
-
-    [Header("Reproducción automática")]
     [SerializeField] private bool playOnClick = false;
 
     // Reproduce el efecto de sonido

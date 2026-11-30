@@ -34,12 +34,11 @@ public class RecipeRandomizer : MonoBehaviour
 
     private void Start()
     {
-        if (customerType != null && clientName != null)
-            clientName.text = customerType.customerName;
+        if (customerType != null && clientName != null) { clientName.text = customerType.customerName; }
 
-        if (GameManager.Instance != null &&
-        GameManager.Instance.requestedRecipe != null &&
-        GameManager.Instance.requestedFlower != null)
+        if (requestedRecipe != null) { DisplayOrder(); return; }
+
+        if (GameManager.Instance != null && GameManager.Instance.requestedRecipe != null )
         {
             // Carga los datos del pedido entre escenas para que no se pierdan
             requestedRecipe = GameManager.Instance.requestedRecipe;
@@ -103,11 +102,9 @@ public class RecipeRandomizer : MonoBehaviour
         if (orderCompleted) return false;
 
         bool correctRecipe = deliveredRecipe.name == requestedRecipe.name;
-        bool correctFlower;
 
         // Se comprueba si hay flor (hay clientes que no tienen flor atribuida)
-        if (requestedFlower == null) { correctFlower = deliveredFlower == null; }
-        else { correctFlower = deliveredFlower != null && deliveredFlower.name == requestedFlower.name; }
+        bool correctFlower = (requestedFlower == null) ? deliveredFlower == null : (deliveredFlower != null && deliveredFlower == requestedFlower);
 
         // Si es correcto, se marca como true pero no el cliente no dice nada de momento
         if (correctRecipe && correctFlower)

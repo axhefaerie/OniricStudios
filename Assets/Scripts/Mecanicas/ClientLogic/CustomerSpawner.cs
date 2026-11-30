@@ -12,47 +12,66 @@ public class CustomerSpawner : MonoBehaviour
     public GameObject customerPrefab;       // client
     public Transform spawnPoint;            // punto de spawn del cliente
 
+    // Lista de los clientes posibles
     public List<CustomerType> normalCustomers;     // los normales disponibles
     public List<CustomerType> specialCustomers;    // los especiales disponibles
 
+    // Clientes normales min y max para cliente especial
     public int minNormals = 2;    // mínimo de normales antes de un especial
     public int maxNormals = 4;    // máximo
 
-    public float spawnDelay = 0.5f;
-    public TextMeshProUGUI recipeText; //configurar dialogos y esas cosas(?
-
+    // Temporizador
     public Slider timerBar;
     public float maxTime = 120f;        // 2 min
 
+    // Gestión de cliente actual y cambio de cliente
     private GameObject currentCustomer;     // Cliente actual 
     private bool changingCustomer = false;
     private bool spawning = false;      // Guarda si está cambiandose el cliente para uqe no se instancien varios a alvez
+    public float spawnDelay = 0.5f;
+    public TextMeshProUGUI recipeText; //configurar dialogos y esas cosas(?
 
+    // Gestión de fallos
     public int maxWrongDeliveries = 3;   // intentos máximos fallidos
     private int wrongDeliveries = 0;     // fallos acumulados del cliente actual
 
+    // Tiempo de comida
     public float eatingDuration = 2f;       // El tiempo que tarda en comer
 
+    // Variables de animación de entrada
+    public float silhouetteFadeIn = 0.8f;   // silueta de 0 a negro
+    public float fadeDuration = 1.2f;   // cuánto tarda en subir la opacidad
+    public float bellLeadIn = 0.35f;     // pausa entre la campanita y la animación
+    public string bellSound = "campanita";      // sonido de campana
+    private bool spawnAnimating = false;
+
+    // Variables de animación de salida
+    // Variables de animación de salida
+    public float exitHoldBefore = 0.1f;      // espera antes de empezar a irse
+    public float exitFadeDuration = 1.2f;    // sprite real a negro
+    public float exitSilhouetteFadeOut = 0.8f; // negro a transparente
+    public string bellSound2 = "campanita2"; // suena al desaparecer del todo
+    public float nextCustomerDelay = 0.6f;  // espera antes del siguiente
+
+    // Variable de lectura
     public bool IsChangingCustomer => changingCustomer;
+
     private void Start()
     {
-        if (GameManager.Instance.nextNormalsTarget <= 0)
-            GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1);
+        if (GameManager.Instance.nextNormalsTarget <= 0) { GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); }
 
         GameManager.Instance.totalSpecialCustomers = specialCustomers.Count;    // Se cuenta la cantidad de especiales que hay en el juego
 
-        if (GameManager.Instance != null && GameManager.Instance.hasCustomer)
-            SpawnSavedCustomer();
-        else
-            SpawnCustomer();
+        // Si se tiene ya previamente un cliente se muestra ese, sino se saca uno nuevo
+        if (GameManager.Instance != null && GameManager.Instance.hasCustomer) { SpawnSavedCustomer(); }
+        else { SpawnCustomer(); }
     }
 
     // Restaura el cliente que estaba previamente esperando
     // Restaura el cliente que ya estaba esperando al volver a la escena
     private void SpawnSavedCustomer()
     {
-        if (currentCustomer != null)
-            Destroy(currentCustomer);
+        if (currentCustomer != null) { Destroy(currentCustomer); }
 
         CustomerType type = GameManager.Instance.customerType;
         Vector3 pos = type != null ? type.spawnPosition : spawnPoint.position;
@@ -62,6 +81,7 @@ public class CustomerSpawner : MonoBehaviour
         // Restaurar el tipo de cliente guardado
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
         randomizer.customerType = GameManager.Instance.customerType;
+        randomizer.requestedFlower = GameManager.Instance.requestedFlower;
 
         // Restaurar el sprite guardado
         currentCustomer.GetComponent<SpriteRenderer>().sprite = GameManager.Instance.customerSprite;
@@ -79,12 +99,16 @@ public class CustomerSpawner : MonoBehaviour
     public void SpawnCustomer()
     {
         if (spawning) return;
+        if (spawnAnimating) return;
         spawning = true;
 
         wrongDeliveries = 0;
        
         if (currentCustomer != null)
+        {
             Destroy(currentCustomer);
+            currentCustomer = null;
+        }
 
         CustomerType type = PickCustomerType();
         if (type == null)
@@ -97,11 +121,17 @@ public class CustomerSpawner : MonoBehaviour
         currentCustomer = Instantiate(customerPrefab, pos, Quaternion.identity);
 
         // Sprite desde el CustomerType
-        currentCustomer.GetComponent<SpriteRenderer>().sprite = type.sprite;
+        var sr = currentCustomer.GetComponent<SpriteRenderer>();
+        sr.sprite = type.sprite;
 
         // Asignar el tipo ANTES de generar la receta
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
         randomizer.customerType = type;
+
+        // Se oculta el globo
+        if (randomizer.balloon != null) { randomizer.balloon.SetActive(false); }
+        if (recipeText != null) { recipeText.gameObject.SetActive(false); }
+
         randomizer.GenerateRandomRecipe();
 
         // Guardar estado para el cambio de escena
@@ -118,6 +148,8 @@ public class CustomerSpawner : MonoBehaviour
 
         changingCustomer = false;
         spawning = false;
+
+        StartCoroutine(SpawnAnimation(currentCustomer, sr, type.sprite));
     }
 
     // Decide si toca normal o especial (2-4 normales → 1 especial)
@@ -291,16 +323,19 @@ public class CustomerSpawner : MonoBehaviour
         SceneManager.LoadScene("VictoryDefeat");
     }
 
+    // Se espera 2 segundos antes de irse
     private IEnumerator CustomerLeavesAfterDelay()
     {
         GameObject customer = currentCustomer;
+        if (customer == null) yield break;
+        var sr = customer.GetComponent<SpriteRenderer>();
+
         yield return new WaitForSeconds(2f);
-
-        Destroy(customer);
-
-        SpawnCustomer();
+        if (customer == null) yield break;
+        yield return StartCoroutine(DespawnAnimation(customer, sr));
     }
 
+    // Al cambi
     private IEnumerator ChangeCustomerAfterDelay(RecipeRandomizer randomizer)
     {
         GameObject customer = currentCustomer;
@@ -327,11 +362,161 @@ public class CustomerSpawner : MonoBehaviour
             randomizer.ShowCorrectOrder();
         }
 
+
         // Esperar otros dos segundo para queaparezca el siguiente
         yield return new WaitForSeconds(2f);
 
+        var sr = customer.GetComponent<SpriteRenderer>();
+        yield return StartCoroutine(DespawnAnimation(customer, sr));
+    }
+
+    private IEnumerator SpawnAnimation(GameObject customer, SpriteRenderer sr, Sprite finalSprite)
+    {
+        if (sr == null) yield break;
+
+        spawnAnimating = true;
+
+        var randomizer = customer.GetComponent<RecipeRandomizer>();
+        var blink = customer.GetComponent<ClientBlink>();
+
+        // Estado inicial forzado en el mismo frame
+        sr.sprite = finalSprite;
+        sr.color = new Color(0f, 0f, 0f, 0f);
+        // El globo fuera desde el primer frame
+        if (randomizer != null && randomizer.balloon != null) { randomizer.balloon.SetActive(false); }
+        if (recipeText != null) { recipeText.gameObject.SetActive(false); }
+        if (blink != null) blink.SetPaused(true);
+
+        // Campanita
+        if (AudioManager.Instance != null && !string.IsNullOrEmpty(bellSound)) { AudioManager.Instance.PlaySfx(bellSound); }
+
+        yield return null;
+
+        // Primero aparece la silueta negra
+        sr.sprite = finalSprite;
+        sr.color = new Color(0f, 0f, 0f, 0f);
+
+        float t = 0f;
+        while (t < silhouetteFadeIn)
+        {
+            t += Time.deltaTime;
+            float p = Mathf.Clamp01(t / silhouetteFadeIn);
+            sr.color = new Color(0f, 0f, 0f, p);   // negro, pero cada vez más opaco
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+        sr.color = Color.black;   // silueta negra completa
+
+        // Pausa
+        float wait = 0f;
+        while (wait < bellLeadIn)
+        {
+            wait += Time.deltaTime;
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+
+        // Segundo la silueta se va desvaneciendo mientras el sprite real sube
+        t = 0f;
+        while (t < fadeDuration)
+        {
+            t += Time.deltaTime;
+            float p = Mathf.Clamp01(t / fadeDuration);
+            sr.color = Color.Lerp(Color.black, Color.white, p);
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+
+        // Tercero aparece el sprite normal
+        sr.color = Color.white;
+        sr.sprite = finalSprite;
+
+        // Reactivar parpadeo y globo
+        spawnAnimating = false;
+        if (blink != null)
+        { 
+            blink.SetPaused(false); 
+            blink.ForceOpen(); 
+        }
+        if (randomizer != null && randomizer.balloon != null) 
+        { 
+            randomizer.balloon.SetActive(true); 
+        }
+        if (recipeText != null) 
+        { 
+            recipeText.gameObject.SetActive(true); 
+        }
+    }
+
+    private IEnumerator DespawnAnimation(GameObject customer, SpriteRenderer sr)
+    {
+        if (sr == null) yield break;
+
+        var randomizer = customer.GetComponent<RecipeRandomizer>();
+        var blink = customer.GetComponent<ClientBlink>();
+
+        // Congelar parpadeo y ocultar globo durante toda la salida
+        if (blink != null) { blink.SetPaused(true); }
+        spawnAnimating = true;
+
+        // Pausa antes de empezar a irse
+        float wait = 0f;
+        while (wait < exitHoldBefore)
+        {
+            wait += Time.deltaTime;
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+
+        Sprite finalSprite = sr.sprite;
+
+        // sprite real a negro
+        float t = 0f;
+        while (t < exitFadeDuration)
+        {
+            t += Time.deltaTime;
+            float p = Mathf.Clamp01(t / exitFadeDuration);
+            sr.color = Color.Lerp(Color.white, Color.black, p);
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+        sr.color = Color.black;
+
+        // negro a transparente
+        t = 0f;
+        while (t < exitSilhouetteFadeOut)
+        {
+            t += Time.deltaTime;
+            float p = Mathf.Clamp01(t / exitSilhouetteFadeOut);
+            sr.color = new Color(0f, 0f, 0f, 1f - p);
+            KeepBalloonHidden(randomizer);
+            yield return null;
+        }
+        sr.color = new Color(0f, 0f, 0f, 0f);
+
+        // Campanita 2 al desaparecer del todo
+        if (AudioManager.Instance != null && !string.IsNullOrEmpty(bellSound2)) { AudioManager.Instance.PlaySfx(bellSound2); }
+
+        spawnAnimating = false;
+        if (currentCustomer == customer) { currentCustomer = null; }
         Destroy(customer);
+
+        // Espera aleatoria de 1 a 2 segundos y entra el siguiente
+        yield return new WaitForSeconds(nextCustomerDelay);
+
         CheckEndGame();
-        if (GameManager.Instance.specialCustomersServed < GameManager.Instance.totalSpecialCustomers) { SpawnCustomer(); }
+        if (GameManager.Instance == null) { yield break; }
+        if (GameManager.Instance.specialCustomersServed < GameManager.Instance.totalSpecialCustomers)
+        {
+            changingCustomer = false;
+            SpawnCustomer();
+        }           
+    }
+
+    // Metodo que deja oculto el globo de texto mientras se ejecutan las corrutinas de animación de entrada y salida
+    private void KeepBalloonHidden(RecipeRandomizer randomizer)
+    {
+        if (randomizer != null && randomizer.balloon != null && randomizer.balloon.activeSelf) { randomizer.balloon.SetActive(false); }
+        if (recipeText != null && recipeText.gameObject.activeSelf) { recipeText.gameObject.SetActive(false); }
     }
 }

@@ -16,19 +16,22 @@ public class DragIngredient : Draggable
     // Método que se ejecuta cuando se suelta el ratón al estar moviendo un ingrediente
     protected override void OnDrop()
     {
-        RaycastHit2D hit = Physics2D.Raycast(GetMouseWorldPos(), Vector2.zero);     // Se comprueba si el collider del ingrediente ha dado con otro collider
-        if (hit.collider != null)
+
+        Vector3 p = GetMouseWorldPosAtZ(-0.1f);   // Z del plato y del jarrón
+        Collider2D[] hits = Physics2D.OverlapPointAll(p, Physics2D.AllLayers);
+        foreach (var h in hits)
         {
-            PlateComponent plate = hit.collider.GetComponent<PlateComponent>();     // Se comprueba si ha sido con el collider del plato
-            if (plate != null)
+            if (ingredientData.type == IngredientComponent.IngredientType.Flower)
             {
-                if (plate.AddIngredient(ingredientData))        // Se llama al método AddINgredient para añadirlo al plato
-                {                                               // Devuelve true si se ha conseeguido añadir
-                    ReturnToOrigin();                       // Se devuelve el sprite a su posición original para poder volver a usarlo
-                    return;
-                }
+                var vase = h.GetComponentInParent<VaseComponent>();
+                if (vase != null && vase.AddFlower(ingredientData)) { ReturnToOrigin(); return; }
+            }
+            else
+            {
+                var plate = h.GetComponentInParent<PlateComponent>();
+                if (plate != null && plate.AddIngredient(ingredientData)) { ReturnToOrigin(); return; }
             }
         }
-        ReturnToOrigin();       // Si no se ha coincidido con el plato o no se ha podido añadir al plato, igualmente el sprite vuelve a su posición
-    }  
+        ReturnToOrigin();
+    }
 }

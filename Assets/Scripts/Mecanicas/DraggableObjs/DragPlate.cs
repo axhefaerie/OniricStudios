@@ -25,7 +25,7 @@ public class DragPlate : Draggable
 
             //LOGICA DE ENTREGAR EL PLATO AL CLIENTE
             // comprobar si hemos soltado el plato sobre un cliente
-            ClientComponent client = hit.GetComponentInParent<ClientComponent>();
+            /*ClientComponent client = hit.GetComponentInParent<ClientComponent>();
             if (client != null)
             {
                 if (plate != null)
@@ -36,7 +36,7 @@ public class DragPlate : Draggable
 
                 //ReturnToOrigin();
                 return;
-            }
+            }*/
 
             //LÖGICA DE TIRAR PLATO A LA BASURA
             // Comprobar si hemos soltado el plato sobre la papelera

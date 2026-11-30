@@ -30,6 +30,9 @@ public class GameManager : MonoBehaviour
     public Sprite bakedSprite;                 // Guarda el sprite del plato formado en el horno
     public bool isBurnt = false;
 
+    // JARRON
+    public IngredientComponent vaseFlower;   // la flor que lleva puesta el jarrón
+
     // CONTADOR CLIENTES NORMALES
     public int normalCount = 0;
     public int nextNormalsTarget = 0;
@@ -120,6 +123,9 @@ public class GameManager : MonoBehaviour
         isBaked = false;
         bakedSprite = null;
         isBurnt = false;
+
+        // Jarron
+        vaseFlower = null;
 
         // Contadores
         normalCount = 0;

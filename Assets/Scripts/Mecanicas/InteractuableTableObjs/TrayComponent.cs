@@ -1,0 +1,197 @@
+using UnityEngine;
+using System.Collections.Generic;
+using System.Collections;
+
+// Este método contiene la lógica de la bandeja
+// AHORA YA NO ES SOLO PLATO, ES BANDEJA QUE SE LLEVA AL CLIENTE
+// CONTIENE EL PLATO (RECETA) Y JARRÓN (FLOR)
+public class TrayComponent : MonoBehaviour
+{
+    // Elementos de la bandeja
+    public PlateComponent plate;
+    public VaseComponent vase;
+
+    // Mover la bandeja a la encimera
+    public Transform counterPoint;      // punto de la encimera donde se queda el plato
+    public float counterScale = 0.75f;
+    public float eatingDuration = 2f;
+    private Vector3 trayHomePos;
+    private DragTray dragTray;
+
+    // Variables para cambiar orden del sprite y qeu se vea por encima
+    private SpriteRenderer[] trayRenderers;
+    private int[] originalOrders;
+    private bool ordersRaised = false;
+    public int raisedSortingOrder = 9;
+
+    // Bool de si se ha entregado
+    private bool isBeingDelivered = false;
+    // Propiedad de lectura
+    public bool IsBeingDelivered => isBeingDelivered;
+
+    private void Awake()
+    {
+        dragTray = GetComponent<DragTray>();
+
+        // Todos los SpriteRenderer de la bandeja y sus hijos (plato, jarrón, ingredientes)
+        trayRenderers = GetComponentsInChildren<SpriteRenderer>(true);
+        originalOrders = new int[trayRenderers.Length];
+        for (int i = 0; i < trayRenderers.Length; i++)
+            originalOrders[i] = trayRenderers[i].sortingOrder;
+    }
+
+    private void Start()
+    {
+        trayHomePos = transform.position;       // Se asigna la posición de la bandeja al inicio
+    }
+
+    // SE PASAN AQUI MÉTODOS DEL PLATE COMPONENT
+    // Método que se llama al entregar el plato y qu7e comprueba si la receta está bien o mal con la que pide el cliente
+    // Entrega el plato al cliente y devuelve si ha sido correcto o incorrecto el pedido
+    public bool Delivery(ClientComponent client)
+    {
+        if (client == null) { return false; }
+        if (client.spawner != null && client.spawner.IsChangingCustomer) { return false; }
+        if (plate == null || plate.IsBeingDelivered) { return false; }
+
+        // Si está quemado
+        if (GameManager.Instance != null && GameManager.Instance.isBurnt)
+        {
+            FailDelivery(client);
+            ClearAll();
+            return false;
+        }
+
+        // Si los ingredietnes no forman receta valida es malo
+        RecipeComponent delivered = plate.ResolveRecipe();
+        if (delivered == null)
+        {
+            FailDelivery(client);
+            ClearAll();
+            return false;
+        }
+
+        // Buscar la flor añadida al plato
+        IngredientComponent currentFlower = vase != null ? vase.Flower : null;
+        if (currentFlower == null && client.recipeRandomizer.WantsFlower())
+        {
+            FailDelivery(client);
+            ClearAll();
+            return false;
+        }
+
+        // Comprobar receta y flor
+        bool correct = client.ReceivePlate(delivered, currentFlower);
+
+        // Si el pedido es incorrecto, se tira directamente
+        if (!correct)
+        {
+            FailDelivery(client);
+            ClearAll();
+            return false;
+        }
+
+        // Si el pedido es correcto, se mueve a la encimera
+        MoveToCounter();        // Se mueve aa la encimera
+
+        // Solo ocultar el plato si hay algo cocinado/receta que mostrar encima
+        if (plate != null && plate.HasBeenBaked)
+        {
+            plate.HidePlateSprite();
+        }
+
+        var col = GetComponent<Collider2D>();
+        if (col != null) col.enabled = false;
+        isBeingDelivered = true;
+        StartCoroutine(HideAfterEating());      // Se empieza la corrutina de 'comer'
+        return true;
+    }
+
+    private void FailDelivery(ClientComponent client)
+    {
+        if (client.spawner != null) client.spawner.OnCustomerWrongDelivery();
+    }
+
+    public void ThrowAway()
+    {
+        if (plate != null) plate.ThrowAway();
+        if (vase != null) vase.Clear();
+        ClearAll();
+    }
+
+    public void ClearAll()
+    {
+        if (plate != null) plate.ClearPlateAndGameManager();
+        if (vase != null) vase.Clear();
+    }
+
+    // Método que mueve el plato con la receta a la encimera para que el cliete se lo 'coma'
+    public void MoveToCounter()
+    {
+        if (counterPoint == null) return;
+        transform.position = counterPoint.position;
+        transform.localScale = Vector3.one * counterScale;
+        RaiseSortingOrder();
+    }
+
+    // Cuando termina de 'comer' desaparece el plato de la encimera
+    private IEnumerator HideAfterEating()
+    {
+        yield return new WaitForSeconds(eatingDuration);
+
+        // Se limpia el plato después de que se lo coma
+        ClearAll();
+        transform.position = trayHomePos;
+        transform.localScale = Vector3.one;
+        plate.ShowPlateSprite();  // Se vuelve a mostrar el plato en suposición original (vacio)
+        RestoreSortingOrder();
+
+        var col = GetComponent<Collider2D>();
+        if (col != null) col.enabled = true;
+
+        isBeingDelivered = false;
+    }
+
+    // Pone la bandeja y su contenido mas alto en el sorting order para que se vea bien
+    public void RaiseSortingOrder()
+    {
+        if (ordersRaised) return;
+        ordersRaised = true;
+
+        // Recalcular por si se han añadido hijos nuevos (ingredientes)
+        trayRenderers = GetComponentsInChildren<SpriteRenderer>(true);
+        originalOrders = new int[trayRenderers.Length];
+
+        for (int i = 0; i < trayRenderers.Length; i++)
+        {
+            originalOrders[i] = trayRenderers[i].sortingOrder;
+            trayRenderers[i].sortingOrder = raisedSortingOrder + i;
+        }
+    }
+
+    // Devuelve su sorting order a su original
+    public void RestoreSortingOrder()
+    {
+        if (!ordersRaised) return;
+        ordersRaised = false;
+
+        for (int i = 0; i < trayRenderers.Length; i++)
+        {
+            if (trayRenderers[i] != null)
+                trayRenderers[i].sortingOrder = originalOrders[i];
+        }
+    }
+
+    // Llamado cuando el plato o el jarrón reciben el click
+    public void BeginDragFromChild() 
+    {
+        RaiseSortingOrder();
+        if (dragTray != null) { dragTray.StartDrag(); }
+    }
+    public void DragFromChild() { if (dragTray != null) dragTray.DragToMouse(); }
+    public void EndDragFromChild() 
+    { 
+        if (dragTray != null) { dragTray.EndDrag(); }
+        RestoreSortingOrder();
+    }
+}

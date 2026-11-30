@@ -22,21 +22,24 @@ public class PlateComponent : MonoBehaviour
     private RecipeComponent currentRecipe;          // Receta actual
     private ClientComponent client;                // Cliente al que se le va a entregar el plato
 
-    private Vector3 plateHomePos;
-    public Transform counterPoint;      // punto de la encimera donde se queda el plato
-    public float counterScale = 0.65f;
-    public float eatingDuration = 2f;
-
     private bool hasBeenBaked = false;//para saber si un plato ha sido cocinado ya
-    public bool HasBeenBaked => hasBeenBaked;
 
     private bool isBeingDelivered = false;
+
+    private TrayComponent tray;
+
+    // Propiedades lectura
+    public bool HasBeenBaked => hasBeenBaked;
     public bool IsBeingDelivered => isBeingDelivered;
+    public RecipeComponent CurrentRecipe => currentRecipe;
+
+    private void Awake()
+    {
+        tray = GetComponentInParent<TrayComponent>();
+    }
 
     private void Start()
     {
-        plateHomePos = transform.position;
-
         if (GameManager.Instance != null)
         {
             ingredients = new List<IngredientComponent>(GameManager.Instance.plateIngredients);
@@ -44,6 +47,7 @@ public class PlateComponent : MonoBehaviour
             if (GameManager.Instance.isBaked)
             {
                 hasBeenBaked = true;
+                currentRecipe = GameManager.Instance.bakedRecipe;
                 if (GameManager.Instance.bakedSprite != null)
                     ShowSprite(GameManager.Instance.bakedSprite);
                 else if (GameManager.Instance.bakedRecipe != null)
@@ -67,9 +71,10 @@ public class PlateComponent : MonoBehaviour
         // Si el plato está cocinado NO se pueden añadir más ingredientes
         if (hasBeenBaked) { return false; }
         if (GameManager.Instance != null && GameManager.Instance.isBaked) { return false; }
+        if (ingredient.type == IngredientType.Flower) { return false; } // ya el plaotno acepta flores
 
         // No permite añadir más de una base ni una flor
-        if (ingredient.type == IngredientType.Base || ingredient.type == IngredientType.Flower)
+        if (ingredient.type == IngredientType.Base)
         {
             if (ingredients.Exists(i => i.type == ingredient.type))//Si ya existe ese tipo de ingrediente, devuelve false y no deja  añadirlo al platp
                 return false;
@@ -103,8 +108,7 @@ public class PlateComponent : MonoBehaviour
         {
             Sprite spriteToShow = ing.sprite;
 
-            if (ing.type == IngredientComponent.IngredientType.Sauce &&
-                ing.plateSprite != null)
+            if (ing.type == IngredientComponent.IngredientType.Sauce && ing.plateSprite != null)
             {
                 spriteToShow = ing.plateSprite;
             }
@@ -158,8 +162,11 @@ public class PlateComponent : MonoBehaviour
         GameObject go = new GameObject("sprite");               // Instancia un objeto con el sprite del ingrediente dentro del plato
         go.transform.SetParent(ingredientParent, false);        // Lo crea en la posición del plato
         var sr = go.AddComponent<SpriteRenderer>();             // Le añade al nuevo GameObject un SpriteRenderer
-        sr.sprite = sprite;                             // Le asigna el sprite del ingrediente/receta
-        sr.sortingOrder = 10;                           // Para que aparezca siempre por encima del sprite del plato
+        sr.sprite = sprite;                             // Le asigna el sprite del ingrediente/receta                         
+
+        // El último añadido se dibuja por delante de todos
+        int index = ingredientParent.childCount - 1; // Para que aparezca siempre por encima del sprite del plato
+        sr.sortingOrder = 10 + index;
 
         // Segundo, lo ajustar visualmente
         go.transform.localPosition = new Vector3(0, 0.2f, -ingredients.Count * 0.1f);       // Lo ajusta un poco hacia arriba del plato
@@ -168,65 +175,10 @@ public class PlateComponent : MonoBehaviour
         float worldScale = scale / Mathf.Max(parentScale, 0.0001f);
         go.transform.localScale = new Vector3(worldScale, worldScale, worldScale);
     }
-
-    // Método que se llama al entregar el plato y qu7e comprueba si la receta está bien o mal con la que pide el cliente
-    // Entrega el plato al cliente y devuelve si ha sido correcto o incorrecto el pedido
-    
-    public bool Delivery(ClientComponent client)
+    public RecipeComponent ResolveRecipe()
     {
-        if (client == null) { return false; }
-        if (client.spawner != null && client.spawner.IsChangingCustomer) return false;
-        if (GameManager.Instance != null && GameManager.Instance.isBurnt)
-        {
-            FailDelivery(client);
-            ClearPlateAndGameManager();
-            return false;
-        }
-
-        // Buscamos la receta que forman los ingredientes
         currentRecipe = recipeBook.FindRecipe(ingredients);
-        if (currentRecipe == null)
-        {
-            FailDelivery(client);
-            ClearPlateAndGameManager();
-            return false;
-        }
-
-        // Buscar la flor añadida al plato
-        IngredientComponent currentFlower = ingredients.Find(i => i.type == IngredientType.Flower);
-        if (currentFlower == null && client.recipeRandomizer.WantsFlower())
-        {
-            FailDelivery(client);
-            ClearPlateAndGameManager();
-            return false;
-        }
-
-        // Comprobar receta y flor
-        bool correct = client.ReceivePlate(currentRecipe, currentFlower);
-
-        // Si el pedido es incorrecto, se tira directamente
-        if (!correct)
-        {
-            FailDelivery(client);
-            ClearPlateAndGameManager();
-            currentRecipe = null;
-            return false;
-        }
-
-        // Si el pedido es correcto, se mueve a la encimera
-        MoveToCounter();        // Se mueve aa la encimera
-        HidePlateSprite();          // Se oculta el sprite del plato (el plato vacio no el de la receta)
-        var col = GetComponent<Collider2D>();
-        if (col != null) col.enabled = false;
-        isBeingDelivered = true;
-        StartCoroutine(HideAfterEating());      // Se empieza la corrutina de 'comer'
-        return true;
-    }
-
-    private void FailDelivery(ClientComponent client)
-    {
-       // client.recipeRandomizer.OnWrongPlate();          // 1.º: frase de error + RestoreOrderText
-        if (client.spawner != null) client.spawner.OnCustomerWrongDelivery();    // 2.º: si es el 3.º, pisa con la frase de despedida
+        return currentRecipe;
     }
 
     // Método que descarta el plato al tirarlo a la basura 
@@ -241,7 +193,7 @@ public class PlateComponent : MonoBehaviour
     }
 
     // Metodo para limpiar el plato y el GameManager (se vacía y se limpian TODAS las variables)
-    private void ClearPlateAndGameManager()
+    public void ClearPlateAndGameManager()
     {
         ClearPlate();                                    // vacía la lista local y sprites
         GameManager.Instance.plateIngredients.Clear();
@@ -273,7 +225,7 @@ public class PlateComponent : MonoBehaviour
 
     public bool HasValidRecipe()//comprobar que la receta es valida
     {
-        return recipeBook.FindRecipe(ingredients) != null;
+        return ResolveRecipe() != null;
     }
 
     // Este método se llama cuando se falla en el minijuego, sale un sprite con cenizas en el plato
@@ -293,31 +245,6 @@ public class PlateComponent : MonoBehaviour
         GameManager.Instance.SavePlate(ingredients, true, null);
     }
 
-    // Método que mueve el plato con la receta a la encimera para que el cliete se lo 'coma'
-    public void MoveToCounter()
-    {
-        if (counterPoint == null) return;
-        transform.position = counterPoint.position;
-        transform.localScale = Vector3.one;
-    }
-
-    // Cuando termina de 'comer' desaparece el plato de la encimera
-    private IEnumerator HideAfterEating()
-    {
-        yield return new WaitForSeconds(eatingDuration);
-
-        // Se limpia el plato después de que se lo coma
-        ClearPlateAndGameManager();
-        transform.position = plateHomePos;
-        transform.localScale = Vector3.one;
-        ShowPlateSprite();  // Se vuelve a mostrar el plato en suposición original (vacio)
-
-        var col = GetComponent<Collider2D>();
-        if (col != null) col.enabled = true;
-
-        isBeingDelivered = false;
-    }
-
     // Oculta el plato al cocinarlo para que solo salga la receta
     public void HidePlateSprite()
     {
@@ -332,4 +259,18 @@ public class PlateComponent : MonoBehaviour
         if (sr != null) sr.enabled = true;
     }
 
+    private void OnMouseDown()
+    {
+        if (tray != null) tray.BeginDragFromChild();
+    }
+
+    private void OnMouseDrag()
+    {
+        if (tray != null) tray.DragFromChild();
+    }
+
+    private void OnMouseUp()
+    {
+        if (tray != null) tray.EndDragFromChild();
+    }
 }
