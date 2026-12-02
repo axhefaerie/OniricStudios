@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: f72b51da28e32d049be360a406c30344
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2958908686046417327
+    second: ShinySparks1_0
+  - first:
+      213: -4692842946610125297
+    second: ShinySparks1_1
+  - first:
+      213: 4638492884922244956
+    second: ShinySparks1_2
+  - first:
+      213: -6699408825990232689
+    second: ShinySparks1_3
+  - first:
+      213: 4147467257650605292
+    second: ShinySparks1_4
+  - first:
+      213: -4145581179279866034
+    second: ShinySparks1_5
+  - first:
+      213: 4284877039979778649
+    second: ShinySparks1_6
+  - first:
+      213: -3225203791290616613
+    second: ShinySparks1_7
+  - first:
+      213: 1325027768720150418
+    second: ShinySparks1_8
+  - first:
+      213: -2368524483703703665
+    second: ShinySparks1_9
+  - first:
+      213: -7153259899282828341
+    second: ShinySparks1_10
+  - first:
+      213: 2928096663612318628
+    second: ShinySparks1_11
+  - first:
+      213: 7217820749772399201
+    second: ShinySparks1_12
+  - first:
+      213: 4615332635023111426
+    second: ShinySparks1_13
+  - first:
+      213: 5792460826413803530
+    second: ShinySparks1_14
+  - first:
+      213: -5627623135892850225
+    second: ShinySparks1_15
+  - first:
+      213: 3939399201159683426
+    second: ShinySparks1_16
+  - first:
+      213: 7895534423669413642
+    second: ShinySparks1_17
+  - first:
+      213: 8617330242712549527
+    second: ShinySparks1_18
+  - first:
+      213: -2104970650189941655
+    second: ShinySparks1_19
+  - first:
+      213: 8105858345812302523
+    second: ShinySparks1_20
+  - first:
+      213: 203047053781830118
+    second: ShinySparks1_21
+  - first:
+      213: -2288717309447937513
+    second: ShinySparks1_22
+  - first:
+      213: 3256472535440570533
+    second: ShinySparks1_23
+  - first:
+      213: -5616718520339410627
+    second: ShinySparks1_24
+  - first:
+      213: -3950129406470621842
+    second: ShinySparks1_25
+  - first:
+      213: -6039909745049015051
+    second: ShinySparks1_26
+  - first:
+      213: 8760898299286038715
+    second: ShinySparks1_27
+  - first:
+      213: 8050518247247439764
+    second: ShinySparks1_28
+  - first:
+      213: 1002164951049545830
+    second: ShinySparks1_29
+  - first:
+      213: 4062646338639470067
+    second: ShinySparks1_30
+  - first:
+      213: 4296229527477389297
+    second: ShinySparks1_31
+  - first:
+      213: 806483278456375414
+    second: ShinySparks1_32
+  - first:
+      213: 8836539301887242564
+    second: ShinySparks1_33
+  - first:
+      213: 1746688036473306400
+    second: ShinySparks1_34
+  - first:
+      213: 8511560069283583540
+    second: ShinySparks1_35
+  - first:
+      213: 2219989749511134352
+    second: ShinySparks1_36
+  - first:
+      213: -1752441285712881199
+    second: ShinySparks1_37
+  - first:
+      213: 3119610713168204357
+    second: ShinySparks1_38
+  - first:
+      213: -162204417079719370
+    second: ShinySparks1_39
+  - first:
+      213: 8809908430470498462
+    second: ShinySparks1_40
+  - first:
+      213: -3212790190160005368
+    second: ShinySparks1_41
+  - first:
+      213: -4656568270547201821
+    second: ShinySparks1_42
+  - first:
+      213: -6826507038516044277
+    second: ShinySparks1_43
+  - first:
+      213: -3354178782608346024
+    second: ShinySparks1_44
+  - first:
+      213: -2373849694188678020
+    second: ShinySparks1_45
+  - first:
+      213: 4797834875274634101
+    second: ShinySparks1_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShinySparks1_0
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1957
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ea26d1a38dfe6d0800000000000000
+      internalID: -2958908686046417327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_1
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 1911
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f062b9c243cafdeb0800000000000000
+      internalID: -4692842946610125297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_2
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1914
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f97faf3bc3f5040800000000000000
+      internalID: 4638492884922244956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_3
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1857
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f854cb1fa2be603a0800000000000000
+      internalID: -6699408825990232689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_4
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1768
+        width: 109
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cece3d12f73ce8930800000000000000
+      internalID: 4147467257650605292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_5
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1822
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e478a75b1efe776c0800000000000000
+      internalID: -4145581179279866034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_6
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1835
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952d83237f0f67b30800000000000000
+      internalID: 4284877039979778649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_7
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1805
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd431eb5d36cd33d0800000000000000
+      internalID: -3225203791290616613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_8
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 1792
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fc7104cb1736210800000000000000
+      internalID: 1325027768720150418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_9
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 1788
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f877603f78f412fd0800000000000000
+      internalID: -2368524483703703665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_10
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 1751
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3533d65048abc90800000000000000
+      internalID: -7153259899282828341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_11
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1659
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a36e9ed660b2a820800000000000000
+      internalID: 2928096663612318628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_12
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1643
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162a0a2fab9da2460800000000000000
+      internalID: 7217820749772399201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_13
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1588
+        width: 109
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f1d61494fc0040800000000000000
+      internalID: 4615332635023111426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_14
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1597
+        width: 95
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08a2cd8e64f26050800000000000000
+      internalID: 5792460826413803530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_15
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 1650
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc93657039aa6e1b0800000000000000
+      internalID: -5627623135892850225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_16
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1644
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d949d93be8ba630800000000000000
+      internalID: 3939399201159683426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_17
+      rect:
+        serializedVersion: 2
+        x: 2107
+        y: 1594
+        width: 89
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a071faad9b2929d60800000000000000
+      internalID: 7895534423669413642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_18
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1620
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798bc1df238e69770800000000000000
+      internalID: 8617330242712549527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_19
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1598
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9643ec4a854a9c2e0800000000000000
+      internalID: -2104970650189941655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_20
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1595
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba17c5083bcd7070800000000000000
+      internalID: 8105858345812302523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_21
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1599
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e90b59383e51d200800000000000000
+      internalID: 203047053781830118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_22
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1595
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7126113bbb7dc30e0800000000000000
+      internalID: -2288717309447937513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_23
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1504
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a830c77480513d20800000000000000
+      internalID: 3256472535440570533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_24
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 1573
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31dfcfa3486d02b0800000000000000
+      internalID: -5616718520339410627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_25
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 1566
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e657e76cb325e29c0800000000000000
+      internalID: -3950129406470621842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_26
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1520
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fceee2761eed2ca0800000000000000
+      internalID: -6039909745049015051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_27
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1507
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8a4420696f49970800000000000000
+      internalID: 8760898299286038715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_28
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 1535
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497ebf041bf29bf60800000000000000
+      internalID: 8050518247247439764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_29
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 1525
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668a7a996b768ed00800000000000000
+      internalID: 1002164951049545830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_30
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1489
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd95a6f15b616830800000000000000
+      internalID: 4062646338639470067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_31
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1336
+        width: 145
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f785da2ef54f9b30800000000000000
+      internalID: 4296229527477389297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_32
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 1499
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6784fa1d444313b00800000000000000
+      internalID: 806483278456375414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_33
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1373
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44174c45da1b1aa70800000000000000
+      internalID: 8836539301887242564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_34
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1384
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d7a6bc38b7d3810800000000000000
+      internalID: 1746688036473306400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_35
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 1347
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4361c0e69c22f1670800000000000000
+      internalID: 8511560069283583540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_36
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 1361
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c9e984aecfece10800000000000000
+      internalID: 2219989749511134352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_37
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1363
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9da5b7fe31ea7e0800000000000000
+      internalID: -1752441285712881199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_38
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1228
+        width: 85
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542d4eb4a651b4b20800000000000000
+      internalID: 3119610713168204357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_39
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1237
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ac6fa21fbbfbdf0800000000000000
+      internalID: -162204417079719370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_40
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1106
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98c9e56a05134a70800000000000000
+      internalID: 8809908430470498462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_41
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 1168
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80737a91850e963d0800000000000000
+      internalID: -3212790190160005368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_42
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 1144
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0dda954db806fb0800000000000000
+      internalID: -4656568270547201821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_43
+      rect:
+        serializedVersion: 2
+        x: 2221
+        y: 1129
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e1c8054006341a0800000000000000
+      internalID: -6826507038516044277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_44
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 818
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8543a7d1b209371d0800000000000000
+      internalID: -3354178782608346024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_45
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 802
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74d6b3c7446e0fd0800000000000000
+      internalID: -2373849694188678020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShinySparks1_46
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 786
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573a9b72665559240800000000000000
+      internalID: 4797834875274634101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ShinySparks1_0: -2958908686046417327
+      ShinySparks1_1: -4692842946610125297
+      ShinySparks1_10: -7153259899282828341
+      ShinySparks1_11: 2928096663612318628
+      ShinySparks1_12: 7217820749772399201
+      ShinySparks1_13: 4615332635023111426
+      ShinySparks1_14: 5792460826413803530
+      ShinySparks1_15: -5627623135892850225
+      ShinySparks1_16: 3939399201159683426
+      ShinySparks1_17: 7895534423669413642
+      ShinySparks1_18: 8617330242712549527
+      ShinySparks1_19: -2104970650189941655
+      ShinySparks1_2: 4638492884922244956
+      ShinySparks1_20: 8105858345812302523
+      ShinySparks1_21: 203047053781830118
+      ShinySparks1_22: -2288717309447937513
+      ShinySparks1_23: 3256472535440570533
+      ShinySparks1_24: -5616718520339410627
+      ShinySparks1_25: -3950129406470621842
+      ShinySparks1_26: -6039909745049015051
+      ShinySparks1_27: 8760898299286038715
+      ShinySparks1_28: 8050518247247439764
+      ShinySparks1_29: 1002164951049545830
+      ShinySparks1_3: -6699408825990232689
+      ShinySparks1_30: 4062646338639470067
+      ShinySparks1_31: 4296229527477389297
+      ShinySparks1_32: 806483278456375414
+      ShinySparks1_33: 8836539301887242564
+      ShinySparks1_34: 1746688036473306400
+      ShinySparks1_35: 8511560069283583540
+      ShinySparks1_36: 2219989749511134352
+      ShinySparks1_37: -1752441285712881199
+      ShinySparks1_38: 3119610713168204357
+      ShinySparks1_39: -162204417079719370
+      ShinySparks1_4: 4147467257650605292
+      ShinySparks1_40: 8809908430470498462
+      ShinySparks1_41: -3212790190160005368
+      ShinySparks1_42: -4656568270547201821
+      ShinySparks1_43: -6826507038516044277
+      ShinySparks1_44: -3354178782608346024
+      ShinySparks1_45: -2373849694188678020
+      ShinySparks1_46: 4797834875274634101
+      ShinySparks1_5: -4145581179279866034
+      ShinySparks1_6: 4284877039979778649
+      ShinySparks1_7: -3225203791290616613
+      ShinySparks1_8: 1325027768720150418
+      ShinySparks1_9: -2368524483703703665
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

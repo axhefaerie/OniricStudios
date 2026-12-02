@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbc71b29c7d3c3b4591582952d2320bc, type: 3}
-  m_Name: Hewnna_Cupcakes
+  m_Name: ZG_Helado
   m_EditorClassIdentifier: 
-  preferenceText: "\xBFTen\xE9is algo muy muy dulce y mullido, por favor?"
-  preferenceRecipe: {fileID: 11400000, guid: 50aeacff77f0e4944afa406c09f5ff6d, type: 2}
+  preferenceText: "Fr\xEDo... un... "
+  preferenceRecipe: {fileID: 11400000, guid: 579c924ba99ac9d479306d734879e610, type: 2}

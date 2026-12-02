@@ -1,13 +1,19 @@
 fileFormatVersion: 2
-guid: 7299be3994d666b47ab323bac602d544
+guid: 8af635b4c35ec4b48b107ddf52b59dee
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1540774715537625439
-    second: LibroRecetas_0
+      213: 7733675936600132061
+    second: Tortilla_0
   - first:
-      213: 2424924272104750204
-    second: LibroRecetas_1
+      213: -1258894496022231547
+    second: Tortilla_1
+  - first:
+      213: 8083260081483633792
+    second: Tortilla_2
+  - first:
+      213: -3094799835447413765
+    second: Tortilla_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,13 +109,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: LibroRecetas_0
+      name: Tortilla_0
       rect:
         serializedVersion: 2
-        x: 847
-        y: 494
-        width: 76
-        height: 89
+        x: 298
+        y: 391
+        width: 28
+        height: 91
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f51168eb07ee16510800000000000000
-      internalID: 1540774715537625439
+      spriteID: dd989012a49835b60800000000000000
+      internalID: 7733675936600132061
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: LibroRecetas_1
+      name: Tortilla_1
       rect:
         serializedVersion: 2
-        x: 978
-        y: 96
-        width: 658
-        height: 867
+        x: 379
+        y: 378
+        width: 44
+        height: 138
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,8 +146,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c7cb60617cf07a120800000000000000
-      internalID: 2424924272104750204
+      spriteID: 50686e23022878ee0800000000000000
+      internalID: -1258894496022231547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tortilla_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 371
+        width: 47
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0845de797328d2070800000000000000
+      internalID: 8083260081483633792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tortilla_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 49
+        width: 622
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3383552ff0d05d0800000000000000
+      internalID: -3094799835447413765
       vertices: []
       indices: 
       edges: []
@@ -160,8 +210,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      LibroRecetas_0: 1540774715537625439
-      LibroRecetas_1: 2424924272104750204
+      Tortilla_0: 7733675936600132061
+      Tortilla_1: -1258894496022231547
+      Tortilla_2: 8083260081483633792
+      Tortilla_3: -3094799835447413765
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

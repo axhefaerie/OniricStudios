@@ -10,8 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbc71b29c7d3c3b4591582952d2320bc, type: 3}
-  m_Name: Julletta_HuevosBacon
+  m_Name: Silarid_Churros
   m_EditorClassIdentifier: 
-  preferenceText: "Cuando llegues a Madrid, chulona m\xEDa voy a hacerte emperatriz
-    de Lavapies... "
-  preferenceRecipe: {fileID: 11400000, guid: 5578184d913b5674481019798e99a5f9, type: 2}
+  preferenceText: Quiero algo dulce y caliente mmmm!
+  preferenceRecipe: {fileID: 11400000, guid: d7d01b07f877d7e46ae5cba7dae94a9d, type: 2}

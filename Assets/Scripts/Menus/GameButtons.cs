@@ -8,15 +8,20 @@ using Unity.VisualScripting;
 
 public class GameButtons : MonoBehaviour
 {
+    [Header("PANELS")]
     public GameObject menuPausa;
     public GameObject menuContactos;
     public GameObject menuAjustes;
     public GameObject panelLibroRecetas;
+    public GameObject panelLibroPlantas;
     public GameObject panelCreditos;
+
+    [Header("SCENE NAMES")]
     public string cookingScene = "CookingScene";
     public string gameScene = "Game";
     public string tutorialScene = "Tutorial";
 
+    [Header("RECIPIE BOOK")]
     public RecipeBook recipeBook;
 
     public bool isPaused = false;
@@ -108,6 +113,17 @@ public class GameButtons : MonoBehaviour
     {
         panelLibroRecetas.SetActive(false);
         recipeBook.CloseBook();
+    }
+
+    public void AbrirLibroPlantas()
+    {
+        panelLibroPlantas.SetActive(true);
+
+    }
+
+    public void CerrarLibroPlantas()
+    {
+        panelLibroPlantas.SetActive(false);
     }
 
     public void GoToCook()

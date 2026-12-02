@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 05a8e906b35691346b5e3705b771ffcb
+guid: 8680a2e3707b72a45bbc53bde0056741
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2592530054176678316
-    second: LibroAbierto_0
-  - first:
-      213: 1504169308439821951
-    second: LibroAbierto_1
-  - first:
-      213: 3834157371382791325
-    second: LibroAbierto_2
+      213: -8529045402651187354
+    second: MasaNormal_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: LibroAbierto_0
+      name: MasaNormal_0
       rect:
         serializedVersion: 2
-        x: 322
-        y: 505
-        width: 64
-        height: 63
+        x: 47
+        y: 34
+        width: 163
+        height: 160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,52 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca1a9b439548af320800000000000000
-      internalID: 2592530054176678316
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LibroAbierto_1
-      rect:
-        serializedVersion: 2
-        x: 410
-        y: 110
-        width: 1217
-        height: 861
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7eb99f3402efd410800000000000000
-      internalID: 1504169308439821951
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: LibroAbierto_2
-      rect:
-        serializedVersion: 2
-        x: 1630
-        y: 509
-        width: 65
-        height: 70
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d9c7736a0d9a53530800000000000000
-      internalID: 3834157371382791325
+      spriteID: 6672cc5256eb2a980800000000000000
+      internalID: -8529045402651187354
       vertices: []
       indices: 
       edges: []
@@ -185,9 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      LibroAbierto_0: 2592530054176678316
-      LibroAbierto_1: 1504169308439821951
-      LibroAbierto_2: 3834157371382791325
+      MasaNormal_0: -8529045402651187354
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -9,6 +9,7 @@ using UnityEngine.UI;
 
 public class CustomerSpawner : MonoBehaviour
 {
+    [Header("CLIENTES")]
     public GameObject customerPrefab;       // client
     public Transform spawnPoint;            // punto de spawn del cliente
 
@@ -16,37 +17,40 @@ public class CustomerSpawner : MonoBehaviour
     public List<CustomerType> normalCustomers;     // los normales disponibles
     public List<CustomerType> specialCustomers;    // los especiales disponibles
 
+    [Header("CONFIGURACION CLIENTES")]
     // Clientes normales min y max para cliente especial
     public int minNormals = 2;    // mínimo de normales antes de un especial
     public int maxNormals = 4;    // máximo
 
-    // Temporizador
+    [Header("TEMPORIZADOR")]
     public Slider timerBar;
     public float maxTime = 120f;        // 2 min
 
+    
     // Gestión de cliente actual y cambio de cliente
     private GameObject currentCustomer;     // Cliente actual 
     private bool changingCustomer = false;
     private bool spawning = false;      // Guarda si está cambiandose el cliente para uqe no se instancien varios a alvez
+
+    [Header("CONFIGURACION DIALOGOS")]
     public float spawnDelay = 0.5f;
     public TextMeshProUGUI recipeText; //configurar dialogos y esas cosas(?
 
-    // Gestión de fallos
+    [Header("GESTION DE ERRORES")]
     public int maxWrongDeliveries = 3;   // intentos máximos fallidos
     private int wrongDeliveries = 0;     // fallos acumulados del cliente actual
 
     // Tiempo de comida
     public float eatingDuration = 2f;       // El tiempo que tarda en comer
 
-    // Variables de animación de entrada
+    [Header("ANIMACION ENTRADA")]
     public float silhouetteFadeIn = 0.8f;   // silueta de 0 a negro
     public float fadeDuration = 1.2f;   // cuánto tarda en subir la opacidad
     public float bellLeadIn = 0.35f;     // pausa entre la campanita y la animación
     public string bellSound = "campanita";      // sonido de campana
     private bool spawnAnimating = false;
 
-    // Variables de animación de salida
-    // Variables de animación de salida
+    [Header("ANIMACION SALIDA")]
     public float exitHoldBefore = 0.1f;      // espera antes de empezar a irse
     public float exitFadeDuration = 0.6f;    // sprite real a negro
     public float exitSilhouetteFadeOut = 0.3f; // negro a transparente
@@ -66,7 +70,7 @@ public class CustomerSpawner : MonoBehaviour
             GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); 
         }
 
-        GameManager.Instance.totalSpecialCustomers = specialCustomers.Count;    // Se cuenta la cantidad de especiales que hay en el juego
+        //GameManager.Instance.totalSpecialCustomers = specialCustomers.Count;    // Se cuenta la cantidad de especiales que hay en el juego
 
         // Si se tiene ya previamente un cliente se muestra ese, sino se saca uno nuevo
         if (GameManager.Instance != null && GameManager.Instance.hasCustomer) { SpawnSavedCustomer(); }
@@ -188,26 +192,51 @@ public class CustomerSpawner : MonoBehaviour
     // Decide si toca normal o especial (2-4 normales → 1 especial)
     private CustomerType PickCustomerType()
     {
-        bool canSpecial = specialCustomers != null && specialCustomers.Count > 0;
-        bool canNormal = normalCustomers != null && normalCustomers.Count > 0;
+        // Ver que clientes estan disponibles (cuales pueden pedir recetas desbloqueadas)
+        List<CustomerType> availableNormals = new List<CustomerType>();
+        List<CustomerType> availableSpecials = new List<CustomerType>();
 
-        if (!canNormal && !canSpecial) return null;
-        if (!canNormal) return specialCustomers[Random.Range(0, specialCustomers.Count)];
-        if (!canSpecial) return normalCustomers[Random.Range(0, normalCustomers.Count)];
+        foreach (CustomerType customer in normalCustomers)
+        {
+            if (HasUnlockedPreference(customer))
+                availableNormals.Add(customer);
+        }
+
+        foreach (CustomerType customer in specialCustomers)
+        {
+            if (HasUnlockedPreference(customer))
+                availableSpecials.Add(customer);
+        }
+
+        bool canSpecial = availableNormals.Count > 0; //specialCustomers != null && specialCustomers.Count > 0;
+        bool canNormal = availableSpecials.Count > 0;  //normalCustomers != null && normalCustomers.Count > 0;
+
+        if (!canNormal && !canSpecial) 
+            return null;
+
+        if (!canNormal)
+            return availableSpecials[Random.Range(0, availableSpecials.Count)];
+
+        if (!canSpecial)
+            return availableNormals[Random.Range(0, availableNormals.Count)];
+
 
         var gm = GameManager.Instance;
-        if (gm == null)
-            return normalCustomers[Random.Range(0, normalCustomers.Count)];
+
+        //if (gm == null)
+          //  return normalCustomers[Random.Range(0, normalCustomers.Count)];
 
         if (gm.normalCount >= gm.nextNormalsTarget)
         {
             gm.normalCount = 0;
             gm.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1);
-            return specialCustomers[Random.Range(0, specialCustomers.Count)];
+
+            return availableSpecials[Random.Range(0, availableSpecials.Count)]; //return specialCustomers[Random.Range(0, specialCustomers.Count)];
         }
 
         gm.normalCount++;
-        return normalCustomers[Random.Range(0, normalCustomers.Count)];
+
+        return availableNormals[Random.Range(0, availableNormals.Count)]; // return normalCustomers[Random.Range(0, normalCustomers.Count)];
     }
 
     private void Update()
@@ -233,7 +262,16 @@ public class CustomerSpawner : MonoBehaviour
         // Se atribuye puntuación al cliente segun los intentos del jugador
         AwardStars();
         GiveTip();
-        MarkCustomerHandled();
+        //MarkCustomerHandled();
+
+        // Cada pedido correcto suma un cliente -> cuando se alcanza el objetivo, la jornada termina
+        GameManager.Instance.clientsServedToday++;
+
+        if (GameManager.Instance.clientsServedToday >= GameManager.Instance.clientsRequiredPerDay)
+        {
+            GameManager.Instance.dayCompleted = true;
+            GameManager.Instance.timerRunning = false;
+        }
 
         // Se para el tiempo
         GameManager.Instance.timerRunning = false;
@@ -299,7 +337,7 @@ public class CustomerSpawner : MonoBehaviour
         }
 
 
-        MarkCustomerHandled();  // Se marca como atendido
+        //MarkCustomerHandled();  // Se marca como atendido
 
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
         var clientComp = currentCustomer.GetComponent<ClientComponent>();
@@ -328,7 +366,7 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.totalStarsEarned -= 1;
         // Se suma 3 a la puntuación máxima de la partida
         GameManager.Instance.totalStarsPossible += 3;
-        MarkCustomerHandled();  // se cmarca como ateniddo
+        //MarkCustomerHandled();  // se cmarca como ateniddo
 
         var clientComp = currentCustomer != null ? currentCustomer.GetComponent<ClientComponent>() : null;
         if (clientComp != null) { clientComp.ShowAngry(); }
@@ -343,6 +381,7 @@ public class CustomerSpawner : MonoBehaviour
     }
 
     // Este metodo marca cuando se ha atendido a los clientes especiales
+    /*
     private void MarkCustomerHandled()
     {
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
@@ -351,13 +390,16 @@ public class CustomerSpawner : MonoBehaviour
             GameManager.Instance.specialCustomersServed++;
         }
     }
+    */
 
     // Se comprueba si se ha atendido a todos los clientes especiales
+    /*
     private void CheckEndGame()
     {
         if (GameManager.Instance.specialCustomersServed >= GameManager.Instance.totalSpecialCustomers)
             EndGame();
     }
+    */
 
     // Este método permite atribuir una puntuación al jugador para posteriormente decidir si ha ganado o perdido
     private void AwardStars()
@@ -398,6 +440,7 @@ public class CustomerSpawner : MonoBehaviour
 
         GameManager.Instance.currentTip = tip;
         GameManager.Instance.totalMoney += tip;
+        GameManager.Instance.dailyTips += tip;
 
         Debug.Log("CLIENTE: " + type.customerName);
         Debug.Log("PROPINA: " + tip + " €");
@@ -614,13 +657,28 @@ public class CustomerSpawner : MonoBehaviour
         // Espera aleatoria de 1 a 2 segundos y entra el siguiente
         yield return new WaitForSeconds(nextCustomerDelay);
 
-        CheckEndGame();
+        //CheckEndGame();
         if (GameManager.Instance == null) { yield break; }
+
+        if (GameManager.Instance.dayCompleted) // Si era el ultimo cliente, terminar jornada
+        {
+            GameManager.Instance.timerRunning = false;
+            SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
+            yield break;
+        }
+
+        //CheckEndGame();
+
+        changingCustomer = false;
+        SpawnCustomer();
+
+        /*
         if (GameManager.Instance.specialCustomersServed < GameManager.Instance.totalSpecialCustomers)
         {
             changingCustomer = false;
             SpawnCustomer();
-        }           
+        } 
+        */
     }
 
     // Metodo que deja oculto el globo de texto mientras se ejecutan las corrutinas de animación de entrada y salida
@@ -628,5 +686,23 @@ public class CustomerSpawner : MonoBehaviour
     {
         if (randomizer != null && randomizer.balloon != null && randomizer.balloon.activeSelf) { randomizer.balloon.SetActive(false); }
         if (recipeText != null && recipeText.gameObject.activeSelf) { recipeText.gameObject.SetActive(false); }
+    }
+
+    // Metodo que comprueba si el cliente tiene al menos una preferencia cuya receta esté desbloqueada
+    private bool HasUnlockedPreference(CustomerType customer)
+    {
+        if (customer == null || customer.preferences == null)
+            return false;
+
+        foreach (Preference preference in customer.preferences)
+        {
+            if (preference.preferenceRecipe != null &&
+                GameManager.Instance.IsRecipeUnlocked(preference.preferenceRecipe))
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 }

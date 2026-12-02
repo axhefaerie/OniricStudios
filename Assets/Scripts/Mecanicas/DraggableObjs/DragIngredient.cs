@@ -6,11 +6,23 @@ using UnityEngine.InputSystem.LowLevel;
 public class DragIngredient : Draggable
 {
     public IngredientComponent ingredientData;  // Info del ScriptableObject
- 
+    public GameObject lockedCover;
+    public GameObject lockedContainer;
+
     protected override void Start()
     {
         base.Start();           // Se ejecuta el método Start de Draggable (por si acaso)
-        GetComponent<SpriteRenderer>().sprite = ingredientData.sprite;     // Coge el sprite del ScriptableObject (del ingrediente)
+
+        bool unlocked = GameManager.Instance == null || GameManager.Instance.IsIngredientUnlocked(ingredientData);
+
+        GetComponent<SpriteRenderer>().enabled = unlocked;
+        GetComponent<Collider2D>().enabled = unlocked;
+
+        if (lockedCover != null)
+            lockedCover.SetActive(!unlocked);
+
+        if (lockedContainer != null)
+            lockedContainer.SetActive(unlocked);
     }
 
     // Método que se ejecuta cuando se suelta el ratón al estar moviendo un ingrediente

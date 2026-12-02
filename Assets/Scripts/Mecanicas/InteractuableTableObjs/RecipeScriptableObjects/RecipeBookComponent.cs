@@ -14,8 +14,13 @@ public class RecipeBookComponent : ScriptableObject
     public RecipeComponent FindRecipe(List<IngredientComponent> ingredients)
     {
 
-        foreach (var recipe in recipes) {       // Recorre todas las recetas de la lista
-            if (recipe.Matches(ingredients)) return recipe;     // Si todos los ingredientes coinciden, devuelve la receta
+        foreach (var recipe in recipes)  // Recorre todas las recetas de la lista
+        {
+            if (GameManager.Instance != null && !GameManager.Instance.IsRecipeUnlocked(recipe))
+                continue; // Si esta bloqueada, no se puede hacer
+
+            if (recipe.Matches(ingredients))
+                return recipe;    // Si todos los ingredientes coinciden, devuelve la receta
         }
         return null;        // Si no, no devuelve nada
     }

@@ -882,6 +882,7 @@ MonoBehaviour:
   hasCustomer: 0
   customerType: {fileID: 0}
   recipeText: 
+  wrongDeliveries: 0
   maxTime: 120
   remainingTime: 120
   timerRunning: 0
@@ -891,16 +892,34 @@ MonoBehaviour:
   isBaked: 0
   bakedSprite: {fileID: 0}
   isBurnt: 0
+  vaseFlower: {fileID: 0}
   normalCount: 0
   nextNormalsTarget: 0
   unlockedCustomers: []
   totalStarsEarned: 0
   totalStarsPossible: 0
-  specialCustomersServed: 0
-  totalSpecialCustomers: 0
   gameResult: 
   finalStars: 0
   maxStars: 0
+  totalMoney: 0
+  currentTip: 0
+  recipeBookPage: 0
+  currentDay: 1
+  clientsRequiredPerDay: 5
+  clientsServedToday: 0
+  dailyTips: 0
+  dayCompleted: 0
+  dayResultsSceneName: DayResults
+  dayProgression:
+  - {fileID: 11400000, guid: 1118512816a833e4eba395c58093ced7, type: 2}
+  - {fileID: 11400000, guid: 8e2844aeb6ade53449010b68f2fe074e, type: 2}
+  - {fileID: 11400000, guid: 1546719cfa48d194c8117b7819ca3bf8, type: 2}
+  - {fileID: 11400000, guid: 7d43568bee8011b4496f470961554b7b, type: 2}
+  - {fileID: 11400000, guid: e5b1c63a47546154793a02f556d80cb2, type: 2}
+  - {fileID: 11400000, guid: efe206747b476a246916c6e210d4748d, type: 2}
+  - {fileID: 11400000, guid: 404302a8005a624499068aad61ee0e2e, type: 2}
+  unlockedIngredients: []
+  unlockedRecipes: []
 --- !u!1 &616398879
 GameObject:
   m_ObjectHideFlags: 0

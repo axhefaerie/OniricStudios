@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ebc82c1c491ca64d883568a018e6037, type: 3}
+  m_Name: Day3
+  m_EditorClassIdentifier: 
+  dayNumber: 3
+  clientsRequired: 5
+  ingredientsToUnlock:
+  - {fileID: 11400000, guid: af92022e87c5d6b49be78b50aa35c974, type: 2}
+  - {fileID: 11400000, guid: bb210e0dcfac9fc41954cbbe8aa887c5, type: 2}
+  - {fileID: 11400000, guid: 23bb176812c16eb498bb80e19def6852, type: 2}
+  recipesToUnlock:
+  - {fileID: 11400000, guid: 335f078ccee887b429d6c82b8d428463, type: 2}
+  - {fileID: 11400000, guid: 80e45b47a6b622e4b9b72ecf8f0c0c35, type: 2}
+  - {fileID: 11400000, guid: 5a96d0ddf1f5f3f4fa9b6b2836e82144, type: 2}

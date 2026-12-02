@@ -76,8 +76,23 @@ public class RecipeRandomizer : MonoBehaviour
 
         if (availableFlowers == null || availableFlowers.Count == 0) return;
 
-        // Elegir UNA preferencia al azar (normal y especial usan lo mismo)
-        Preference chosen = customerType.preferences[Random.Range(0, customerType.preferences.Count)];
+        // Elegir UNA preferencia al azar (normal y especial usan lo mismo) (comrobra q esta desbloqeuada)
+        //Preference chosen = customerType.preferences[Random.Range(0, customerType.preferences.Count)];
+        List<Preference> availablePreferences = new List<Preference>();
+
+        foreach (Preference preference in customerType.preferences)
+        {
+            if (preference.preferenceRecipe != null &&
+                (GameManager.Instance == null ||
+                GameManager.Instance.IsRecipeUnlocked(preference.preferenceRecipe)))
+            {
+                availablePreferences.Add(preference);
+            }
+        }
+
+        if (availablePreferences.Count == 0) return;
+
+        Preference chosen = availablePreferences[Random.Range(0, availablePreferences.Count)];
         requestedRecipe = chosen.preferenceRecipe;
 
         // Elegir la flor atribuida a cada cliente

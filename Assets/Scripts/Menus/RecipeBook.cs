@@ -2,6 +2,7 @@
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using System.Collections.Generic;
 
 public class RecipeBook : MonoBehaviour
 {
@@ -17,6 +18,8 @@ public class RecipeBook : MonoBehaviour
     public Animator bookAnimator; // Animator del libro
 
     private int currentPage = 0;
+    private List<RecipeComponent> availableRecipes = new List<RecipeComponent>(); // Recetas desbloqueadas
+
     public bool bookOpened = false;
     public float animationDelay = 0.5f; // Tiempo que tarda el texto en mostrarse tras abrirse el libro
     private bool opening = false;
@@ -31,7 +34,30 @@ public class RecipeBook : MonoBehaviour
     {
         currentPage = 0;
         bookOpened = false;
+
+        RefreshAvailableRecipes();
         OpenBook();
+    }
+
+    public void RefreshAvailableRecipes()
+    {
+        availableRecipes.Clear();
+
+        if (recipeBook == null) return;
+
+        foreach (RecipeComponent recipe in recipeBook.recipes)
+        {
+            if (recipe == null) continue;
+
+            if (GameManager.Instance == null ||
+                GameManager.Instance.IsRecipeUnlocked(recipe))
+            {
+                availableRecipes.Add(recipe);
+            }
+        }
+
+        if (currentPage > availableRecipes.Count)
+            currentPage = availableRecipes.Count;
     }
 
     public void NextPage() // Para pasar a la siguiente pag
@@ -47,8 +73,9 @@ public class RecipeBook : MonoBehaviour
             {
                 currentPage++;
                 ShowRecipe();
+                SavePage();
             }
-            SavePage();     // Se guarda la pagina actual para que persista entre escenas
+            //SavePage();     // Se guarda la pagina actual para que persista entre escenas
         }
     }
 
@@ -89,6 +116,7 @@ public class RecipeBook : MonoBehaviour
     {
         currentPage = 0;
         bookOpened = false;
+        opening = false;
 
         StopAllCoroutines();
 
@@ -115,6 +143,7 @@ public class RecipeBook : MonoBehaviour
         bookAnimator.Update(0f);
         bookAnimator.Play("Cerrado", 0, 0f);
         bookAnimator.Update(0f);
+
         SavePage();
     }
 
@@ -122,9 +151,14 @@ public class RecipeBook : MonoBehaviour
     {
         if (bookOpened) return;          // ya estaba abierto: no repetir animación
 
+        RefreshAvailableRecipes();
+
         bookOpened = true;
+        opening = true;
+
         recipeContent.SetActive(false);  // nada de contenido hasta que acabe la animación
         bookAnimator.Play("AbrirLibro", 0, 0f);   // ← 0f, desde el principio
+        
         StartCoroutine(ShowFirstPageAfterDelay());
     }
 
@@ -141,7 +175,9 @@ public class RecipeBook : MonoBehaviour
 
         if (currentPage == 0) return;
 
-        RecipeComponent recipe = recipeBook.recipes[currentPage - 1];
+        if (currentPage > availableRecipes.Count) return;
+
+        RecipeComponent recipe = availableRecipes[currentPage - 1];
 
         recipeName.sprite = recipe.recipeName;
         recipeImage.sprite = recipe.bookSprite;
@@ -188,10 +224,24 @@ public class RecipeBook : MonoBehaviour
     private IEnumerator ShowFirstPageAfterDelay()
     {
         yield return new WaitForSeconds(animationDelay);
+
+        if (availableRecipes.Count == 0)
+        {
+            currentPage = 0;
+            recipeContent.SetActive(false);
+            opening = false;
+            SavePage();
+            yield break;
+        }
+
+        int savedPage = GameManager.Instance != null ? GameManager.Instance.recipeBookPage : 0;
+
         currentPage = (GameManager.Instance != null && GameManager.Instance.recipeBookPage > 0)
                       ? GameManager.Instance.recipeBookPage
                       : 1;
         ShowRecipe();
         SavePage();
+
+        opening = false;
     }
 }

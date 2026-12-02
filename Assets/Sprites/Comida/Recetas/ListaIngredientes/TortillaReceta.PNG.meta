@@ -1,82 +1,49 @@
 fileFormatVersion: 2
-guid: acc1fc500c3eb0d468a6d131e12a4a5c
+guid: 0715b3ef0d892bd45b5d319a00ac1fe7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9077608766498677021
-    second: TortillaReceta_0
+      213: 2533463934948295779
+    second: TortillaReceta 1_0
   - first:
-      213: -4518478647432929795
-    second: TortillaReceta_1
+      213: 3975159396721894293
+    second: TortillaReceta 1_1
   - first:
-      213: 794890208673629355
-    second: TortillaReceta_2
+      213: 7097825393225331253
+    second: TortillaReceta 1_2
   - first:
-      213: -6039163957788753351
-    second: TortillaReceta_3
+      213: -3466082882325166055
+    second: TortillaReceta 1_3
   - first:
-      213: -4462862467310581442
-    second: TortillaReceta_4
+      213: -1606707996115420269
+    second: TortillaReceta 1_4
   - first:
-      213: 1732611719663237279
-    second: TortillaReceta_5
+      213: 4503030652926891466
+    second: TortillaReceta 1_5
   - first:
-      213: -4609662695144101321
-    second: TortillaReceta_6
+      213: 1303503269620440985
+    second: TortillaReceta 1_6
   - first:
-      213: 6892491319144840874
-    second: TortillaReceta_7
+      213: 5147363537059764203
+    second: TortillaReceta 1_7
   - first:
-      213: 1447032417036778656
-    second: TortillaReceta_8
+      213: -3027421691617879959
+    second: TortillaReceta 1_8
   - first:
-      213: -1605062594274248015
-    second: TortillaReceta_9
+      213: -7449388790018254049
+    second: TortillaReceta 1_9
   - first:
-      213: -8320610615139303059
-    second: TortillaReceta_10
+      213: 7674718850250427982
+    second: TortillaReceta 1_10
   - first:
-      213: 7222495124249275577
-    second: TortillaReceta_11
+      213: 7079626964183275805
+    second: TortillaReceta 1_11
   - first:
-      213: -1032610546170792649
-    second: TortillaReceta_12
+      213: 500621798361561023
+    second: TortillaReceta 1_12
   - first:
-      213: 8640203033634328073
-    second: TortillaReceta_13
-  - first:
-      213: -4495184291755302946
-    second: TortillaReceta_14
-  - first:
-      213: 6694659517780117716
-    second: TortillaReceta_15
-  - first:
-      213: 2418273244786452264
-    second: TortillaReceta_16
-  - first:
-      213: 124384520768652443
-    second: TortillaReceta_17
-  - first:
-      213: -309686183868118839
-    second: TortillaReceta_18
-  - first:
-      213: -431418973419358432
-    second: TortillaReceta_19
-  - first:
-      213: 6457756420753994226
-    second: TortillaReceta_20
-  - first:
-      213: -800986695089593399
-    second: TortillaReceta_21
-  - first:
-      213: -5795493807197082870
-    second: TortillaReceta_22
-  - first:
-      213: -7963192456965637191
-    second: TortillaReceta_23
-  - first:
-      213: 6468943421996734940
-    second: TortillaReceta_24
+      213: -2139936961381206101
+    second: TortillaReceta 1_13
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -172,7 +139,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TortillaReceta_0
+      name: TortillaReceta 1_0
       rect:
         serializedVersion: 2
         x: 1093
@@ -187,14 +154,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d112021f3152afd70800000000000000
-      internalID: 9077608766498677021
+      spriteID: 3644bd5a60ca82320800000000000000
+      internalID: 2533463934948295779
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_1
+      name: TortillaReceta 1_1
       rect:
         serializedVersion: 2
         x: 1129
@@ -209,14 +176,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dfd929e2c932b41c0800000000000000
-      internalID: -4518478647432929795
+      spriteID: 5932a27f86a9a2730800000000000000
+      internalID: 3975159396721894293
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_2
+      name: TortillaReceta 1_2
       rect:
         serializedVersion: 2
         x: 1167
@@ -231,14 +198,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ba48d6bee64080b00800000000000000
-      internalID: 794890208673629355
+      spriteID: 53271f8d69a808260800000000000000
+      internalID: 7097825393225331253
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_3
+      name: TortillaReceta 1_3
       rect:
         serializedVersion: 2
         x: 1028
@@ -253,14 +220,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 932c8a39064903ca0800000000000000
-      internalID: -6039163957788753351
+      spriteID: 91842fc8bfff5efc0800000000000000
+      internalID: -3466082882325166055
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_4
+      name: TortillaReceta 1_4
       rect:
         serializedVersion: 2
         x: 1075
@@ -275,14 +242,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3987823b3ab012c0800000000000000
-      internalID: -4462862467310581442
+      spriteID: 39bb2c91793d3b9e0800000000000000
+      internalID: -1606707996115420269
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_5
+      name: TortillaReceta 1_5
       rect:
         serializedVersion: 2
         x: 904
@@ -297,14 +264,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f98b434ed297b0810800000000000000
-      internalID: 1732611719663237279
+      spriteID: ac51760558afd7e30800000000000000
+      internalID: 4503030652926891466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_6
+      name: TortillaReceta 1_6
       rect:
         serializedVersion: 2
         x: 965
@@ -319,20 +286,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 73ae099a3303700c0800000000000000
-      internalID: -4609662695144101321
+      spriteID: 99f59454159f61210800000000000000
+      internalID: 1303503269620440985
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_7
+      name: TortillaReceta 1_7
       rect:
         serializedVersion: 2
         x: 1068
-        y: 693
+        y: 703
         width: 89
-        height: 73
+        height: 63
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -341,36 +308,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aae7717365c07af50800000000000000
-      internalID: 6892491319144840874
+      spriteID: be7de347ddb1f6740800000000000000
+      internalID: 5147363537059764203
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_8
-      rect:
-        serializedVersion: 2
-        x: 1271
-        y: 700
-        width: 59
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0acb3fb0154e41410800000000000000
-      internalID: 1447032417036778656
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_9
+      name: TortillaReceta 1_8
       rect:
         serializedVersion: 2
         x: 880
@@ -385,14 +330,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ba3402131ca9b9e0800000000000000
-      internalID: -1605062594274248015
+      spriteID: 968ddcde2007cf5d0800000000000000
+      internalID: -3027421691617879959
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_10
+      name: TortillaReceta 1_9
       rect:
         serializedVersion: 2
         x: 992
@@ -407,14 +352,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d610742eab0478c80800000000000000
-      internalID: -8320610615139303059
+      spriteID: f1b5f213d547e9890800000000000000
+      internalID: -7449388790018254049
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_11
+      name: TortillaReceta 1_10
       rect:
         serializedVersion: 2
         x: 1028
@@ -429,36 +374,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9bc6ed09c057b3460800000000000000
-      internalID: 7222495124249275577
+      spriteID: e4ecb24c124128a60800000000000000
+      internalID: 7674718850250427982
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_12
-      rect:
-        serializedVersion: 2
-        x: 1245
-        y: 703
-        width: 25
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 735fa24ed2e6ba1f0800000000000000
-      internalID: -1032610546170792649
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_13
+      name: TortillaReceta 1_11
       rect:
         serializedVersion: 2
         x: 900
@@ -473,20 +396,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 90ec60f91ea28e770800000000000000
-      internalID: 8640203033634328073
+      spriteID: d19db66e633ef3260800000000000000
+      internalID: 7079626964183275805
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_14
+      name: TortillaReceta 1_12
       rect:
         serializedVersion: 2
         x: 925
-        y: 664
+        y: 596
         width: 47
-        height: 49
+        height: 117
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -495,14 +418,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: edf520204b5ed91c0800000000000000
-      internalID: -4495184291755302946
+      spriteID: fb7782a8fd092f600800000000000000
+      internalID: 500621798361561023
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TortillaReceta_15
+      name: TortillaReceta 1_13
       rect:
         serializedVersion: 2
         x: 973
@@ -517,206 +440,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4d8c8719c5538ec50800000000000000
-      internalID: 6694659517780117716
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_16
-      rect:
-        serializedVersion: 2
-        x: 1042
-        y: 630
-        width: 49
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 827e35d14be6f8120800000000000000
-      internalID: 2418273244786452264
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_17
-      rect:
-        serializedVersion: 2
-        x: 1103
-        y: 649
-        width: 48
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b9409f70017e9b100800000000000000
-      internalID: 124384520768652443
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_18
-      rect:
-        serializedVersion: 2
-        x: 1151
-        y: 668
-        width: 56
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9c8c1ba7e06c3bbf0800000000000000
-      internalID: -309686183868118839
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_19
-      rect:
-        serializedVersion: 2
-        x: 1205
-        y: 666
-        width: 50
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 027b9fbbaba430af0800000000000000
-      internalID: -431418973419358432
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_20
-      rect:
-        serializedVersion: 2
-        x: 1037
-        y: 656
-        width: 10
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2f13a01004f8e9950800000000000000
-      internalID: 6457756420753994226
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_21
-      rect:
-        serializedVersion: 2
-        x: 944
-        y: 595
-        width: 44
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9c3ee5938d252e4f0800000000000000
-      internalID: -800986695089593399
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_22
-      rect:
-        serializedVersion: 2
-        x: 984
-        y: 609
-        width: 28
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a0baa049615429fa0800000000000000
-      internalID: -5795493807197082870
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_23
-      rect:
-        serializedVersion: 2
-        x: 1009
-        y: 616
-        width: 42
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bb3e74b6ae0d7190800000000000000
-      internalID: -7963192456965637191
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TortillaReceta_24
-      rect:
-        serializedVersion: 2
-        x: 924
-        y: 591
-        width: 17
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd91734b4cd46c950800000000000000
-      internalID: 6468943421996734940
+      spriteID: ba7f427ebaa6d42e0800000000000000
+      internalID: -2139936961381206101
       vertices: []
       indices: 
       edges: []
@@ -735,31 +460,20 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      TortillaReceta_0: 9077608766498677021
-      TortillaReceta_1: -4518478647432929795
-      TortillaReceta_10: -8320610615139303059
-      TortillaReceta_11: 7222495124249275577
-      TortillaReceta_12: -1032610546170792649
-      TortillaReceta_13: 8640203033634328073
-      TortillaReceta_14: -4495184291755302946
-      TortillaReceta_15: 6694659517780117716
-      TortillaReceta_16: 2418273244786452264
-      TortillaReceta_17: 124384520768652443
-      TortillaReceta_18: -309686183868118839
-      TortillaReceta_19: -431418973419358432
-      TortillaReceta_2: 794890208673629355
-      TortillaReceta_20: 6457756420753994226
-      TortillaReceta_21: -800986695089593399
-      TortillaReceta_22: -5795493807197082870
-      TortillaReceta_23: -7963192456965637191
-      TortillaReceta_24: 6468943421996734940
-      TortillaReceta_3: -6039163957788753351
-      TortillaReceta_4: -4462862467310581442
-      TortillaReceta_5: 1732611719663237279
-      TortillaReceta_6: -4609662695144101321
-      TortillaReceta_7: 6892491319144840874
-      TortillaReceta_8: 1447032417036778656
-      TortillaReceta_9: -1605062594274248015
+      TortillaReceta 1_0: 2533463934948295779
+      TortillaReceta 1_1: 3975159396721894293
+      TortillaReceta 1_10: 7674718850250427982
+      TortillaReceta 1_11: 7079626964183275805
+      TortillaReceta 1_12: 500621798361561023
+      TortillaReceta 1_13: -2139936961381206101
+      TortillaReceta 1_2: 7097825393225331253
+      TortillaReceta 1_3: -3466082882325166055
+      TortillaReceta 1_4: -1606707996115420269
+      TortillaReceta 1_5: 4503030652926891466
+      TortillaReceta 1_6: 1303503269620440985
+      TortillaReceta 1_7: 5147363537059764203
+      TortillaReceta 1_8: -3027421691617879959
+      TortillaReceta 1_9: -7449388790018254049
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
