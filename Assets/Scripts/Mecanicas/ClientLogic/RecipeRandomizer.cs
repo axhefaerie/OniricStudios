@@ -29,28 +29,42 @@ public class RecipeRandomizer : MonoBehaviour
     private bool orderCompleted = false;
     public bool OrderCompleted => orderCompleted;
 
-    private string orderText;       // Guarda el texto de pedido
+    public string orderText;       // Guarda el texto de pedido
 
 
     private void Start()
     {
         if (customerType != null && clientName != null) { clientName.text = customerType.customerName; }
 
-        if (requestedRecipe != null) { DisplayOrder(); return; }
+        if (requestedRecipe != null && !string.IsNullOrEmpty(orderText)) 
+        { 
+            DisplayOrder(); 
+            return; 
+        }
 
         if (GameManager.Instance != null && GameManager.Instance.requestedRecipe != null )
         {
             // Carga los datos del pedido entre escenas para que no se pierdan
-            requestedRecipe = GameManager.Instance.requestedRecipe;
-            requestedFlower = GameManager.Instance.requestedFlower;
-            orderText = GameManager.Instance.orderText;
-            DisplayOrder();
+            RestoreOrder( GameManager.Instance.requestedRecipe, GameManager.Instance.requestedFlower, GameManager.Instance.orderText);
         }
         else
         {
             // Si es un cliente nuevo, genera una receta aleatoria
             GenerateRandomRecipe();
         }
+    }
+
+    // Restaura un pedido guardado (receta, flor y texto) y lo muestra
+    public void RestoreOrder(RecipeComponent recipe, IngredientComponent flower, string text)
+    {
+        requestedRecipe = recipe;
+        requestedFlower = flower;
+
+        // Si por lo que sea el texto llegó vacío, se reconstruye
+        orderText = !string.IsNullOrEmpty(text) ? text : BuildOrderText(recipe, flower);
+
+        orderCompleted = false;
+        DisplayOrder();
     }
 
     // Escoge una receta aleatoria del libro de recetas
@@ -90,10 +104,31 @@ public class RecipeRandomizer : MonoBehaviour
         orderCompleted = false;
     }
 
+    private string BuildOrderText(RecipeComponent recipe, IngredientComponent flower, Preference chosen = null)
+    {
+        if (recipe == null) return "";
+
+        string text;
+
+        if (customerType != null && customerType.isSpecial)
+        {
+            text = chosen != null ? chosen.preferenceText : "";
+        }
+        else
+        {
+            string prefix = chosen != null ? chosen.preferenceText : "";
+            text = prefix + recipe.name;
+        }
+
+        if (flower != null) { text += " y " + flower.name; }
+
+        return text;
+    }
+
     private void DisplayOrder()
     {
         if (recipeText != null) {recipeText.text = orderText; }
-        if (balloon != null) {balloon.SetActive(true); }
+      //  if (balloon != null) {balloon.SetActive(true); }
 }
 
     // Comprueba la receta entregada
@@ -168,6 +203,9 @@ public class RecipeRandomizer : MonoBehaviour
     private IEnumerator RestoreOrderText()
     {
         yield return new WaitForSeconds(2f);   // 2 segundos mostrando "mal"
+
+        if (string.IsNullOrEmpty(orderText)) { yield break; }
+
         if (!orderCompleted && recipeText != null)
             recipeText.text = orderText;
     }

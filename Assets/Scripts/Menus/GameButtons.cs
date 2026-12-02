@@ -89,15 +89,25 @@ public class GameButtons : MonoBehaviour
     {
         panelLibroRecetas.SetActive(true);
 
-        recipeBook.bookOpened = true;
-        recipeBook.bookAnimator.Play("AbrirLibro", 0, 1f);
+        if (recipeBook == null || !recipeBook.gameObject.activeInHierarchy)
+        { 
+            recipeBook = panelLibroRecetas.GetComponentInChildren<RecipeBook>(true); 
+        }
+
+        if (recipeBook == null)
+        {
+            return;
+        }
+
+        //recipeBook.bookOpened = true;
+        recipeBook.OpenBook();
 
     }
 
     public void CerrarLibroRecetas()
     {
         panelLibroRecetas.SetActive(false);
-        recipeBook.bookOpened = false;
+        recipeBook.CloseBook();
     }
 
     public void GoToCook()

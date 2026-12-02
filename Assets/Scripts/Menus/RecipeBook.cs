@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
@@ -19,28 +19,36 @@ public class RecipeBook : MonoBehaviour
     private int currentPage = 0;
     public bool bookOpened = false;
     public float animationDelay = 0.5f; // Tiempo que tarda el texto en mostrarse tras abrirse el libro
+    private bool opening = false;
 
+    void Awake()
+    {
+        if (bookAnimator == null) bookAnimator = GetComponentInChildren<Animator>(true);
+        if (recipeContent == null) recipeContent = gameObject;
+      //  if (recipeName == null) recipeName = FindChildImage("RecipeName");
+    }
     void Start()
     {
-        ShowRecipe();
+        currentPage = 0;
+        bookOpened = false;
+        OpenBook();
     }
 
     public void NextPage() // Para pasar a la siguiente pag
     {
+        if (opening) { return; }
         if (currentPage < recipeBook.recipes.Count)
         {
-            currentPage++;
-
             if (!bookOpened) // Animacion de abrir libro
-            {             
-                bookOpened = true;
-                bookAnimator.Play("AbrirLibro", 0, 0f);
-                StartCoroutine(ShowRecipeAfterDelay());
+            {
+                OpenBook();
             }
             else
             {
+                currentPage++;
                 ShowRecipe();
             }
+            SavePage();     // Se guarda la pagina actual para que persista entre escenas
         }
     }
 
@@ -48,6 +56,7 @@ public class RecipeBook : MonoBehaviour
     IEnumerator ShowRecipeAfterDelay()
     {
         yield return new WaitForSeconds(animationDelay);
+        currentPage = 1;
         ShowRecipe();
     }
 
@@ -62,8 +71,17 @@ public class RecipeBook : MonoBehaviour
                 bookAnimator.Play("CerrarLibro", 0, 0f);
                 bookOpened = false;
             }
+           
+            ShowRecipe();       // Se muestra la receta
+            SavePage();     // Se guarda la pagina actual para que persista entre escenas
+        }
+    }
 
-            ShowRecipe();
+    private void SavePage()
+    {
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.recipeBookPage = currentPage;
         }
     }
 
@@ -77,7 +95,7 @@ public class RecipeBook : MonoBehaviour
         // Ocultar el contenido
         recipeContent.SetActive(false);
 
-        // Borrar los ingredientes de la �ltima receta
+        // Borrar los ingredientes de la última receta
         /*
         foreach (Transform child in ingredientsContainer)
         {
@@ -92,11 +110,28 @@ public class RecipeBook : MonoBehaviour
 
         recipeIngredientsImage.sprite = null;
 
-        // Reiniciar completamente la animaci�n
+        // Reiniciar completamente la animación
         bookAnimator.Rebind();
         bookAnimator.Update(0f);
         bookAnimator.Play("Cerrado", 0, 0f);
         bookAnimator.Update(0f);
+        SavePage();
+    }
+
+    public void OpenBook()
+    {
+        if (bookOpened) return;          // ya estaba abierto: no repetir animación
+
+        bookOpened = true;
+        recipeContent.SetActive(false);  // nada de contenido hasta que acabe la animación
+        bookAnimator.Play("AbrirLibro", 0, 0f);   // ← 0f, desde el principio
+        StartCoroutine(ShowFirstPageAfterDelay());
+    }
+
+    public void CloseBook()
+    {
+        bookOpened = false;
+        SavePage();
     }
 
 
@@ -150,4 +185,13 @@ public class RecipeBook : MonoBehaviour
             .SetIngredient(ingredient);
     }
     */
+    private IEnumerator ShowFirstPageAfterDelay()
+    {
+        yield return new WaitForSeconds(animationDelay);
+        currentPage = (GameManager.Instance != null && GameManager.Instance.recipeBookPage > 0)
+                      ? GameManager.Instance.recipeBookPage
+                      : 1;
+        ShowRecipe();
+        SavePage();
+    }
 }

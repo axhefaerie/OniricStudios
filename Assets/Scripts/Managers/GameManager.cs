@@ -56,6 +56,9 @@ public class GameManager : MonoBehaviour
     public int totalMoney = 0;
     public int currentTip = 0;
 
+    // PAGINA DEL LIBRO DE RECETSA
+    public int recipeBookPage = 0;   // está primero en 0 sin abrir
+
     private void Awake()
     {
         if (Instance != null && Instance != this)

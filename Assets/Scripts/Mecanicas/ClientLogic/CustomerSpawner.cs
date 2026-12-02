@@ -48,8 +48,8 @@ public class CustomerSpawner : MonoBehaviour
     // Variables de animación de salida
     // Variables de animación de salida
     public float exitHoldBefore = 0.1f;      // espera antes de empezar a irse
-    public float exitFadeDuration = 1.2f;    // sprite real a negro
-    public float exitSilhouetteFadeOut = 0.8f; // negro a transparente
+    public float exitFadeDuration = 0.6f;    // sprite real a negro
+    public float exitSilhouetteFadeOut = 0.3f; // negro a transparente
     public string bellSound2 = "campanita2"; // suena al desaparecer del todo
     public float nextCustomerDelay = 0.6f;  // espera antes del siguiente
 
@@ -61,7 +61,10 @@ public class CustomerSpawner : MonoBehaviour
     public float probabilityNoTip = 0.00f;
     private void Start()
     {
-        if (GameManager.Instance.nextNormalsTarget <= 0) { GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); }
+        if (GameManager.Instance.nextNormalsTarget <= 0) 
+        { 
+            GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); 
+        }
 
         GameManager.Instance.totalSpecialCustomers = specialCustomers.Count;    // Se cuenta la cantidad de especiales que hay en el juego
 
@@ -76,26 +79,44 @@ public class CustomerSpawner : MonoBehaviour
     {
         if (currentCustomer != null) { Destroy(currentCustomer); }
 
-        CustomerType type = GameManager.Instance.customerType;
+        var gm = GameManager.Instance;
+        CustomerType type = gm.customerType;
         Vector3 pos = type != null ? type.spawnPosition : spawnPoint.position;
 
         currentCustomer = Instantiate(customerPrefab, pos, Quaternion.identity);
 
         // Restaurar el tipo de cliente guardado
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
-        randomizer.customerType = GameManager.Instance.customerType;
-        randomizer.requestedFlower = GameManager.Instance.requestedFlower;
-
-        // Restaurar el sprite guardado
-        currentCustomer.GetComponent<SpriteRenderer>().sprite = GameManager.Instance.customerSprite;
+        randomizer.customerType = gm.customerType;
 
         // Restaurar la receta pedida SIN generar una nueva
-        randomizer.requestedRecipe = GameManager.Instance.requestedRecipe;
+        randomizer.RestoreOrder(gm.requestedRecipe, gm.requestedFlower, gm.orderText);
 
-        // Restaurar el texto del globo (preferencia o nombre de receta)
-        recipeText.text = GameManager.Instance.recipeText;
+        // Globo visible otra vez
+        if (randomizer.balloon != null) randomizer.balloon.SetActive(true);
+        if (recipeText != null)
+        {
+            recipeText.gameObject.SetActive(true);
+            recipeText.text = gm.orderText;
+        }
+
+        // Fallos que llevaba acumulados con este cliente
+        gm.wrongDeliveries = gm.wrongDeliveries;
+
+        // Temporizador: continúa, no reinicia
+        if (gm.remainingTime <= 0f) gm.remainingTime = gm.maxTime;
+        gm.timerRunning = true;
+        gm.customerTimedOut = false;
+
+        if (timerBar != null)
+        {
+            timerBar.maxValue = gm.maxTime;
+            timerBar.value = gm.remainingTime;
+        }
+
 
         changingCustomer = false;
+        spawning = false;
     }
 
     // Genera aleatoriamente un cliente
@@ -123,9 +144,16 @@ public class CustomerSpawner : MonoBehaviour
         Vector3 pos = type.spawnPosition;
         currentCustomer = Instantiate(customerPrefab, pos, Quaternion.identity);
 
+        // Se resetea el libro de recetas para que vuelva a aparecer en la primera pagina
+        if (GameManager.Instance != null) { GameManager.Instance.recipeBookPage = 0; }
+        var book = FindObjectOfType<RecipeBook>();
+        if (book != null) book.ResetBook();
+
         // Sprite desde el CustomerType
         var sr = currentCustomer.GetComponent<SpriteRenderer>();
         sr.sprite = type.sprite;
+        sr.color = new Color(0f, 0f, 0f, 0f);   // invisible desde el frame 0
+        sr.enabled = false;
 
         // Asignar el tipo ANTES de generar la receta
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
@@ -141,7 +169,9 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.customerType = type;
         GameManager.Instance.customerSprite = type.sprite;
         GameManager.Instance.requestedRecipe = randomizer.requestedRecipe;
-        GameManager.Instance.recipeText = recipeText.text;
+        GameManager.Instance.requestedFlower = randomizer.requestedFlower;
+        GameManager.Instance.orderText = randomizer.orderText;
+        GameManager.Instance.recipeText = randomizer.orderText;
         GameManager.Instance.hasCustomer = true;
 
         // Reiniciar temporizador, lo gestiona el gamemanager para que sobreviva al cambio de escena
@@ -183,6 +213,11 @@ public class CustomerSpawner : MonoBehaviour
     private void Update()
     {
         if (GameManager.Instance == null) return;
+        if (timerBar != null)
+        {
+            timerBar.maxValue = GameManager.Instance.maxTime;
+            timerBar.value = GameManager.Instance.remainingTime;
+        }
         if (GameManager.Instance.customerTimedOut && !changingCustomer)
         {
             GameManager.Instance.customerTimedOut = false;
@@ -195,7 +230,6 @@ public class CustomerSpawner : MonoBehaviour
     public void OnCustomerServed()
     {
         if (changingCustomer) return;
-
         // Se atribuye puntuación al cliente segun los intentos del jugador
         AwardStars();
         GiveTip();
@@ -220,6 +254,7 @@ public class CustomerSpawner : MonoBehaviour
     public void OnCustomerWrongDelivery()
     {
         if (changingCustomer) return;
+        if (currentCustomer == null) return;
 
         GameManager.Instance.wrongDeliveries++;
 
@@ -230,7 +265,14 @@ public class CustomerSpawner : MonoBehaviour
         }
         else 
         {
-            currentCustomer.GetComponent<RecipeRandomizer>().OnWrongPlate();
+            var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
+            var clientComp = currentCustomer.GetComponent<ClientComponent>();
+            if (clientComp != null)
+            {
+                clientComp.ShowAngry();
+                StartCoroutine(RestoreAngryAfterDelay(clientComp, 1.5f));
+            }
+            if (randomizer != null) { randomizer.OnWrongPlate(); }
             // si no llega a 3, no pasa nada: el cliente sigue esperando
         }
     }
@@ -250,8 +292,7 @@ public class CustomerSpawner : MonoBehaviour
 
         if (type.stealsAllMoney)
         {
-            Debug.Log(type.customerName + " te ha robado toda la propina! "
-                + GameManager.Instance.totalMoney + "pabo");
+            Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + "pabo");
 
             GameManager.Instance.totalMoney = 0;
             GameManager.Instance.currentTip = 0;
@@ -261,6 +302,12 @@ public class CustomerSpawner : MonoBehaviour
         MarkCustomerHandled();  // Se marca como atendido
 
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
+        var clientComp = currentCustomer.GetComponent<ClientComponent>();
+        if (clientComp != null) 
+        { 
+            clientComp.ShowAngry(); 
+        }
+
         if (randomizer != null)
         {
             randomizer.ShowWrongTooMany();   // frase de despedida en el bocadillo del cliente
@@ -283,7 +330,10 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.totalStarsPossible += 3;
         MarkCustomerHandled();  // se cmarca como ateniddo
 
-        recipeText.text = "Que tardon... Me piro";
+        var clientComp = currentCustomer != null ? currentCustomer.GetComponent<ClientComponent>() : null;
+        if (clientComp != null) { clientComp.ShowAngry(); }
+        
+        if (recipeText != null) { recipeText.text = "Que tardón... Me piro"; }
 
         // Liberar el cliente guardado
         GameManager.Instance.hasCustomer = false;
@@ -383,7 +433,14 @@ public class CustomerSpawner : MonoBehaviour
         yield return StartCoroutine(DespawnAnimation(customer, sr));
     }
 
-    // Al cambi
+    // Se cambia al sprite normal despues de un poco
+    private IEnumerator RestoreAngryAfterDelay(ClientComponent clientComp, float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        if (clientComp != null) { clientComp.RestoreNormalSprite(); }
+    }
+
+    // Al cambiar de cliente se espera un poco
     private IEnumerator ChangeCustomerAfterDelay(RecipeRandomizer randomizer)
     {
         GameObject customer = currentCustomer;
@@ -398,7 +455,7 @@ public class CustomerSpawner : MonoBehaviour
         yield return new WaitForSeconds(eatingDuration);
 
         // Se pone de nuevo el sprite normal
-        if (clientComp != null) {clientComp.SetEating(false); }
+        if (clientComp != null) { clientComp.ShowHappy(); }
 
         // Mostrarlo otra vez con el diálogo de acierto
         if (randomizer != null)
@@ -418,11 +475,15 @@ public class CustomerSpawner : MonoBehaviour
         yield return StartCoroutine(DespawnAnimation(customer, sr));
     }
 
+    // Metidi qye ejecuta la animacion de entrada de los personajkes
     private IEnumerator SpawnAnimation(GameObject customer, SpriteRenderer sr, Sprite finalSprite)
     {
         if (sr == null) yield break;
 
         spawnAnimating = true;
+        sr.enabled = true;                 // ahora sí se puede dibujar
+        sr.sprite = finalSprite;
+        sr.color = new Color(0f, 0f, 0f, 0f);
 
         var randomizer = customer.GetComponent<RecipeRandomizer>();
         var blink = customer.GetComponent<ClientBlink>();
@@ -496,6 +557,7 @@ public class CustomerSpawner : MonoBehaviour
         }
     }
 
+    // Método que ejecuta la animación de salida de los personajes
     private IEnumerator DespawnAnimation(GameObject customer, SpriteRenderer sr)
     {
         if (sr == null) yield break;

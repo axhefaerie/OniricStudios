@@ -116,10 +116,10 @@ TextureImporter:
       name: Santiago_0
       rect:
         serializedVersion: 2
-        x: 932
-        y: 233
-        width: 900
-        height: 1577
+        x: 886
+        y: 229
+        width: 932
+        height: 1656
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

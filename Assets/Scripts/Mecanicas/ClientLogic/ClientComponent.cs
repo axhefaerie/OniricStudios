@@ -54,6 +54,7 @@ public class ClientComponent : MonoBehaviour
         }
     }
 
+    // Este método cambia al sprite de Comer del CustomerType
     public void SetEating(bool eating)
     {
         if (sr == null) { return; }
@@ -84,6 +85,49 @@ public class ClientComponent : MonoBehaviour
             // Se aplica la vibración
             if (shake != null) { shake.Shake(); }
         }
+    }
+
+    // Este método cambia al sprite feliz tras entregar el pedido correcto
+    public void ShowHappy()
+    {
+        if (sr == null) { return; }
+        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+        if (type == null || type.happySprite == null) { return; }
+
+        if (blink != null) { blink.SetPaused(true); }
+        sr.sprite = type.happySprite;
+        if (shake != null) { shake.Shake(); }
+    }
+
+    public void ShowAngry()
+    {
+        if (sr == null) { return; }
+        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+        if (type == null || type.angrySprite == null) { return; }
+
+        if (blink != null) { blink.SetPaused(true); }
+        sr.sprite = type.angrySprite;
+        if (shake != null) { shake.Shake(); }
+    }
+
+    // Vuelve al sprite normal y reactiva el blink
+    public void RestoreNormalSprite()
+    {
+        if (sr == null) { return; }
+        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+
+        if (blink != null)
+        {
+            blink.SetPaused(false);
+            blink.ForceOpen();
+            if(type != null && type.sprite != null) { sr.sprite = type.sprite; }
+        }
+        else if (type != null && type.sprite != null)
+        {
+            sr.sprite = type.sprite;
+        }
+
+        if (shake != null) { shake.Shake(); }
     }
 }
 

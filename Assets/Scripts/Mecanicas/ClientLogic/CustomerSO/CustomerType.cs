@@ -10,7 +10,10 @@ public class CustomerType : ScriptableObject
     public Sprite sprite;       // aspecto normal
     public Sprite blinkSprite; // sprite de cliente con ojos cerados
     public Sprite eatSprite; // sprite de cliente comiendo
-    public Sprite iconMobileSprite;
+
+    public Sprite iconMobileSprite;     // icono del movil
+    public Sprite happySprite;           // si se entrega bien
+    public Sprite angrySprite;   // si se entrega mal
 
     public bool isSpecial;  // true si es especial
 

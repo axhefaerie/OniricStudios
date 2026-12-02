@@ -14,10 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   customerName: Zoimbecil
   sprite: {fileID: 5770581514594138179, guid: ea2b786a8c3681040992d746b468667b, type: 3}
-  blinkSprite: {fileID: 5770581514594138179, guid: ea2b786a8c3681040992d746b468667b, type: 3}
-  eatSprite: {fileID: 5770581514594138179, guid: ea2b786a8c3681040992d746b468667b, type: 3}
+  blinkSprite: {fileID: 3120461790115762745, guid: 88b7c60cef7254949b0c96d656f4d098, type: 3}
+  eatSprite: {fileID: -2681971295933198080, guid: 28b4470bef9ac9743aa416e05fbe47aa, type: 3}
   iconMobileSprite: {fileID: -4774336441641080861, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: 160701667991050813, guid: 7a4143381ad879d47be57ebaebbaa852, type: 3}
+  angrySprite: {fileID: 1849451758110533536, guid: dbca81a1e8d37ee44bfd6c51fa6e32ab, type: 3}
   isSpecial: 0
+  probabilityNoTip: 0
+  stealsAllMoney: 0
   spawnPosition: {x: -1, y: -0.3450264, z: 0}
   preferences:
   - {fileID: 11400000, guid: 228a2d86645509544abe9ab6f1bd6101, type: 2}
