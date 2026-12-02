@@ -720,9 +720,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Buttons, Assembly-CSharp
-        m_MethodName: CerrarLibroRecetas
+      - m_Target: {fileID: 7725920754105538716}
+        m_TargetAssemblyTypeName: RecipeBook, Assembly-CSharp
+        m_MethodName: NextPage
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1668,4 +1668,5 @@ MonoBehaviour:
   recipeIngredientsImage: {fileID: 571982242417698546}
   recipeContent: {fileID: 6130412341513674577}
   bookAnimator: {fileID: 8446249975927710551}
+  bookOpened: 0
   animationDelay: 0.3

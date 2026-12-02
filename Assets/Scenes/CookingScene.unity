@@ -3987,7 +3987,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b86c4ede1649ce4180ec243fe7b7cbd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  trashSfx: 
 --- !u!212 &840580068
 SpriteRenderer:
   m_ObjectHideFlags: 0

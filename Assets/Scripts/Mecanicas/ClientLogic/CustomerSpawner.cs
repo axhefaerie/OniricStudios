@@ -56,6 +56,9 @@ public class CustomerSpawner : MonoBehaviour
     // Variable de lectura
     public bool IsChangingCustomer => changingCustomer;
 
+    //variables para las propinas(cada cliente tiene una probabilidad de dar propina)
+    [Range(0f, 1f)]
+    public float probabilityNoTip = 0.00f;
     private void Start()
     {
         if (GameManager.Instance.nextNormalsTarget <= 0) { GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); }
@@ -102,8 +105,8 @@ public class CustomerSpawner : MonoBehaviour
         if (spawnAnimating) return;
         spawning = true;
 
-        wrongDeliveries = 0;
-       
+        GameManager.Instance.wrongDeliveries = 0;
+
         if (currentCustomer != null)
         {
             Destroy(currentCustomer);
@@ -195,6 +198,7 @@ public class CustomerSpawner : MonoBehaviour
 
         // Se atribuye puntuación al cliente segun los intentos del jugador
         AwardStars();
+        GiveTip();
         MarkCustomerHandled();
 
         // Se para el tiempo
@@ -217,9 +221,9 @@ public class CustomerSpawner : MonoBehaviour
     {
         if (changingCustomer) return;
 
-        wrongDeliveries++;
+        GameManager.Instance.wrongDeliveries++;
 
-        if (wrongDeliveries >= maxWrongDeliveries)
+        if (GameManager.Instance.wrongDeliveries >= maxWrongDeliveries)
         {
             // Se acabaron los intentos: el cliente se va
             OnCustomerWrongTooMany();   
@@ -241,6 +245,19 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.totalStarsEarned -= 1;
         // Se suma 3 a la puntuación global (la máxima posible de la partida)
         GameManager.Instance.totalStarsPossible += 3;
+
+        CustomerType type = currentCustomer.GetComponent<RecipeRandomizer>().customerType;
+
+        if (type.stealsAllMoney)
+        {
+            Debug.Log(type.customerName + " te ha robado toda la propina! "
+                + GameManager.Instance.totalMoney + "pabo");
+
+            GameManager.Instance.totalMoney = 0;
+            GameManager.Instance.currentTip = 0;
+        }
+
+
         MarkCustomerHandled();  // Se marca como atendido
 
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
@@ -295,15 +312,46 @@ public class CustomerSpawner : MonoBehaviour
     // Este método permite atribuir una puntuación al jugador para posteriormente decidir si ha ganado o perdido
     private void AwardStars()
     {
+        int wrong = GameManager.Instance.wrongDeliveries;
         int stars;
-        if (wrongDeliveries == 0) stars = 3;
-        else if (wrongDeliveries == 1) stars = 2;
-        else if (wrongDeliveries == 2) stars = 1;
+
+        if (wrong == 0) stars = 3;
+        else if (wrong == 1) stars = 2;
+        else if (wrong == 2) stars =1;
         else stars = -1;
 
         GameManager.Instance.totalStarsEarned += stars;
         GameManager.Instance.totalStarsPossible += 3;   // siempre suma 3 posibles
         
+    }
+
+    //metodo para calcular las propinas
+    private void GiveTip()
+    {
+        CustomerType type = currentCustomer.GetComponent<RecipeRandomizer>().customerType;
+
+        // Comprobar si el cliente no quiere dejar propina
+        if (Random.value < type.probabilityNoTip)
+        {
+            GameManager.Instance.currentTip = 0;
+            Debug.Log(type.customerName + " no deja propina.");
+            return;
+        }
+
+        int wrong = GameManager.Instance.wrongDeliveries;
+        int tip;
+
+        if (wrong == 0) tip = Random.Range(7, 11);
+        else if (wrong == 1) tip = Random.Range(4, 8);
+        else if (wrong == 2) tip = Random.Range(1, 5);
+        else tip = 0;
+
+        GameManager.Instance.currentTip = tip;
+        GameManager.Instance.totalMoney += tip;
+
+        Debug.Log("CLIENTE: " + type.customerName);
+        Debug.Log("PROPINA: " + tip + " €");
+        Debug.Log("DINERO TOTAL: " + GameManager.Instance.totalMoney + " €");
     }
 
     // Este metodo termina el juego y cambia la escena para mostrar los resultados

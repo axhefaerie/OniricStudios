@@ -4641,6 +4641,7 @@ MonoBehaviour:
   exitSilhouetteFadeOut: 0.8
   bellSound2: campanita2
   nextCustomerDelay: 0.6
+  probabilityNoTip: 0
 --- !u!1 &845614049
 GameObject:
   m_ObjectHideFlags: 0
@@ -11403,6 +11404,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1680314696}
   - component: {fileID: 1680314695}
+  - component: {fileID: 1680314697}
   m_Layer: 0
   m_Name: Tip
   m_TagString: Untagged
@@ -11480,6 +11482,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1346210860}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1680314697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680314694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea5b311c04855224eaf8ef578054389a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  jarRenderer: {fileID: 1680314695}
+  jarSprites:
+  - {fileID: 21300000, guid: 67cc3d58e66b47b489a36f06cbcb0ba6, type: 3}
+  - {fileID: 21300000, guid: 92a9cd58636e7a146a17c087617ff80c, type: 3}
+  - {fileID: 21300000, guid: d9b72ed6518c58f4c8dbefa870e79f19, type: 3}
+  - {fileID: 21300000, guid: 04325bc601ee8034c8a0010d1b489e48, type: 3}
+  - {fileID: 21300000, guid: caaf11283c357d240998d27f1f91beb2, type: 3}
+  maxMoney: 30
 --- !u!1 &1684739378
 GameObject:
   m_ObjectHideFlags: 0
@@ -14894,6 +14916,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1834585201}
+    - target: {fileID: 4592131406417531643, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: CerrarLibroRecetas
+      objectReference: {fileID: 0}
+    - target: {fileID: 4592131406417531643, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameButtons, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 5448145433812605516, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
       propertyPath: m_Pivot.x
       value: 0

@@ -17,7 +17,7 @@ public class RecipeBook : MonoBehaviour
     public Animator bookAnimator; // Animator del libro
 
     private int currentPage = 0;
-    private bool bookOpened = false;
+    public bool bookOpened = false;
     public float animationDelay = 0.5f; // Tiempo que tarda el texto en mostrarse tras abrirse el libro
 
     void Start()
@@ -98,6 +98,7 @@ public class RecipeBook : MonoBehaviour
         bookAnimator.Play("Cerrado", 0, 0f);
         bookAnimator.Update(0f);
     }
+
 
     void ShowRecipe()
     {

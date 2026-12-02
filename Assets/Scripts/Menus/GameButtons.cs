@@ -88,13 +88,16 @@ public class GameButtons : MonoBehaviour
     public void AbrirLibroRecetas()
     {
         panelLibroRecetas.SetActive(true);
-        recipeBook.ResetBook();
+
+        recipeBook.bookOpened = true;
+        recipeBook.bookAnimator.Play("AbrirLibro", 0, 1f);
+
     }
 
     public void CerrarLibroRecetas()
     {
-        recipeBook.ResetBook();
         panelLibroRecetas.SetActive(false);
+        recipeBook.bookOpened = false;
     }
 
     public void GoToCook()

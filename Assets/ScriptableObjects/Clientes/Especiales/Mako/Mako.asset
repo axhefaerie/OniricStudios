@@ -18,6 +18,8 @@ MonoBehaviour:
   eatSprite: {fileID: 3851296972060719447, guid: 717a8d7921028ba4ca252f385aeb14cd, type: 3}
   iconMobileSprite: {fileID: 9199548851412570072, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   isSpecial: 1
+  probabilityNoTip: 1
+  stealsAllMoney: 0
   spawnPosition: {x: -0.2, y: -0.3450264, z: 0}
   preferences:
   - {fileID: 11400000, guid: b7ab83e6fc8e0d24088eb79edac90180, type: 2}

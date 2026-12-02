@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour
     public bool hasCustomer = false;             // si hay un cliente esperando
     public CustomerType customerType;
     public string recipeText;
+    public int wrongDeliveries = 0;
 
     // TEMPORIZADOR
     public float maxTime = 120f;
@@ -50,6 +51,10 @@ public class GameManager : MonoBehaviour
     public string gameResult;   // "victory" o "defeat"
     public int finalStars;
     public int maxStars;
+
+    // SISTEMA DE PROPINAS
+    public int totalMoney = 0;
+    public int currentTip = 0;
 
     private void Awake()
     {
@@ -139,6 +144,10 @@ public class GameManager : MonoBehaviour
         gameResult = "";
         finalStars = 0;
         maxStars = 0;
+
+        //propinas
+        totalMoney = 0;
+        currentTip = 0;
     }
 }
 

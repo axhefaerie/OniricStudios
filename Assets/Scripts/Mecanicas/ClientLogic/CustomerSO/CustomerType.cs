@@ -13,6 +13,11 @@ public class CustomerType : ScriptableObject
     public Sprite iconMobileSprite;
 
     public bool isSpecial;  // true si es especial
+
+    //variables de la propina segun el cliente
+    [Range(0f, 1f)]
+    public float probabilityNoTip = 0f;
+    public bool stealsAllMoney = false;//silard roba la propina
     public Vector3 spawnPosition;
 
     // PEDIDOS: junta lo que pide el cliente con la receta (así se puede seleccionar lo que dicen los especiales al pedir)
