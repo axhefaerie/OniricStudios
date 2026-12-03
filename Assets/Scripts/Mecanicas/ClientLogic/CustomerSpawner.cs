@@ -30,7 +30,7 @@ public class CustomerSpawner : MonoBehaviour
     // Gestión de cliente actual y cambio de cliente
     private GameObject currentCustomer;     // Cliente actual 
     private bool changingCustomer = false;
-    private bool spawning = false;      // Guarda si está cambiandose el cliente para uqe no se instancien varios a alvez
+    private bool spawning = false;      // Guarda si está cambiandose el cliente para uqe no se instancien varios a alvez   
 
     [Header("CONFIGURACION DIALOGOS")]
     public float spawnDelay = 0.5f;
@@ -705,4 +705,5 @@ public class CustomerSpawner : MonoBehaviour
 
         return false;
     }
+
 }

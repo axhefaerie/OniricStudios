@@ -5,6 +5,7 @@ public class ClientComponent : MonoBehaviour
 {
     public RecipeRandomizer recipeRandomizer;
     public CustomerSpawner spawner;
+    public GameObject specialSparks;
 
     public SpriteRenderer sr;
     private Sprite normalSprite;
@@ -20,6 +21,15 @@ public class ClientComponent : MonoBehaviour
     private void Start()
     {
         if (spawner == null) { spawner = FindObjectOfType<CustomerSpawner>(); }
+        
+        if (specialSparks != null)
+        {
+            bool isSpecial = recipeRandomizer != null &&
+                             recipeRandomizer.customerType != null &&
+                             recipeRandomizer.customerType.isSpecial;
+
+            specialSparks.SetActive(isSpecial);
+        }
     }
 
     public bool ReceivePlate(RecipeComponent deliveredRecipe, IngredientComponent deliveredFlower)
