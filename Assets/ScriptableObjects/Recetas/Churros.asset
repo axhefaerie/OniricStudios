@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b6e59ab3c07384a4bbc9a6c1945901d6, type: 3}
   m_Name: Churros
   m_EditorClassIdentifier: 
-  name: Churros
+  name: churros
   recipeSprite: {fileID: 21300000, guid: 68d983a5a9badd242821a7b9b6e71405, type: 3}
   recipeName: {fileID: 21300000, guid: a33162e641924b14f8e28b4cb43a93a5, type: 3}
   bookSprite: {fileID: 21300000, guid: 0176519649b8a934fb5896813d1386f7, type: 3}

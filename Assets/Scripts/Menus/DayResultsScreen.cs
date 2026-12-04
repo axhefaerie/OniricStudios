@@ -16,7 +16,7 @@ public class DayResultsScreen : MonoBehaviour
         GameManager gm = GameManager.Instance;
 
         dayText.text = "DÍA " + gm.currentDay + " COMPLETADO";
-        clientsText.text = gm.clientsServedToday + " / " + gm.clientsRequiredPerDay;
+        clientsText.text = gm.clientsServedToday + "";
         tipsText.text = gm.dailyTips + " €";
         moneyText.text = gm.totalMoney + " €";
     }

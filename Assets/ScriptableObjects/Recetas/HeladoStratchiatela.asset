@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: HeladoStratchiatela
   m_EditorClassIdentifier: 
   name: helado de stracciatella
-  recipeSprite: {fileID: 21300000, guid: 914613e91554e284489ab67917a4e504, type: 3}
+  recipeSprite: {fileID: 21300000, guid: 70d91ff259016644e9b92175f494bd44, type: 3}
   recipeName: {fileID: 21300000, guid: e0ff818c1f782fc4181c367a76369704, type: 3}
   bookSprite: {fileID: 21300000, guid: 914613e91554e284489ab67917a4e504, type: 3}
   recipeCharacteristics: El mejor sabor de helado.

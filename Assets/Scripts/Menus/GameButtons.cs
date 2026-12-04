@@ -20,6 +20,7 @@ public class GameButtons : MonoBehaviour
     public string cookingScene = "CookingScene";
     public string gameScene = "Game";
     public string tutorialScene = "Tutorial";
+    public string daySelectionScene = "DaySelection";
 
     [Header("RECIPIE BOOK")]
     public RecipeBook recipeBook;
@@ -35,6 +36,11 @@ public class GameButtons : MonoBehaviour
     public void startTutorial_Btn()
     {
         SceneManager.LoadScene(tutorialScene);
+    }
+
+    public void startDaySelection_Btn()
+    {
+        SceneManager.LoadScene(daySelectionScene);
     }
 
     public void titleScreen_Btn()

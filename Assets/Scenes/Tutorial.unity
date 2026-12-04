@@ -794,7 +794,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 0cdd371d4eb2dbf4582b05136beca7ae, type: 3}
   - {fileID: 21300000, guid: 2d21743d5ec009d4ab0de9a0b9258a2f, type: 3}
   - {fileID: 21300000, guid: 0d0f292862ab692428052eb233caaee3, type: 3}
-  gameSceneName: Game
+  nextSceneName: DaySelection
 --- !u!4 &1826586158
 Transform:
   m_ObjectHideFlags: 0

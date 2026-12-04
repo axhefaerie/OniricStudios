@@ -1,13 +1,25 @@
 fileFormatVersion: 2
-guid: c2e69c6ddf48cd94aa387478496c0eb4
+guid: 1ff9030a5557eaa4b9794d13d08f9c94
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3304179647552324294
-    second: NailPolish_0
+      213: -666799962178748424
+    second: EyeSparks_0
   - first:
-      213: 5580984128158810681
-    second: NailPolish_1
+      213: -8776710386886950650
+    second: EyeSparks_1
+  - first:
+      213: 5672325101673667995
+    second: EyeSparks_2
+  - first:
+      213: 6556532988356180623
+    second: EyeSparks_3
+  - first:
+      213: -5463039970401325709
+    second: EyeSparks_4
+  - first:
+      213: -3397419817309532743
+    second: EyeSparks_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NailPolish_0
+      name: EyeSparks_0
       rect:
         serializedVersion: 2
-        x: 43
-        y: 36
-        width: 628
-        height: 390
+        x: 752
+        y: 991
+        width: 30
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,20 +130,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a3d7199ed123522d0800000000000000
-      internalID: -3304179647552324294
+      spriteID: 8ff771e97fc0fb6f0800000000000000
+      internalID: -666799962178748424
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NailPolish_1
+      name: EyeSparks_1
       rect:
         serializedVersion: 2
-        x: 506
-        y: 422
-        width: 10
-        height: 10
+        x: 1578
+        y: 942
+        width: 36
+        height: 23
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,8 +152,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 932cff7ce73a37d40800000000000000
-      internalID: 5580984128158810681
+      spriteID: 6014f15776cd23680800000000000000
+      internalID: -8776710386886950650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EyeSparks_2
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 866
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d5acf60a528be40800000000000000
+      internalID: 5672325101673667995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EyeSparks_3
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 164
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ab911d30c7dfa50800000000000000
+      internalID: 6556532988356180623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EyeSparks_4
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 130
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37de77267126f24b0800000000000000
+      internalID: -5463039970401325709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EyeSparks_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 65
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd846c2da0f9d0d0800000000000000
+      internalID: -3397419817309532743
       vertices: []
       indices: 
       edges: []
@@ -160,8 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NailPolish_0: -3304179647552324294
-      NailPolish_1: 5580984128158810681
+      EyeSparks_0: -666799962178748424
+      EyeSparks_1: -8776710386886950650
+      EyeSparks_2: 5672325101673667995
+      EyeSparks_3: 6556532988356180623
+      EyeSparks_4: -5463039970401325709
+      EyeSparks_5: -3397419817309532743
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

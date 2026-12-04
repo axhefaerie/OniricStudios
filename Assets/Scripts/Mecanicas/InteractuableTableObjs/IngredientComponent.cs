@@ -4,13 +4,20 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "IngredientComponent", menuName = "Scriptable Objects/IngredientComponent")]
 public class IngredientComponent : ScriptableObject
 {
+    [Header("DATA")]
     public int id;              // Identificador para comprobar la receta   
     public string name;         // Nombre del ingrediente
     public IngredientType type;     // Indicador del tipo de ingrediente 
     public bool cooked = false;         // Bool que indica si un ingrediente ha sido cocinado
-    
-    public Sprite sprite;               // Sprite de cada ingrediente
+
+    [Header("SPRITES")]
+    public Sprite sprite;       // Sprite de cada ingrediente
     public Sprite plateSprite;  // Sprite que aparece en el plato
+    public Sprite bookSprite;   // Sprite que aparece en el libro
+    public Sprite nameSprite;
+
+    [TextArea(3, 6)]
+    public string flowerDescription;
 
     // Enumerador de los distintos tipos de ingrediente
     public enum IngredientType

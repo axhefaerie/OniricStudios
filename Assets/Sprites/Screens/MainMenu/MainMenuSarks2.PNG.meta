@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 2c82f2f2b7d1ca84fadb894254183e1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2064590978559583311
+    second: MainMenuSarks2_0
+  - first:
+      213: 2876461891903085922
+    second: MainMenuSarks2_1
+  - first:
+      213: -3860243248492643959
+    second: MainMenuSarks2_2
+  - first:
+      213: 2900067885384530949
+    second: MainMenuSarks2_3
+  - first:
+      213: -8585213520882191394
+    second: MainMenuSarks2_4
+  - first:
+      213: 2181518629792743331
+    second: MainMenuSarks2_5
+  - first:
+      213: 349063937116713200
+    second: MainMenuSarks2_6
+  - first:
+      213: 3650545640489744196
+    second: MainMenuSarks2_7
+  - first:
+      213: -1615597050491424802
+    second: MainMenuSarks2_8
+  - first:
+      213: 4790986632446213988
+    second: MainMenuSarks2_9
+  - first:
+      213: -7159013877229516788
+    second: MainMenuSarks2_10
+  - first:
+      213: -6135427176432137099
+    second: MainMenuSarks2_11
+  - first:
+      213: 7203267810927869656
+    second: MainMenuSarks2_12
+  - first:
+      213: 7253643379352661946
+    second: MainMenuSarks2_13
+  - first:
+      213: -6721365073416628893
+    second: MainMenuSarks2_14
+  - first:
+      213: -8545290183950450538
+    second: MainMenuSarks2_15
+  - first:
+      213: 3338050172030264216
+    second: MainMenuSarks2_16
+  - first:
+      213: 879914561809954322
+    second: MainMenuSarks2_17
+  - first:
+      213: -3172334895183954552
+    second: MainMenuSarks2_18
+  - first:
+      213: 3050916668851196412
+    second: MainMenuSarks2_19
+  - first:
+      213: -5052501048964886770
+    second: MainMenuSarks2_20
+  - first:
+      213: -5242453937239750387
+    second: MainMenuSarks2_21
+  - first:
+      213: -4654441951087239469
+    second: MainMenuSarks2_22
+  - first:
+      213: 5959038949518158218
+    second: MainMenuSarks2_23
+  - first:
+      213: -6712099443446799770
+    second: MainMenuSarks2_24
+  - first:
+      213: 8910813397182246353
+    second: MainMenuSarks2_25
+  - first:
+      213: -462943088725549847
+    second: MainMenuSarks2_26
+  - first:
+      213: -1523905638214949937
+    second: MainMenuSarks2_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainMenuSarks2_0
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1033
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbda7491791953e0800000000000000
+      internalID: -2064590978559583311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1004
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dd4dcb9de3be720800000000000000
+      internalID: 2876461891903085922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_2
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 945
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989fefac739ad6ac0800000000000000
+      internalID: -3860243248492643959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_3
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 815
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cfcd4606c1f3820800000000000000
+      internalID: 2900067885384530949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_4
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 856
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3bfe60ac13bd880800000000000000
+      internalID: -8585213520882191394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_5
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 871
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af71b7b2af464e10800000000000000
+      internalID: 2181518629792743331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_6
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 776
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0bdb72dcf18d400800000000000000
+      internalID: 349063937116713200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_7
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 667
+        width: 78
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447fdb92be759a230800000000000000
+      internalID: 3650545640489744196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_8
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 727
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf2a49da0f3499e0800000000000000
+      internalID: -1615597050491424802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_9
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 726
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ff99e55f00d7240800000000000000
+      internalID: 4790986632446213988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_10
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 675
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0884a90fc216ac90800000000000000
+      internalID: -7159013877229516788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_11
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 507
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c0c7b6d759adaa0800000000000000
+      internalID: -6135427176432137099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_12
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 587
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de7c54d8e527f360800000000000000
+      internalID: 7203267810927869656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 523
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfeda9d83e1aa460800000000000000
+      internalID: 7253643379352661946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_14
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 395
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365d849b31ae8b2a0800000000000000
+      internalID: -6721365073416628893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_15
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 263
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69040034ad7096980800000000000000
+      internalID: -8545290183950450538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_16
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 337
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893ab4a12f2235e20800000000000000
+      internalID: 3338050172030264216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 263
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2163069c1a5163c00800000000000000
+      internalID: 879914561809954322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_18
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 290
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88dfbf7783a99f3d0800000000000000
+      internalID: -3172334895183954552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_19
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 257
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1913ebb88075a20800000000000000
+      internalID: 3050916668851196412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_20
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 241
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fc825b019e1e9b0800000000000000
+      internalID: -5052501048964886770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_21
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 109
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d090a777bef0f37b0800000000000000
+      internalID: -5242453937239750387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_22
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 121
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ded4cda4b9186fb0800000000000000
+      internalID: -4654441951087239469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_23
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 147
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a892fbc2a52c2b250800000000000000
+      internalID: 5959038949518158218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_24
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 35
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662a1405e15d9d2a0800000000000000
+      internalID: -6712099443446799770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 60
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dde6deb29199ab70800000000000000
+      internalID: 8910813397182246353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_26
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 76
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec9a4da6bb4399f0800000000000000
+      internalID: -462943088725549847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSarks2_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3abf265eff9dae0800000000000000
+      internalID: -1523905638214949937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MainMenuSarks2_0: -2064590978559583311
+      MainMenuSarks2_1: 2876461891903085922
+      MainMenuSarks2_10: -7159013877229516788
+      MainMenuSarks2_11: -6135427176432137099
+      MainMenuSarks2_12: 7203267810927869656
+      MainMenuSarks2_13: 7253643379352661946
+      MainMenuSarks2_14: -6721365073416628893
+      MainMenuSarks2_15: -8545290183950450538
+      MainMenuSarks2_16: 3338050172030264216
+      MainMenuSarks2_17: 879914561809954322
+      MainMenuSarks2_18: -3172334895183954552
+      MainMenuSarks2_19: 3050916668851196412
+      MainMenuSarks2_2: -3860243248492643959
+      MainMenuSarks2_20: -5052501048964886770
+      MainMenuSarks2_21: -5242453937239750387
+      MainMenuSarks2_22: -4654441951087239469
+      MainMenuSarks2_23: 5959038949518158218
+      MainMenuSarks2_24: -6712099443446799770
+      MainMenuSarks2_25: 8910813397182246353
+      MainMenuSarks2_26: -462943088725549847
+      MainMenuSarks2_27: -1523905638214949937
+      MainMenuSarks2_3: 2900067885384530949
+      MainMenuSarks2_4: -8585213520882191394
+      MainMenuSarks2_5: 2181518629792743331
+      MainMenuSarks2_6: 349063937116713200
+      MainMenuSarks2_7: 3650545640489744196
+      MainMenuSarks2_8: -1615597050491424802
+      MainMenuSarks2_9: 4790986632446213988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

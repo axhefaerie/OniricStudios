@@ -6,6 +6,12 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
 
+    [Header("CONDICION VICTORIA")]
+    public int minimumMoneyToWin = 500;
+
+    [Header("PROGRESO")]
+    public int highestUnlockedDay = 1;
+
     [Header("CLIENTE ACTUAL")]
     // El cliente actual (se guarda y no se regenera)
     public RecipeComponent requestedRecipe;      // la receta que pide el cliente
@@ -44,15 +50,15 @@ public class GameManager : MonoBehaviour
     public List<string> unlockedCustomers = new List<string>(); // Lista que guarda los clientes que se van desbloqueando
 
     [Header("CONTADOR ESTRELLAS")]
-    public int totalStarsEarned = 0;   // estrellas conseguidas
-    public int totalStarsPossible = 0; // estrellas máximas posibles de la partida (cada cliente atendido suma 3)
+    // public int totalStarsEarned = 0;   // estrellas conseguidas
+    // public int totalStarsPossible = 0; // estrellas máximas posibles de la partida (cada cliente atendido suma 3)
     //public int specialCustomersServed = 0;   // especiales ya atendidos
     //public int totalSpecialCustomers = 0;    // total de especiales en la partida
 
     [Header("PANTALLA FINAL")]
     public string gameResult;   // "victory" o "defeat"
-    public int finalStars;
-    public int maxStars;
+    // public int finalStars;
+    // public int maxStars;
 
     [Header("SISTEMA PROPINAS")]
     public int totalMoney = 0;
@@ -61,10 +67,16 @@ public class GameManager : MonoBehaviour
     [Header("PAGINA LIBRO RECETAS")]
     public int recipeBookPage = 0;   // está primero en 0 sin abrir
 
+    [Header("PAGINA LIBRO PLANTAS")]
+    public int plantBookPage = 0;
+
     [Header("PROGRESION POR DIAS")]
     public int currentDay = 1;
-    public int clientsRequiredPerDay = 5;
+    //public int clientsRequiredPerDay = 5;
     public int clientsServedToday = 0;
+    public float dayDuration = 180f; // Duracion de cada dia (en segundos)
+    public float remainingDayTime = 180f;
+    public bool dayTimerRunning = false;
     public int dailyTips = 0; // Dinero conseguido en cada dia
     public bool dayCompleted = false;
 
@@ -73,6 +85,10 @@ public class GameManager : MonoBehaviour
 
     public List<IngredientComponent> unlockedIngredients = new List<IngredientComponent>();
     public List<RecipeComponent> unlockedRecipes = new List<RecipeComponent>();
+
+    [Header("MODO INFINITO")]
+    public bool infiniteModeUnlocked = false;
+    public bool isInfiniteMode = false;
 
     private void Awake()
     {
@@ -86,6 +102,11 @@ public class GameManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         ApplyUnlocksUpToCurrentDay();
+
+        infiniteModeUnlocked = PlayerPrefs.GetInt("InfiniteModeUnlocked", 0) == 1;
+
+        // Carga el progreso guardado
+        highestUnlockedDay = PlayerPrefs.GetInt("HighestUnlockedDay", 1);
     }
 
     //para que el temporizador funcione aunque se cambie de escena
@@ -96,11 +117,27 @@ public class GameManager : MonoBehaviour
 
         remainingTime -= Time.deltaTime;
 
+        // Temporizador cliente
         if (remainingTime <= 0f)
         {
             remainingTime = 0f;
             timerRunning = false;
             customerTimedOut = true;   // el CustomerSpawner lo detecta y echa al cliente
+        }
+
+        // Temporizador dia
+        if (dayTimerRunning && !dayCompleted)
+        {
+            remainingDayTime -= Time.deltaTime;
+
+            if (remainingDayTime <= 0f)
+            {
+                remainingDayTime = 0f;
+                dayTimerRunning = false;
+                timerRunning = false;
+                customerTimedOut = false;
+                dayCompleted = true;
+            }
         }
     }
 
@@ -133,6 +170,10 @@ public class GameManager : MonoBehaviour
         clientsServedToday = 0;
         dailyTips = 0;
         dayCompleted = false;
+        dayTimerRunning = false;
+        remainingDayTime = dayDuration;
+        isInfiniteMode = false;
+
         ApplyUnlocksUpToCurrentDay();
 
         // Cliente
@@ -162,15 +203,15 @@ public class GameManager : MonoBehaviour
         // Contadores
         normalCount = 0;
         nextNormalsTarget = 0;
-        totalStarsEarned = 0;
-        totalStarsPossible = 0;
+        //totalStarsEarned = 0;
+        //totalStarsPossible = 0;
         //specialCustomersServed = 0;
         //totalSpecialCustomers = 0;
 
         // Resultado
         gameResult = "";
-        finalStars = 0;
-        maxStars = 0;
+        // finalStars = 0;
+        // maxStars = 0;
 
         //propinas
         totalMoney = 0;
@@ -180,6 +221,8 @@ public class GameManager : MonoBehaviour
     // Metodos de desbloqueo de dias
     public void ApplyUnlocksUpToCurrentDay()
     {
+        if (isInfiniteMode) return;
+
         unlockedIngredients.Clear();
         unlockedRecipes.Clear();
 
@@ -187,8 +230,8 @@ public class GameManager : MonoBehaviour
         {
             if (day == null) continue;
 
-            if (day.dayNumber == currentDay)
-                clientsRequiredPerDay = day.clientsRequired;
+            //if (day.dayNumber == currentDay)
+                //clientsRequiredPerDay = day.clientsRequired;
 
             if (day.dayNumber > currentDay) continue;
 
@@ -204,22 +247,121 @@ public class GameManager : MonoBehaviour
 
     public bool IsIngredientUnlocked(IngredientComponent ingredient)
     {
-        return unlockedIngredients.Contains(ingredient);
+        return isInfiniteMode || unlockedIngredients.Contains(ingredient);
     }
 
     public bool IsRecipeUnlocked(RecipeComponent recipe)
     {
-        return unlockedRecipes.Contains(recipe);
+        return isInfiniteMode || unlockedRecipes.Contains(recipe);
     }
 
     // avanzar dia
     public void AdvanceDay()
     {
+        UnlockNextDay();
+
         currentDay++;
         clientsServedToday = 0;
         dailyTips = 0;
         dayCompleted = false;
+        dayTimerRunning = false;
+        remainingDayTime = dayDuration;
+        timerRunning = false;
+        customerTimedOut = false;
         recipeBookPage = 0;
+
+        ApplyUnlocksUpToCurrentDay();
+    }
+
+    // Ultimo dia
+    public int GetLastDayNumber()
+    {
+        int lastDay = 0;
+
+        foreach (DayUnlocks day in dayProgression)
+        {
+            if (day != null && day.dayNumber > lastDay)
+                lastDay = day.dayNumber;
+        }
+
+        return lastDay;
+    }
+
+    public bool IsLastDay()
+    {
+        return !isInfiniteMode && currentDay >= GetLastDayNumber();
+    }
+
+    // Temporizador tiempo del dia
+    public void StartDayTimer()
+    {
+        if (dayCompleted || dayTimerRunning || isInfiniteMode && remainingDayTime <= 0f)
+            return;
+
+        if (remainingDayTime <= 0f)
+            remainingDayTime = dayDuration;
+
+        dayTimerRunning = true;
+    }
+
+    // Modo infinito
+    public void StartInfiniteMode()
+    {
+        isInfiniteMode = true;
+        currentDay = GetLastDayNumber() + 1;
+
+        unlockedIngredients.Clear();
+        unlockedRecipes.Clear();
+
+        foreach (DayUnlocks day in dayProgression)
+        {
+            if (day == null) continue;
+
+            foreach (IngredientComponent ingredient in day.ingredientsToUnlock)
+            {
+                if (ingredient != null && !unlockedIngredients.Contains(ingredient))
+                    unlockedIngredients.Add(ingredient);
+            }
+
+            foreach (RecipeComponent recipe in day.recipesToUnlock)
+            {
+                if (recipe != null && !unlockedRecipes.Contains(recipe))
+                    unlockedRecipes.Add(recipe);
+            }
+        }
+
+        remainingDayTime = dayDuration;
+        dayCompleted = false;
+        dayTimerRunning = false;
+    }
+
+    public void UnlockNextDay()
+    {
+        int nextDay = currentDay + 1;
+
+        if (nextDay > highestUnlockedDay)
+        {
+            highestUnlockedDay = nextDay;
+            PlayerPrefs.SetInt("HighestUnlockedDay", highestUnlockedDay);
+            PlayerPrefs.Save();
+        }
+    }
+
+    public bool IsDayUnlocked(int day)
+    {
+        return day >= 1 && day <= highestUnlockedDay;
+    }
+
+    public void SelectDay(int day)
+    {
+        if (!IsDayUnlocked(day)) return;
+
+        currentDay = day;
+        dayCompleted = false;
+        dayTimerRunning = false;
+        remainingDayTime = dayDuration;
+        timerRunning = false;
+        customerTimedOut = false;
 
         ApplyUnlocksUpToCurrentDay();
     }

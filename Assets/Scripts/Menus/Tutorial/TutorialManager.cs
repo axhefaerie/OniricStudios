@@ -7,7 +7,7 @@ public class TutorialManager : MonoBehaviour
 {
     public Image tutorialImage;
     public Sprite[] tutorialImages;
-    public string gameSceneName = "Game";
+    public string nextSceneName = "Game";
 
     private int currentImage = 0;
 
@@ -37,6 +37,6 @@ public class TutorialManager : MonoBehaviour
 
     public void SkipTutorial()
     {
-        SceneManager.LoadScene(gameSceneName);
+        SceneManager.LoadScene(nextSceneName);
     }
 }

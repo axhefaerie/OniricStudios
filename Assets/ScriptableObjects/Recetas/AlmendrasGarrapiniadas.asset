@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AlmendrasGarrapiniadas
   m_EditorClassIdentifier: 
   name: "almendras garrapi\xF1adas"
-  recipeSprite: {fileID: 7059393366267629080, guid: 0715234b3a422bf4d86afd0e044956fc, type: 3}
+  recipeSprite: {fileID: 21300000, guid: 14870453785b8974abecbd488b4ed769, type: 3}
   recipeName: {fileID: 21300000, guid: e0ff818c1f782fc4181c367a76369704, type: 3}
   bookSprite: {fileID: 7059393366267629080, guid: 0715234b3a422bf4d86afd0e044956fc, type: 3}
   recipeCharacteristics: Dulces y crujientes.

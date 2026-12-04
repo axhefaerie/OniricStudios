@@ -26,7 +26,6 @@ public class CustomerSpawner : MonoBehaviour
     public Slider timerBar;
     public float maxTime = 120f;        // 2 min
 
-    
     // Gestión de cliente actual y cambio de cliente
     private GameObject currentCustomer;     // Cliente actual 
     private bool changingCustomer = false;
@@ -63,8 +62,11 @@ public class CustomerSpawner : MonoBehaviour
     //variables para las propinas(cada cliente tiene una probabilidad de dar propina)
     [Range(0f, 1f)]
     public float probabilityNoTip = 0.00f;
+
     private void Start()
     {
+        GameManager.Instance.StartDayTimer();
+
         if (GameManager.Instance.nextNormalsTarget <= 0) 
         { 
             GameManager.Instance.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1); 
@@ -260,18 +262,21 @@ public class CustomerSpawner : MonoBehaviour
     {
         if (changingCustomer) return;
         // Se atribuye puntuación al cliente segun los intentos del jugador
-        AwardStars();
+        //AwardStars();
+
         GiveTip();
         //MarkCustomerHandled();
 
         // Cada pedido correcto suma un cliente -> cuando se alcanza el objetivo, la jornada termina
         GameManager.Instance.clientsServedToday++;
 
+        /*
         if (GameManager.Instance.clientsServedToday >= GameManager.Instance.clientsRequiredPerDay)
         {
             GameManager.Instance.dayCompleted = true;
             GameManager.Instance.timerRunning = false;
         }
+        */
 
         // Se para el tiempo
         GameManager.Instance.timerRunning = false;
@@ -322,9 +327,9 @@ public class CustomerSpawner : MonoBehaviour
         changingCustomer = true;
 
         // Se resta 1 a la puntuación
-        GameManager.Instance.totalStarsEarned -= 1;
+        //GameManager.Instance.totalStarsEarned -= 1;
         // Se suma 3 a la puntuación global (la máxima posible de la partida)
-        GameManager.Instance.totalStarsPossible += 3;
+        //GameManager.Instance.totalStarsPossible += 3;
 
         CustomerType type = currentCustomer.GetComponent<RecipeRandomizer>().customerType;
 
@@ -363,9 +368,9 @@ public class CustomerSpawner : MonoBehaviour
         changingCustomer = true;
 
         // Se resta 1 a la puntuacón del jugador
-        GameManager.Instance.totalStarsEarned -= 1;
+        //GameManager.Instance.totalStarsEarned -= 1;
         // Se suma 3 a la puntuación máxima de la partida
-        GameManager.Instance.totalStarsPossible += 3;
+        //GameManager.Instance.totalStarsPossible += 3;
         //MarkCustomerHandled();  // se cmarca como ateniddo
 
         var clientComp = currentCustomer != null ? currentCustomer.GetComponent<ClientComponent>() : null;
@@ -402,6 +407,7 @@ public class CustomerSpawner : MonoBehaviour
     */
 
     // Este método permite atribuir una puntuación al jugador para posteriormente decidir si ha ganado o perdido
+    /*
     private void AwardStars()
     {
         int wrong = GameManager.Instance.wrongDeliveries;
@@ -416,6 +422,7 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.totalStarsPossible += 3;   // siempre suma 3 posibles
         
     }
+    */
 
     //metodo para calcular las propinas
     private void GiveTip()
@@ -450,15 +457,24 @@ public class CustomerSpawner : MonoBehaviour
     // Este metodo termina el juego y cambia la escena para mostrar los resultados
     public void EndGame()
     {
-        GameManager.Instance.timerRunning = false;
+        GameManager gm = GameManager.Instance;
 
-        bool victory = GameManager.Instance.totalStarsEarned >=
-                       GameManager.Instance.totalStarsPossible / 2f;
+        gm.timerRunning = false;
+        gm.dayTimerRunning = false;
+
+        bool victory = gm.totalMoney >= gm.minimumMoneyToWin;
 
         // Guardar resultado para la pantalla final
-        GameManager.Instance.gameResult = victory ? "victory" : "defeat";
-        GameManager.Instance.finalStars = GameManager.Instance.totalStarsEarned;
-        GameManager.Instance.maxStars = GameManager.Instance.totalStarsPossible;
+        gm.gameResult = victory ? "victory" : "defeat";
+        //GameManager.Instance.finalStars = GameManager.Instance.totalStarsEarned;
+        //GameManager.Instance.maxStars = GameManager.Instance.totalStarsPossible;
+
+        if (victory) // SI GANAS -> SE DESBLOQUEA MODO INFINITO
+        {
+            gm.infiniteModeUnlocked = true;
+            PlayerPrefs.SetInt("InfiniteModeUnlocked", 1);
+            PlayerPrefs.Save();
+        }
 
         // Cargar la escena de resultados
         SceneManager.LoadScene("VictoryDefeat");
@@ -660,10 +676,17 @@ public class CustomerSpawner : MonoBehaviour
         //CheckEndGame();
         if (GameManager.Instance == null) { yield break; }
 
-        if (GameManager.Instance.dayCompleted) // Si era el ultimo cliente, terminar jornada
+        if (GameManager.Instance.dayCompleted) // Si ha terminado el tiempo del dia
         {
             GameManager.Instance.timerRunning = false;
-            SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
+            GameManager.Instance.dayTimerRunning = false;
+
+            if (GameManager.Instance.IsLastDay()) // Si es el ultimo dia -> pantalla victoria o derrota
+                EndGame();
+
+            else
+                SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
+
             yield break;
         }
 
