@@ -510,6 +510,7 @@ MonoBehaviour:
   panelLibroRecetas: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
   panelCreditos: {fileID: 0}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
   tutorialScene: Tutorial
@@ -1450,7 +1451,8 @@ MonoBehaviour:
   menuAjustes: {fileID: 0}
   panelLibroRecetas: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
-  panelCreditos: {fileID: 736114209}
+  panelCreditos: {fileID: 0}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
   tutorialScene: Tutorial
@@ -1871,12 +1873,14 @@ MonoBehaviour:
   totalMoney: 0
   currentTip: 0
   recipeBookPage: 0
+  plantBookPage: 0
   currentDay: 1
   clientsServedToday: 0
   dayDuration: 180
   remainingDayTime: 180
   dayTimerRunning: 0
   dailyTips: 0
+  moneyAtDayStart: 0
   dayCompleted: 0
   dayResultsSceneName: DayResults
   dayProgression:
@@ -2395,7 +2399,8 @@ MonoBehaviour:
   menuAjustes: {fileID: 0}
   panelLibroRecetas: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
-  panelCreditos: {fileID: 736114209}
+  panelCreditos: {fileID: 0}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
   tutorialScene: Tutorial
@@ -4439,7 +4444,8 @@ MonoBehaviour:
   menuAjustes: {fileID: 0}
   panelLibroRecetas: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
-  panelCreditos: {fileID: 0}
+  panelCreditos: {fileID: 736114209}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
   tutorialScene: Tutorial

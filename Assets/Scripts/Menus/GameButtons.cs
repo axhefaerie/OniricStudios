@@ -1,11 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 
-
-
+// Este script maneja los botones de los distintos menus
 public class GameButtons : MonoBehaviour
 {
     [Header("PANELS")]
@@ -15,6 +11,7 @@ public class GameButtons : MonoBehaviour
     public GameObject panelLibroRecetas;
     public GameObject panelLibroPlantas;
     public GameObject panelCreditos;
+    public ConfirmExitPanel confirmExitPanel;
 
     [Header("SCENE NAMES")]
     public string cookingScene = "CookingScene";
@@ -29,7 +26,10 @@ public class GameButtons : MonoBehaviour
 
     
     public void startGame_Btn()
-    { 
+    {
+        Time.timeScale = 1f;
+        isPaused = false;
+        GameManager.Instance.ResetCurrentDay();
         SceneManager.LoadScene("Game");
     }
 
@@ -40,12 +40,19 @@ public class GameButtons : MonoBehaviour
 
     public void startDaySelection_Btn()
     {
+        Time.timeScale = 1f;
+        isPaused = false;
         SceneManager.LoadScene(daySelectionScene);
+    }
+
+    public void GoBackFromDaySelector()
+    {
+        SceneManager.LoadScene("TitleScreen");
     }
 
     public void titleScreen_Btn()
     {
-        SceneManager.LoadScene("TitleScreen");
+         confirmExitPanel.AskExitToTitle();
     }
 
     public void ResumeGame()
@@ -104,15 +111,7 @@ public class GameButtons : MonoBehaviour
         { 
             recipeBook = panelLibroRecetas.GetComponentInChildren<RecipeBook>(true); 
         }
-
-        if (recipeBook == null)
-        {
-            return;
-        }
-
-        //recipeBook.bookOpened = true;
         recipeBook.OpenBook();
-
     }
 
     public void CerrarLibroRecetas()
@@ -144,11 +143,7 @@ public class GameButtons : MonoBehaviour
 
     public void QuitGame()
     {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-            Application.Quit();
-#endif
+        confirmExitPanel.AskQuitGame();
     }
 
 }

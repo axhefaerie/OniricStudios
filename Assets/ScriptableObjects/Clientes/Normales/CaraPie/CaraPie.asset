@@ -13,11 +13,15 @@ MonoBehaviour:
   m_Name: CaraPie
   m_EditorClassIdentifier: 
   customerName: CaraPie
-  sprite: {fileID: -8472420149057924962, guid: 65e5d2d7910eed4449265df02c995112, type: 3}
-  blinkSprite: {fileID: -8472420149057924962, guid: 65e5d2d7910eed4449265df02c995112, type: 3}
-  eatSprite: {fileID: -8472420149057924962, guid: 65e5d2d7910eed4449265df02c995112, type: 3}
+  sprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
+  blinkSprite: {fileID: -7139407361142981149, guid: 24ce345c5a1820d45bd6141f4c53f5c3, type: 3}
+  eatSprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
   iconMobileSprite: {fileID: 1395338226281906750, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: 0}
+  angrySprite: {fileID: 0}
   isSpecial: 0
+  probabilityNoTip: 0
+  stealsAllMoney: 0
   spawnPosition: {x: -1, y: 0.1, z: 0}
   preferences:
   - {fileID: 11400000, guid: 3baf5c856f417c64088ebefa991ace82, type: 2}

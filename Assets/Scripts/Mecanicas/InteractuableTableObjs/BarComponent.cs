@@ -14,19 +14,36 @@ public class bar : MonoBehaviour //maneja la lógca del minijuego de la barra
 
     public RectTransform targetZone; // zona acierto
     public RectTransform timingBar;  // barra completa
+    public RectTransform indicator;
+
+    private float halfBarWidth;
 
 
+    private void Start()
+    {
+        // Mitad del ancho de la barra, en unidades locales del padre
+        halfBarWidth = timingBar.rect.width / 2f;
+
+        // Colocar la barra dentro de sus límites al empezar
+        Vector2 pos = indicator.anchoredPosition;
+        pos.x = Mathf.Clamp(pos.x, -halfBarWidth, halfBarWidth);
+        indicator.anchoredPosition = pos;
+
+        // Primera zona aleatoria
+        MoveTargetZone();
+    }
 
     void FixedUpdate()
     {
-        if (finished)
-            return;
+        if (finished) return;
+
+        float limit = timingBar.rect.width / 2f;   // mitad de la barra nueva
         // si llega al límite derecho, cambia de dirección
-        if (transform.position.x >= 3.75f)
+        if (transform.position.x >= limit)
             direction = -1;
 
         // si llega al límite izquierdo, cambia de dirección
-        if (transform.position.x <= -3.75f)
+        if (transform.position.x <= -limit)
             direction = 1;
 
         // con esto se mueve la barita del medio

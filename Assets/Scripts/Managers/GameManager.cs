@@ -78,6 +78,7 @@ public class GameManager : MonoBehaviour
     public float remainingDayTime = 180f;
     public bool dayTimerRunning = false;
     public int dailyTips = 0; // Dinero conseguido en cada dia
+    public int moneyAtDayStart = 0;         // Guarda el dinero que se tiene al empezar el día
     public bool dayCompleted = false;
 
     public string dayResultsSceneName = "DayResults";
@@ -261,6 +262,7 @@ public class GameManager : MonoBehaviour
         UnlockNextDay();
 
         currentDay++;
+        moneyAtDayStart = totalMoney;
         clientsServedToday = 0;
         dailyTips = 0;
         dayCompleted = false;
@@ -333,6 +335,7 @@ public class GameManager : MonoBehaviour
         remainingDayTime = dayDuration;
         dayCompleted = false;
         dayTimerRunning = false;
+        moneyAtDayStart = totalMoney;
     }
 
     public void UnlockNextDay()
@@ -362,6 +365,53 @@ public class GameManager : MonoBehaviour
         remainingDayTime = dayDuration;
         timerRunning = false;
         customerTimedOut = false;
+
+        ApplyUnlocksUpToCurrentDay();
+        moneyAtDayStart = totalMoney;
+    }
+
+    // Este metodo resetea el dia actual si se sale al menú principal
+    public void ResetCurrentDay()
+    {
+        clientsServedToday = 0;
+        dailyTips = 0;
+        dayCompleted = false;
+        dayTimerRunning = false;
+        remainingDayTime = dayDuration;
+
+        // Cliente
+        customerType = null;
+        customerSprite = null;
+        requestedRecipe = null;
+        requestedFlower = null;
+        orderText = "";
+        recipeText = "";
+        hasCustomer = false;
+        wrongDeliveries = 0;
+
+        // Propina
+        totalMoney = moneyAtDayStart;
+        currentTip = 0;
+
+        // Temporizador de cliente
+        remainingTime = maxTime;
+        timerRunning = false;
+        customerTimedOut = false;
+
+        // Plato y jarrón
+        plateIngredients.Clear();
+        bakedRecipe = null;
+        isBaked = false;
+        bakedSprite = null;
+        isBurnt = false;
+        vaseFlower = null;
+
+        // Contadores de clientes
+        normalCount = 0;
+        nextNormalsTarget = 0;
+
+        recipeBookPage = 0;
+        plantBookPage = 0;
 
         ApplyUnlocksUpToCurrentDay();
     }

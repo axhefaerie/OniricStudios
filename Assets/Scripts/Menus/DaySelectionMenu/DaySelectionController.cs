@@ -37,6 +37,7 @@ public class DaySelectionController : MonoBehaviour
         if (!GameManager.Instance.infiniteModeUnlocked) return; // Bloqueado si no se ha ganao aun
 
         GameManager.Instance.StartInfiniteMode();
+        GameManager.Instance.ResetCurrentDay();
         SceneManager.LoadScene(gameplaySceneName);
     }
 
@@ -45,6 +46,7 @@ public class DaySelectionController : MonoBehaviour
         if (!GameManager.Instance.IsDayUnlocked(day)) return;
 
         GameManager.Instance.SelectDay(day);
+        GameManager.Instance.ResetCurrentDay();
         SceneManager.LoadScene(gameplaySceneName);
     }
 }

@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: 65e5d2d7910eed4449265df02c995112
+guid: 58868a1fc6aa83b4e9851aec1a90e3ee
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2367194002124611475
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_0"
+      213: -1361853765794713269
+    second: julleta bad_0
   - first:
-      213: 8211517115123845697
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_1"
+      213: 7195425464882272717
+    second: julleta bad_1
   - first:
-      213: -8472420149057924962
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_2"
+      213: 3794156027658897655
+    second: julleta bad_2
   - first:
-      213: 1773705964375476030
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_3"
+      213: 1494192450188741502
+    second: julleta bad_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -122,13 +122,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: cuadrado
+      name: julleta bad_0
       rect:
         serializedVersion: 2
-        x: 1132
-        y: 156
-        width: 836
-        height: 1218
+        x: 923
+        y: 23
+        width: 845
+        height: 1979
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,20 +137,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d606de4d899062fd0800000000000000
-      internalID: -2367194002124611475
+      spriteID: b4137c52739b91de0800000000000000
+      internalID: -1361853765794713269
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_1"
+      name: julleta bad_1
       rect:
         serializedVersion: 2
-        x: 1180
-        y: 1155
-        width: 8
-        height: 9
+        x: 1252
+        y: 1946
+        width: 36
+        height: 39
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -159,20 +159,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 14a4ff94f4b25f170800000000000000
-      internalID: 8211517115123845697
+      spriteID: dc99b1a56594bd360800000000000000
+      internalID: 7195425464882272717
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: caraPie
+      name: julleta bad_2
       rect:
         serializedVersion: 2
-        x: 2147
-        y: 85
-        width: 630
-        height: 1466
+        x: 1896
+        y: 918
+        width: 21
+        height: 19
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -181,20 +181,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e905a8363caeb6a80800000000000000
-      internalID: -8472420149057924962
+      spriteID: 7f8040b0ecc87a430800000000000000
+      internalID: 3794156027658897655
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_3"
+      name: julleta bad_3
       rect:
         serializedVersion: 2
-        x: 1134
-        y: 772
-        width: 7
-        height: 71
+        x: 996
+        y: 196
+        width: 36
+        height: 27
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -203,8 +203,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3787965d287d9810800000000000000
-      internalID: 1773705964375476030
+      spriteID: e7b029bed107cb410800000000000000
+      internalID: 1494192450188741502
       vertices: []
       indices: 
       edges: []
@@ -213,7 +213,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 9c2c9f49cc69db14f8ce1cb390fff369
+    spriteID: 75b5b57c6d6f647428543af32d4941e6
     internalID: 0
     vertices: []
     indices: 
@@ -223,10 +223,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo (1)_1": 8211517115123845697
-      "Ilustracio\u0301n_sin_ti\u0301tulo (1)_3": 1773705964375476030
-      caraPie: -8472420149057924962
-      cuadrado: -2367194002124611475
+      julleta bad_0: -1361853765794713269
+      julleta bad_1: 7195425464882272717
+      julleta bad_2: 3794156027658897655
+      julleta bad_3: 1494192450188741502
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

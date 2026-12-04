@@ -1177,7 +1177,7 @@ MonoBehaviour:
   menuAjustes: {fileID: 0}
   panelLibroRecetas: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
-  panelCreditos: {fileID: 0}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
   tutorialScene: Tutorial
@@ -1680,11 +1680,11 @@ MonoBehaviour:
   darkSprite: {fileID: -20662184342105307, guid: 8144019e0dc1d644eaf74bef8656ec41, type: 3}
   dimSprite: {fileID: -7521794593276023470, guid: f959926c5a6c29047bc172b232521c25, type: 3}
   litSprite: {fileID: 8616998402459383132, guid: 9f35a075d9fe43b4c9c5aae441aab045, type: 3}
-  minWait: 5
-  maxWait: 12
+  minWait: 2
+  maxWait: 7
   dimDuration: 0.35
   litDuration: 0.25
-  fadeDuration: 0.15
+  fadeDuration: 0
 --- !u!1 &1260049154
 GameObject:
   m_ObjectHideFlags: 0
@@ -2800,7 +2800,7 @@ MonoBehaviour:
   - {fileID: 1677659424}
   - {fileID: 2050217509}
   - {fileID: 897373805}
-  infiniteModeButton: {fileID: 0}
+  infiniteModeButton: {fileID: 1366591619}
   gameplaySceneName: Game
 --- !u!4 &1780462247
 Transform:
@@ -3130,7 +3130,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 759663822}
         m_TargetAssemblyTypeName: GameButtons, Assembly-CSharp
-        m_MethodName: titleScreen_Btn
+        m_MethodName: GoBackFromDaySelector
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
