@@ -6,6 +6,7 @@ using System.Collections.Generic;
 
 public class RecipeBook : MonoBehaviour
 {
+    [Header("ELEMENTOS LIBRO")]
     public RecipeBookComponent recipeBook; // Referencia al libro de recetas
     public Image recipeName; // NOmbre de la receta
     public Image recipeImage; // Imagen receta
@@ -16,6 +17,10 @@ public class RecipeBook : MonoBehaviour
     //public Transform ingredientsContainer; // Contenedor donde va a mostrarse
     //public GameObject ingredientPrefab; // Prefab del nombre y el sprite de cada ingrediente
     public Animator bookAnimator; // Animator del libro
+
+    [Header("BOTONES")]
+    public Button nextButton;
+    public Button previousButton;
 
     private int currentPage = 0;
     private List<RecipeComponent> availableRecipes = new List<RecipeComponent>(); // Recetas desbloqueadas
@@ -34,9 +39,16 @@ public class RecipeBook : MonoBehaviour
     {
         currentPage = 0;
         bookOpened = false;
+        opening = false;
 
         RefreshAvailableRecipes();
-        OpenBook();
+
+        recipeContent.SetActive(false);
+        ClearRecipeContent();
+
+        bookAnimator.Play("Cerrado", 0, 0f);
+
+        UpdateButtons();
     }
 
     public void RefreshAvailableRecipes()
@@ -63,20 +75,25 @@ public class RecipeBook : MonoBehaviour
     public void NextPage() // Para pasar a la siguiente pag
     {
         if (opening) { return; }
-        if (currentPage < recipeBook.recipes.Count)
+
+        if (!bookOpened)
         {
-            if (!bookOpened) // Animacion de abrir libro
-            {
+            if (availableRecipes.Count > 0)
                 OpenBook();
-            }
-            else
-            {
-                currentPage++;
-                ShowRecipe();
-                SavePage();
-            }
-            //SavePage();     // Se guarda la pagina actual para que persista entre escenas
+
+            return;
         }
+
+        if (currentPage >= availableRecipes.Count) return;
+
+        currentPage++;
+
+        ShowRecipe();
+        SavePage();
+
+        bookAnimator.SetTrigger("NextPage");
+
+        UpdateButtons();
     }
 
     // Corrutina para mostrar el texto
@@ -89,19 +106,33 @@ public class RecipeBook : MonoBehaviour
 
     public void PreviousPage() // Para ir a la anterior pag
     {
-        if (currentPage > 0)
+        if (opening || !bookOpened) return;
+
+        if (currentPage > 1)
         {
             currentPage--;
 
-            if (currentPage == 0) // Animacion cerrar libro
-            {
-                bookAnimator.Play("CerrarLibro", 0, 0f);
-                bookOpened = false;
-            }
-           
-            ShowRecipe();       // Se muestra la receta
-            SavePage();     // Se guarda la pagina actual para que persista entre escenas
+            bookAnimator.SetTrigger("PreviousPage");
+
+            ShowRecipe();
+            SavePage();   // Se guarda la pagina actual para que persista entre escenas
         }
+        else if (currentPage == 1)
+        {
+            currentPage = 0;
+            bookOpened = false;
+
+            if (GameManager.Instance != null)
+                GameManager.Instance.recipeBookWasOpened = false;
+
+            recipeContent.SetActive(false);
+
+            bookAnimator.Play("CerrarLibro", 0, 0f);
+
+            SavePage();
+        }
+
+        UpdateButtons();
     }
 
     private void SavePage()
@@ -145,18 +176,27 @@ public class RecipeBook : MonoBehaviour
         bookAnimator.Update(0f);
 
         SavePage();
+
+        UpdateButtons();
     }
 
     public void OpenBook()
     {
-        if (bookOpened) return;          // ya estaba abierto: no repetir animación
+        if (bookOpened || opening) return;          // ya estaba abierto: no repetir animación
 
         RefreshAvailableRecipes();
+
+        if (availableRecipes.Count == 0) return;
 
         bookOpened = true;
         opening = true;
 
+        GameManager.Instance.recipeBookWasOpened = true;
+
         recipeContent.SetActive(false);  // nada de contenido hasta que acabe la animación
+
+        UpdateButtons();
+
         bookAnimator.Play("AbrirLibro", 0, 0f);   // ← 0f, desde el principio
         
         StartCoroutine(ShowFirstPageAfterDelay());
@@ -167,7 +207,6 @@ public class RecipeBook : MonoBehaviour
         bookOpened = false;
         SavePage();
     }
-
 
     void ShowRecipe()
     {
@@ -221,6 +260,7 @@ public class RecipeBook : MonoBehaviour
             .SetIngredient(ingredient);
     }
     */
+
     private IEnumerator ShowFirstPageAfterDelay()
     {
         yield return new WaitForSeconds(animationDelay);
@@ -230,7 +270,7 @@ public class RecipeBook : MonoBehaviour
             currentPage = 0;
             recipeContent.SetActive(false);
             opening = false;
-            SavePage();
+            UpdateButtons(); // SavePage();
             yield break;
         }
 
@@ -243,5 +283,28 @@ public class RecipeBook : MonoBehaviour
         SavePage();
 
         opening = false;
+
+        UpdateButtons();
+    }
+
+    private void UpdateButtons()
+    {
+        if (previousButton != null)
+        {
+            previousButton.interactable = bookOpened && !opening;
+        }
+
+        if (nextButton != null)
+        {
+            nextButton.interactable = !opening && availableRecipes.Count > 0 && (!bookOpened || currentPage < availableRecipes.Count);
+        }
+    }
+
+    private void ClearRecipeContent()
+    {
+        recipeName.sprite = null;
+        recipeImage.sprite = null;
+        recipeDescription.text = "";
+        recipeIngredientsImage.sprite = null;
     }
 }

@@ -6,7 +6,8 @@ using System.Collections.Generic;
 
 public class PlantBook : MonoBehaviour
 {
-    public Image plantName;
+    [Header("CONTENIDO")]
+    public TMP_Text plantName;
     public Image plantImage;
     public TMP_Text plantDescription;
 
@@ -84,7 +85,7 @@ public class PlantBook : MonoBehaviour
 
         IngredientComponent plant = availablePlants[currentPage - 1];
 
-        plantName.sprite = plant.nameSprite;
+        plantName.text = plant.bookName;
         plantImage.sprite = plant.bookSprite;
         plantImage.preserveAspect = true;
         plantDescription.text = plant.flowerDescription;

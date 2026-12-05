@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: tostadas
   recipeSprite: {fileID: 21300000, guid: 9886e6f34376cb74eaef18f9da2d06a5, type: 3}
-  recipeName: {fileID: 21300000, guid: e0ff818c1f782fc4181c367a76369704, type: 3}
-  bookSprite: {fileID: 3710951866432002906, guid: 36746f6e015cec043b6d974ed6300239, type: 3}
+  recipeName: {fileID: 21300000, guid: b258116f8e1266b47b93b57690b531e6, type: 3}
+  bookSprite: {fileID: 21300000, guid: aefd96b8239b3814bbbd7d3d059dcb78, type: 3}
   recipeCharacteristics: Un dulce y viscoso desayuno.
-  ingredientsSprite: {fileID: 21300000, guid: 0715b3ef0d892bd45b5d319a00ac1fe7, type: 3}
+  ingredientsSprite: {fileID: 21300000, guid: 3ca59d272be5f5b4b82dce3a7a545d75, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: f07c92df9ab496c4d90ae09702784aa9, type: 2}

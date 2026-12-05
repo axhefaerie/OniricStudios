@@ -49,7 +49,7 @@ public class GameManager : MonoBehaviour
     [Header("DESBLOQUEO CLIENTES MOVIL")]
     public List<string> unlockedCustomers = new List<string>(); // Lista que guarda los clientes que se van desbloqueando
 
-    [Header("CONTADOR ESTRELLAS")]
+    //[Header("CONTADOR ESTRELLAS")]
     // public int totalStarsEarned = 0;   // estrellas conseguidas
     // public int totalStarsPossible = 0; // estrellas máximas posibles de la partida (cada cliente atendido suma 3)
     //public int specialCustomersServed = 0;   // especiales ya atendidos
@@ -66,6 +66,7 @@ public class GameManager : MonoBehaviour
 
     [Header("PAGINA LIBRO RECETAS")]
     public int recipeBookPage = 0;   // está primero en 0 sin abrir
+    public bool recipeBookWasOpened = false;
 
     [Header("PAGINA LIBRO PLANTAS")]
     public int plantBookPage = 0;

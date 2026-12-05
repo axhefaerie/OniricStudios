@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 74139e3786740f14d9419135445ae054
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2793902579517222469
+    second: HeladoReceta_0
+  - first:
+      213: -3982742956799194695
+    second: HeladoReceta_1
+  - first:
+      213: 6900493978286170467
+    second: HeladoReceta_2
+  - first:
+      213: 5414618212409745460
+    second: HeladoReceta_3
+  - first:
+      213: 5553308183220079401
+    second: HeladoReceta_4
+  - first:
+      213: 5197884144345900233
+    second: HeladoReceta_5
+  - first:
+      213: -6985328126482180000
+    second: HeladoReceta_6
+  - first:
+      213: -3074245112463067092
+    second: HeladoReceta_7
+  - first:
+      213: 1123430831364925891
+    second: HeladoReceta_8
+  - first:
+      213: -7383155545609931390
+    second: HeladoReceta_9
+  - first:
+      213: -2506298538820920189
+    second: HeladoReceta_10
+  - first:
+      213: -2533642151658010818
+    second: HeladoReceta_11
+  - first:
+      213: 8079651861524604451
+    second: HeladoReceta_12
+  - first:
+      213: 6022589420836777129
+    second: HeladoReceta_13
+  - first:
+      213: -4359618056401059353
+    second: HeladoReceta_14
+  - first:
+      213: -8517497818347914111
+    second: HeladoReceta_15
+  - first:
+      213: 8877584005096493909
+    second: HeladoReceta_16
+  - first:
+      213: 4089083720675296264
+    second: HeladoReceta_17
+  - first:
+      213: -6522209166411737925
+    second: HeladoReceta_18
+  - first:
+      213: 598966566151653117
+    second: HeladoReceta_19
+  - first:
+      213: -3715976638560620205
+    second: HeladoReceta_20
+  - first:
+      213: 3468312442719974569
+    second: HeladoReceta_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeladoReceta_0
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 735
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb114da18601a39d0800000000000000
+      internalID: -2793902579517222469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_1
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 749
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b98b4cd1647ab8c0800000000000000
+      internalID: -3982742956799194695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_2
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 753
+        width: 22
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361287e76ba73cf50800000000000000
+      internalID: 6900493978286170467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_3
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 759
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4302b098396942b40800000000000000
+      internalID: 5414618212409745460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_4
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 685
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b4a15be50511d40800000000000000
+      internalID: 5553308183220079401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_5
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 714
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c46f57f618922840800000000000000
+      internalID: 5197884144345900233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_6
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 668
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0681c7d24112f0f90800000000000000
+      internalID: -6985328126482180000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_7
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 671
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c287827bb561655d0800000000000000
+      internalID: -3074245112463067092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_8
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 624
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c96a31936a379f00800000000000000
+      internalID: 1123430831364925891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_9
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 629
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285f67e1623c98990800000000000000
+      internalID: -7383155545609931390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_10
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 592
+        width: 77
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c9f7402c6d73dd0800000000000000
+      internalID: -2506298538820920189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_11
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 670
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37c77a03e1b6dcd0800000000000000
+      internalID: -2533642151658010818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_12
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 637
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3266ffa6f80b02070800000000000000
+      internalID: 8079651861524604451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_13
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 654
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac60015b29849350800000000000000
+      internalID: 6022589420836777129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_14
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 608
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e106d7d9768f73c0800000000000000
+      internalID: -4359618056401059353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_15
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 616
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c3532acd4cbc980800000000000000
+      internalID: -8517497818347914111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_16
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 592
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553577ffd93833b70800000000000000
+      internalID: 8877584005096493909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_17
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 547
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8040fa3aaf75fb830800000000000000
+      internalID: 4089083720675296264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_18
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 563
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb45b3db1557c75a0800000000000000
+      internalID: -6522209166411737925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_19
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 567
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df60ecf1be4ff4800800000000000000
+      internalID: 598966566151653117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_20
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 578
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351b1f07fe23e6cc0800000000000000
+      internalID: -3715976638560620205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoReceta_21
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 542
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4346e6acbe12030800000000000000
+      internalID: 3468312442719974569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeladoReceta_0: -2793902579517222469
+      HeladoReceta_1: -3982742956799194695
+      HeladoReceta_10: -2506298538820920189
+      HeladoReceta_11: -2533642151658010818
+      HeladoReceta_12: 8079651861524604451
+      HeladoReceta_13: 6022589420836777129
+      HeladoReceta_14: -4359618056401059353
+      HeladoReceta_15: -8517497818347914111
+      HeladoReceta_16: 8877584005096493909
+      HeladoReceta_17: 4089083720675296264
+      HeladoReceta_18: -6522209166411737925
+      HeladoReceta_19: 598966566151653117
+      HeladoReceta_2: 6900493978286170467
+      HeladoReceta_20: -3715976638560620205
+      HeladoReceta_21: 3468312442719974569
+      HeladoReceta_3: 5414618212409745460
+      HeladoReceta_4: 5553308183220079401
+      HeladoReceta_5: 5197884144345900233
+      HeladoReceta_6: -6985328126482180000
+      HeladoReceta_7: -3074245112463067092
+      HeladoReceta_8: 1123430831364925891
+      HeladoReceta_9: -7383155545609931390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

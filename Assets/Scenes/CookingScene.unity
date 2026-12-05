@@ -926,6 +926,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Telefono
       objectReference: {fileID: 0}
+    - target: {fileID: 8635502530615741957, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8866025395399464384, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.875786

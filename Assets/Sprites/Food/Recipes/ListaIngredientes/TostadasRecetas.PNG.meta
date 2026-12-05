@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 3ca59d272be5f5b4b82dce3a7a545d75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4848466931440877760
+    second: TostadasRecetas_0
+  - first:
+      213: 8295897468165485219
+    second: TostadasRecetas_1
+  - first:
+      213: -1999464338892862996
+    second: TostadasRecetas_2
+  - first:
+      213: 8884413280199181278
+    second: TostadasRecetas_3
+  - first:
+      213: 6475797480285862357
+    second: TostadasRecetas_4
+  - first:
+      213: 2031978566981483164
+    second: TostadasRecetas_5
+  - first:
+      213: -1654333045790169513
+    second: TostadasRecetas_6
+  - first:
+      213: -2695087383512193960
+    second: TostadasRecetas_7
+  - first:
+      213: -88435561739611717
+    second: TostadasRecetas_8
+  - first:
+      213: -5941573094348826566
+    second: TostadasRecetas_9
+  - first:
+      213: -2922746561422929160
+    second: TostadasRecetas_10
+  - first:
+      213: 770880024559364402
+    second: TostadasRecetas_11
+  - first:
+      213: -2767659217791046856
+    second: TostadasRecetas_12
+  - first:
+      213: -8366964278437214403
+    second: TostadasRecetas_13
+  - first:
+      213: -2677915397706895478
+    second: TostadasRecetas_14
+  - first:
+      213: -6719480711848230487
+    second: TostadasRecetas_15
+  - first:
+      213: 4906570772723368189
+    second: TostadasRecetas_16
+  - first:
+      213: -6036237072256848427
+    second: TostadasRecetas_17
+  - first:
+      213: 3122365911030254700
+    second: TostadasRecetas_18
+  - first:
+      213: 7904219241868409951
+    second: TostadasRecetas_19
+  - first:
+      213: 3484374486764118221
+    second: TostadasRecetas_20
+  - first:
+      213: -4390522210024340842
+    second: TostadasRecetas_21
+  - first:
+      213: 9168964718533981525
+    second: TostadasRecetas_22
+  - first:
+      213: -8260196309999483205
+    second: TostadasRecetas_23
+  - first:
+      213: 6489476886611466881
+    second: TostadasRecetas_24
+  - first:
+      213: 5140133892166317624
+    second: TostadasRecetas_25
+  - first:
+      213: -5575265141100879335
+    second: TostadasRecetas_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TostadasRecetas_0
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 738
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c003c16cf6394340800000000000000
+      internalID: 4848466931440877760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_1
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 753
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2f0133bc2f02370800000000000000
+      internalID: 8295897468165485219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_2
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 759
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9ca3307c97044e0800000000000000
+      internalID: -1999464338892862996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_3
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 761
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed309048ec6cb4b70800000000000000
+      internalID: 8884413280199181278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_4
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 680
+        width: 100
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9fec18f77aed950800000000000000
+      internalID: 6475797480285862357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_5
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 717
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a7324adb9033c10800000000000000
+      internalID: 2031978566981483164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_6
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 677
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756ac712cd0aa09e0800000000000000
+      internalID: -1654333045790169513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_7
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 647
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8546e1bcd40299ad0800000000000000
+      internalID: -2695087383512193960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_8
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 647
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb19ffc3350d5cef0800000000000000
+      internalID: -88435561739611717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_9
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 611
+        width: 78
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38d15020ca4b8da0800000000000000
+      internalID: -5941573094348826566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_10
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 626
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f254eddc715077d0800000000000000
+      internalID: -2922746561422929160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_11
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 636
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2392e4c4c47b2ba00800000000000000
+      internalID: 770880024559364402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_12
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 638
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83baa38ea9c4799d0800000000000000
+      internalID: -2767659217791046856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_13
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 611
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d370e5f915292eb80800000000000000
+      internalID: -8366964278437214403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_14
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 619
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fa12d422226dad0800000000000000
+      internalID: -2677915397706895478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_15
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 595
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a18237d4eb9fb2a0800000000000000
+      internalID: -6719480711848230487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_16
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 582
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df08d752f14a71440800000000000000
+      internalID: 4906570772723368189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_17
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 571
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd26183d5afa3ca0800000000000000
+      internalID: -6036237072256848427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_18
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 573
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c4fb9c04fd45b20800000000000000
+      internalID: 3122365911030254700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_19
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 585
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cbf5aa58d61bd60800000000000000
+      internalID: 7904219241868409951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_20
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 543
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0620c722cfa5030800000000000000
+      internalID: 3484374486764118221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_21
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 511
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692490ddf4bb113c0800000000000000
+      internalID: -4390522210024340842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_22
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 525
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555be4e05d4be3f70800000000000000
+      internalID: 9168964718533981525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_23
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 527
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60d7f6833ed5d80800000000000000
+      internalID: -8260196309999483205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_24
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 534
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a959c78d04f0a50800000000000000
+      internalID: 6489476886611466881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_25
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 542
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836f4849a8c655740800000000000000
+      internalID: 5140133892166317624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TostadasRecetas_26
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 513
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9126018a4eda0a2b0800000000000000
+      internalID: -5575265141100879335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TostadasRecetas_0: 4848466931440877760
+      TostadasRecetas_1: 8295897468165485219
+      TostadasRecetas_10: -2922746561422929160
+      TostadasRecetas_11: 770880024559364402
+      TostadasRecetas_12: -2767659217791046856
+      TostadasRecetas_13: -8366964278437214403
+      TostadasRecetas_14: -2677915397706895478
+      TostadasRecetas_15: -6719480711848230487
+      TostadasRecetas_16: 4906570772723368189
+      TostadasRecetas_17: -6036237072256848427
+      TostadasRecetas_18: 3122365911030254700
+      TostadasRecetas_19: 7904219241868409951
+      TostadasRecetas_2: -1999464338892862996
+      TostadasRecetas_20: 3484374486764118221
+      TostadasRecetas_21: -4390522210024340842
+      TostadasRecetas_22: 9168964718533981525
+      TostadasRecetas_23: -8260196309999483205
+      TostadasRecetas_24: 6489476886611466881
+      TostadasRecetas_25: 5140133892166317624
+      TostadasRecetas_26: -5575265141100879335
+      TostadasRecetas_3: 8884413280199181278
+      TostadasRecetas_4: 6475797480285862357
+      TostadasRecetas_5: 2031978566981483164
+      TostadasRecetas_6: -1654333045790169513
+      TostadasRecetas_7: -2695087383512193960
+      TostadasRecetas_8: -88435561739611717
+      TostadasRecetas_9: -5941573094348826566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

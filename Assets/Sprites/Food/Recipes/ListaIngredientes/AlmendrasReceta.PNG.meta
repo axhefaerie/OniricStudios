@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 58cd627e5b930c54f97df494192db6d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6863763000090547650
+    second: AlmendrasReceta_0
+  - first:
+      213: 1253100503949215935
+    second: AlmendrasReceta_1
+  - first:
+      213: -1671144596342915139
+    second: AlmendrasReceta_2
+  - first:
+      213: 8939453484409708886
+    second: AlmendrasReceta_3
+  - first:
+      213: 8026131546321473451
+    second: AlmendrasReceta_4
+  - first:
+      213: -8645899260034696397
+    second: AlmendrasReceta_5
+  - first:
+      213: 4860298813008208053
+    second: AlmendrasReceta_6
+  - first:
+      213: -6160602210221679716
+    second: AlmendrasReceta_7
+  - first:
+      213: 4740360259100355539
+    second: AlmendrasReceta_8
+  - first:
+      213: 2193061065013965715
+    second: AlmendrasReceta_9
+  - first:
+      213: 8054585660820626102
+    second: AlmendrasReceta_10
+  - first:
+      213: 9012481907894495940
+    second: AlmendrasReceta_11
+  - first:
+      213: -6132078497697916140
+    second: AlmendrasReceta_12
+  - first:
+      213: 9066629538152613118
+    second: AlmendrasReceta_13
+  - first:
+      213: -2703497138653305583
+    second: AlmendrasReceta_14
+  - first:
+      213: 3501063382861250372
+    second: AlmendrasReceta_15
+  - first:
+      213: -4780848414911023585
+    second: AlmendrasReceta_16
+  - first:
+      213: 9154575760746541000
+    second: AlmendrasReceta_17
+  - first:
+      213: -2529002792520012174
+    second: AlmendrasReceta_18
+  - first:
+      213: 8709699494254472571
+    second: AlmendrasReceta_19
+  - first:
+      213: -913459677208495324
+    second: AlmendrasReceta_20
+  - first:
+      213: -2110109817167828180
+    second: AlmendrasReceta_21
+  - first:
+      213: 1054025464729175559
+    second: AlmendrasReceta_22
+  - first:
+      213: 715130784477351459
+    second: AlmendrasReceta_23
+  - first:
+      213: 732014756281796205
+    second: AlmendrasReceta_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AlmendrasReceta_0
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 744
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a222dcae30fb0a0800000000000000
+      internalID: -6863763000090547650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_1
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 759
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb881c5e448e36110800000000000000
+      internalID: 1253100503949215935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_2
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 770
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfbaaef7d6eec8e0800000000000000
+      internalID: -1671144596342915139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_3
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 769
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6516e50b4915f0c70800000000000000
+      internalID: 8939453484409708886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_4
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 694
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf4c0bfd1c826f60800000000000000
+      internalID: 8026131546321473451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_5
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 715
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bb1d15e68930880800000000000000
+      internalID: -8645899260034696397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_6
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 733
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b06b9bf400437340800000000000000
+      internalID: 4860298813008208053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_7
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 673
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b10491ee4218aa0800000000000000
+      internalID: -6160602210221679716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_8
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 674
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db2e074a8429c140800000000000000
+      internalID: 4740360259100355539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_9
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 684
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393b5e65b615f6e10800000000000000
+      internalID: 2193061065013965715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 646
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba1b26cbf2a7cf60800000000000000
+      internalID: 8054585660820626102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_11
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 645
+        width: 80
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caafa88b84c21d70800000000000000
+      internalID: 9012481907894495940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_12
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 619
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b97e1781b76eaa0800000000000000
+      internalID: -6132078497697916140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_13
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 655
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef486a3278323dd70800000000000000
+      internalID: 9066629538152613118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_14
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 633
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115e8471daf3b7ad0800000000000000
+      internalID: -2703497138653305583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_15
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 634
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f7297e896469030800000000000000
+      internalID: 3501063382861250372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_16
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 644
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f163d3852b307adb0800000000000000
+      internalID: -4780848414911023585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_17
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 627
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe2b0c6269b0f70800000000000000
+      internalID: 9154575760746541000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_18
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 619
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27eafd30c5d27ecd0800000000000000
+      internalID: -2529002792520012174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_19
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 594
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7def674b811fd870800000000000000
+      internalID: 8709699494254472571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_20
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 620
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b3857634db253f0800000000000000
+      internalID: -913459677208495324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_21
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 568
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ba5a61d4267b2e0800000000000000
+      internalID: -2110109817167828180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_22
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 577
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70606616396a0ae00800000000000000
+      internalID: 1054025464729175559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_23
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 581
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e08b8d8a7ace900800000000000000
+      internalID: 715130784477351459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasReceta_24
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 564
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66458eda83a82a00800000000000000
+      internalID: 732014756281796205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AlmendrasReceta_0: -6863763000090547650
+      AlmendrasReceta_1: 1253100503949215935
+      AlmendrasReceta_10: 8054585660820626102
+      AlmendrasReceta_11: 9012481907894495940
+      AlmendrasReceta_12: -6132078497697916140
+      AlmendrasReceta_13: 9066629538152613118
+      AlmendrasReceta_14: -2703497138653305583
+      AlmendrasReceta_15: 3501063382861250372
+      AlmendrasReceta_16: -4780848414911023585
+      AlmendrasReceta_17: 9154575760746541000
+      AlmendrasReceta_18: -2529002792520012174
+      AlmendrasReceta_19: 8709699494254472571
+      AlmendrasReceta_2: -1671144596342915139
+      AlmendrasReceta_20: -913459677208495324
+      AlmendrasReceta_21: -2110109817167828180
+      AlmendrasReceta_22: 1054025464729175559
+      AlmendrasReceta_23: 715130784477351459
+      AlmendrasReceta_24: 732014756281796205
+      AlmendrasReceta_3: 8939453484409708886
+      AlmendrasReceta_4: 8026131546321473451
+      AlmendrasReceta_5: -8645899260034696397
+      AlmendrasReceta_6: 4860298813008208053
+      AlmendrasReceta_7: -6160602210221679716
+      AlmendrasReceta_8: 4740360259100355539
+      AlmendrasReceta_9: 2193061065013965715
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

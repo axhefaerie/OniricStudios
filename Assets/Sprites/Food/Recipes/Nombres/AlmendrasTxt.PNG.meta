@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 4aba8ec87599aef40b91f5fbc2aa1266
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7392912241848376562
+    second: AlmendrasTxt_0
+  - first:
+      213: -3493005138428676891
+    second: AlmendrasTxt_1
+  - first:
+      213: -3735876984785355228
+    second: AlmendrasTxt_2
+  - first:
+      213: -7460507877101563208
+    second: AlmendrasTxt_3
+  - first:
+      213: -4352467731124728140
+    second: AlmendrasTxt_4
+  - first:
+      213: 8163128546175941081
+    second: AlmendrasTxt_5
+  - first:
+      213: -3754039501094755790
+    second: AlmendrasTxt_6
+  - first:
+      213: 3320485580581475362
+    second: AlmendrasTxt_7
+  - first:
+      213: 4250206561402635193
+    second: AlmendrasTxt_8
+  - first:
+      213: -4920050920566810621
+    second: AlmendrasTxt_9
+  - first:
+      213: 2777550686047208490
+    second: AlmendrasTxt_10
+  - first:
+      213: -5571247335062493455
+    second: AlmendrasTxt_11
+  - first:
+      213: 5582049247193483504
+    second: AlmendrasTxt_12
+  - first:
+      213: -1741939680644634820
+    second: AlmendrasTxt_13
+  - first:
+      213: -7280341537608916386
+    second: AlmendrasTxt_14
+  - first:
+      213: -3817244161685698448
+    second: AlmendrasTxt_15
+  - first:
+      213: 55757743947498496
+    second: AlmendrasTxt_16
+  - first:
+      213: -1018390826189893473
+    second: AlmendrasTxt_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AlmendrasTxt_0
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 845
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc520fb386e89660800000000000000
+      internalID: 7392912241848376562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_1
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 865
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e43855555a568fc0800000000000000
+      internalID: -3493005138428676891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_2
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 875
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ebf450daf772cc0800000000000000
+      internalID: -3735876984785355228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_3
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 893
+        width: 114
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b29b5dfc93f67890800000000000000
+      internalID: -7460507877101563208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_4
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 847
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bec5fda8ade893c0800000000000000
+      internalID: -4352467731124728140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_5
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 865
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9faa2a922494170800000000000000
+      internalID: 8163128546175941081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_6
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 881
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2326678a6f8f6ebc0800000000000000
+      internalID: -3754039501094755790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_7
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 838
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2249d58fa0cb41e20800000000000000
+      internalID: 3320485580581475362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_8
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 834
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3407a5954cbfa30800000000000000
+      internalID: 4250206561402635193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_9
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 871
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30818ca51c778bbb0800000000000000
+      internalID: -4920050920566810621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_10
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 805
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a248c7302a7db8620800000000000000
+      internalID: 2777550686047208490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_11
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 785
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f622c50114fea2b0800000000000000
+      internalID: -5571247335062493455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_12
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 801
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f844b1273c677d40800000000000000
+      internalID: 5582049247193483504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_13
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 818
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37e403f61363d7e0800000000000000
+      internalID: -1741939680644634820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_14
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 825
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52ac47c1f707fa90800000000000000
+      internalID: -7280341537608916386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_15
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 744
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0784ac9d8ac660bc0800000000000000
+      internalID: -3817244161685698448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_16
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 760
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c7796f5716c000800000000000000
+      internalID: 55757743947498496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlmendrasTxt_17
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 771
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f905f6270f2fdd1f0800000000000000
+      internalID: -1018390826189893473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AlmendrasTxt_0: 7392912241848376562
+      AlmendrasTxt_1: -3493005138428676891
+      AlmendrasTxt_10: 2777550686047208490
+      AlmendrasTxt_11: -5571247335062493455
+      AlmendrasTxt_12: 5582049247193483504
+      AlmendrasTxt_13: -1741939680644634820
+      AlmendrasTxt_14: -7280341537608916386
+      AlmendrasTxt_15: -3817244161685698448
+      AlmendrasTxt_16: 55757743947498496
+      AlmendrasTxt_17: -1018390826189893473
+      AlmendrasTxt_2: -3735876984785355228
+      AlmendrasTxt_3: -7460507877101563208
+      AlmendrasTxt_4: -4352467731124728140
+      AlmendrasTxt_5: 8163128546175941081
+      AlmendrasTxt_6: -3754039501094755790
+      AlmendrasTxt_7: 3320485580581475362
+      AlmendrasTxt_8: 4250206561402635193
+      AlmendrasTxt_9: -4920050920566810621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

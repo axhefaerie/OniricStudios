@@ -9,6 +9,7 @@ public class IngredientComponent : ScriptableObject
     public string name;         // Nombre del ingrediente
     public IngredientType type;     // Indicador del tipo de ingrediente 
     public bool cooked = false;         // Bool que indica si un ingrediente ha sido cocinado
+    public string bookName;  // Nombre de plantas que apareceen el libro
 
     [Header("SPRITES")]
     public Sprite sprite;       // Sprite de cada ingrediente

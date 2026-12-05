@@ -16,6 +16,7 @@ MonoBehaviour:
   name: "una boca de drag\xF3n"
   type: 3
   cooked: 0
+  bookName: Boca de dragon
   sprite: {fileID: 21300000, guid: c2540ac3a415bfd498f6fccceef7748d, type: 3}
   plateSprite: {fileID: 0}
   bookSprite: {fileID: 21300000, guid: be10d9368d5efa343883707976530694, type: 3}

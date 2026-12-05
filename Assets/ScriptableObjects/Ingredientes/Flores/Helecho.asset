@@ -16,5 +16,9 @@ MonoBehaviour:
   name: una rama de helecho
   type: 3
   cooked: 0
+  bookName: Helecho comun
   sprite: {fileID: 21300000, guid: 1b461fcbd437d794ea17693373dc5e36, type: 3}
   plateSprite: {fileID: 0}
+  bookSprite: {fileID: 0}
+  nameSprite: {fileID: 0}
+  flowerDescription: 
