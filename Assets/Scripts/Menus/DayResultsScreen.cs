@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
+using System.Collections.Generic;
 
 public class DayResultsScreen : MonoBehaviour
 {
@@ -8,6 +9,10 @@ public class DayResultsScreen : MonoBehaviour
     public TMP_Text clientsText;
     public TMP_Text tipsText;
     public TMP_Text moneyText;
+
+    public Transform ingredientsContainer;
+    public Transform recipesContainer;
+    public GameObject unlockIconPrefab;
 
     public string gameplaySceneName = "Game";
 
@@ -19,7 +24,28 @@ public class DayResultsScreen : MonoBehaviour
         clientsText.text = gm.clientsServedToday + "";
         tipsText.text = gm.dailyTips + " €";
         moneyText.text = gm.totalMoney + " €";
+
+        DayUnlocks nextDayUnlocks = gm.GetUnlocksForDay(gm.currentDay + 1);
+        if (nextDayUnlocks != null)
+        {
+            FillIcons(ingredientsContainer, nextDayUnlocks.ingredientsToUnlock.ConvertAll(i => i.sprite));
+            FillIcons(recipesContainer, nextDayUnlocks.recipesToUnlock.ConvertAll(i => i.recipeSprite));
+        }
     }
+
+    private void FillIcons(Transform container, List<Sprite> sprites)
+    {
+        foreach (Transform child in container)
+        {
+            Destroy(child.gameObject);
+        }
+        foreach(Sprite sprite in sprites)
+        {
+            if(sprite == null) continue;
+            GameObject icon = Instantiate(unlockIconPrefab, container);
+            icon.GetComponent<UnityEngine.UI.Image>().sprite = sprite;
+        }
+}
 
     public void ContinueNextDay()
     {

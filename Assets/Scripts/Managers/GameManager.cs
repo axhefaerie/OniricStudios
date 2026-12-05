@@ -256,6 +256,16 @@ public class GameManager : MonoBehaviour
         return isInfiniteMode || unlockedRecipes.Contains(recipe);
     }
 
+    public DayUnlocks GetUnlocksForDay(int dayNumber)
+    {
+        foreach (DayUnlocks day in dayProgression)
+        {
+            if (day != null && day.dayNumber == dayNumber)
+                return day;
+        }
+        return null;
+    }
+
     // avanzar dia
     public void AdvanceDay()
     {
