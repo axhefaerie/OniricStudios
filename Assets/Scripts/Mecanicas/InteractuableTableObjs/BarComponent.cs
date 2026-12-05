@@ -95,13 +95,18 @@ public class bar : MonoBehaviour //maneja la lógca del minijuego de la barra
                 if (hits >= hitsNeeded)
                 {
                     finished = true;
-
+                    SFXComponent sfx = GetComponent<SFXComponent>();
+                    if (sfx != null)
+                        sfx.PlaySfxSound("goodOvenSound");
                     oven.FinishCooking();
                 }
             }
             else
             {
                 oven.FailCooking();   // el minijuego se ha fallado
+                SFXComponent sfx = GetComponent<SFXComponent>();
+                if (sfx != null)
+                    sfx.PlaySfxSound("ovenSound");
                 finished = true;      // detener el minijuego
             }
         }

@@ -9,6 +9,8 @@ public class OvenComponent : MonoBehaviour
     private PlateComponent currentPlate;//plato que hemos introducido en el horno
     private bool isCooking = false;// horno ocupado
     private bool isReady = false;//horno vacio/plato terminado para recoger
+    private SFXComponent sfx;
+
 
 
     // Método cuando se lleva el plato al horno para cocinar
@@ -46,6 +48,9 @@ public class OvenComponent : MonoBehaviour
 
         minigamePanel.SetActive(false);
 
+        
+
+
         // Tanto si gana como si se pierde se forma un sprite en el plato
         currentPlate.transform.position = transform.position;
         currentPlate.GetComponent<Draggable>().SetOriginalPosition(transform.position);
@@ -78,14 +83,8 @@ public class OvenComponent : MonoBehaviour
         currentPlate.Burn();
 
         minigamePanel.SetActive(false);
-
-        ///////// ESTOOOOOOOO NO FUNCIONA, NO SE REPRODUCE EL SONIDO DE SALIR DEL HORNO MAL, HAY QUE MIRARLO BIEN
-        ///
-        SFXComponent salirHornoMalSound = GetComponentInParent<SFXComponent>();
-        if (salirHornoMalSound != null)
-        {
-            salirHornoMalSound.PlaySfxSound();
-        }
+        
+       
 
         currentPlate.transform.position = transform.position;
         currentPlate.GetComponent<Draggable>().SetOriginalPosition(transform.position);
