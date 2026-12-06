@@ -1977,6 +1977,7 @@ MonoBehaviour:
   totalMoney: 0
   currentTip: 0
   recipeBookPage: 0
+  recipeBookWasOpened: 0
   plantBookPage: 0
   currentDay: 1
   clientsServedToday: 0

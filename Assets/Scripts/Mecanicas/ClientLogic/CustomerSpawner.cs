@@ -62,6 +62,7 @@ public class CustomerSpawner : MonoBehaviour
     //variables para las propinas(cada cliente tiene una probabilidad de dar propina)
     [Range(0f, 1f)]
     public float probabilityNoTip = 0.00f;
+    public TipPopup tipPopup;
 
     private void Start()
     {
@@ -444,6 +445,12 @@ public class CustomerSpawner : MonoBehaviour
         else if (wrong == 1) tip = Random.Range(4, 8);
         else if (wrong == 2) tip = Random.Range(1, 5);
         else tip = 0;
+
+        // Mostrar el texto de la propina
+        if (tip > 0 && tipPopup != null)
+        {
+            tipPopup.MostrarPropina(tip);
+        }
 
         GameManager.Instance.currentTip = tip;
         GameManager.Instance.totalMoney += tip;

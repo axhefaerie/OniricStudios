@@ -107,10 +107,14 @@ public class GameButtons : MonoBehaviour
     {
         panelLibroRecetas.SetActive(true);
 
-        if (recipeBook == null || !recipeBook.gameObject.activeInHierarchy)
-        { 
-            recipeBook = panelLibroRecetas.GetComponentInChildren<RecipeBook>(true); 
+        recipeBook = panelLibroRecetas.GetComponentInChildren<RecipeBook>(true);
+
+        if (recipeBook == null)
+        {
+            Debug.LogError("No se encuentra RecipeBook dentro de panelLibroRecetas");
+            return;
         }
+
         recipeBook.OpenBook();
     }
 

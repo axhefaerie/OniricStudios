@@ -31,13 +31,25 @@ public class RecipeBook : MonoBehaviour
 
     void Awake()
     {
-        if (bookAnimator == null) bookAnimator = GetComponentInChildren<Animator>(true);
-        if (recipeContent == null) recipeContent = gameObject;
-      //  if (recipeName == null) recipeName = FindChildImage("RecipeName");
+        if (bookAnimator == null)
+            bookAnimator = GetComponentInChildren<Animator>(true);
+
+        if (recipeContent == null)
+            recipeContent = gameObject;
+
+        currentPage = 0;
+        bookOpened = false;
+        opening = false;
+
+        recipeContent.SetActive(false);
+        ClearRecipeContent();
+
+        bookAnimator.Play("Cerrado", 0, 0f);
+        bookAnimator.Update(0f);
     }
     void Start()
     {
-        currentPage = 0;
+        /*currentPage = 0;
         bookOpened = false;
         opening = false;
 
@@ -48,7 +60,7 @@ public class RecipeBook : MonoBehaviour
 
         bookAnimator.Play("Cerrado", 0, 0f);
 
-        UpdateButtons();
+        UpdateButtons();*/
     }
 
     public void RefreshAvailableRecipes()
