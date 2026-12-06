@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ebc82c1c491ca64d883568a018e6037, type: 3}
+  m_Name: Day5_CHRISTMAS
+  m_EditorClassIdentifier: 
+  dayNumber: 5
+  ingredientsToUnlock:
+  - {fileID: 11400000, guid: dd34e5b83a4b422498cba92deefc33bc, type: 2}
+  recipesToUnlock:
+  - {fileID: 11400000, guid: 274cc6f4cbd41004594c3ba6cef75f85, type: 2}
+  - {fileID: 11400000, guid: 9776feaf1b5cc764683de297b551ab65, type: 2}
+  - {fileID: 11400000, guid: 06c9cae8eb6a8c446b87c5615ca9da7d, type: 2}
+  - {fileID: 11400000, guid: 0b2be1419c7f13d4e93193c1e7943368, type: 2}
+  - {fileID: 11400000, guid: c99a59b9673d00d4fa241ef295db4616, type: 2}

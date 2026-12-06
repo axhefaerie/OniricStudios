@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
+  m_Name: CaraPie
+  m_EditorClassIdentifier: 
+  customerName: CaraPie
+  sprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
+  blinkSprite: {fileID: -7139407361142981149, guid: 24ce345c5a1820d45bd6141f4c53f5c3, type: 3}
+  eatSprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
+  iconMobileSprite: {fileID: 1395338226281906750, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: 0}
+  angrySprite: {fileID: 0}
+  isSpecial: 0
+  probabilityNoTip: 0
+  stealsAllMoney: 0
+  spawnPosition: {x: -1, y: 0.1, z: 0}
+  preferences:
+  - {fileID: 11400000, guid: 3baf5c856f417c64088ebefa991ace82, type: 2}
+  - {fileID: 11400000, guid: 6385981166f03714584355ab65e8c079, type: 2}
+  - {fileID: 11400000, guid: 7b0daaecb3288ef48b669a43ab7e8608, type: 2}
+  - {fileID: 11400000, guid: 2b532a01404848a44bc7759af810ff09, type: 2}
+  - {fileID: 11400000, guid: 40653adb0ccb1c141a6e5abc61c4e4e4, type: 2}
+  assignedFlower: {fileID: 11400000, guid: 159d743d2a361cb419256297df369ac6, type: 2}
+  enterLines:
+  - 'Snifff '
+  correctLines:
+  - 'Mmmmmm que rico!! '
+  wrongLines:
+  - A que te chupo los pies :(
+  timeoutLines:
+  - Me piro vampiro.
+  wrongDeliveryLines:
+  - Todo mal.

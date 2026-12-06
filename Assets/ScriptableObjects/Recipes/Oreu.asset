@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e59ab3c07384a4bbc9a6c1945901d6, type: 3}
+  m_Name: Oreu
+  m_EditorClassIdentifier: 
+  name: oreu
+  recipeSprite: {fileID: 21300000, guid: 7468789170ba8c342937e5c70b9832ac, type: 3}
+  recipeName: {fileID: 21300000, guid: b951ffae3a940ea4ba7a6a26406b7764, type: 3}
+  bookSprite: {fileID: 21300000, guid: 4a8b53cf99528f84986d8a039c06aacf, type: 3}
+  recipeCharacteristics: "Unas m\xEDticas galletas."
+  ingredientsSprite: {fileID: 21300000, guid: 4bf83759fdd5b194ca017a5d53945ded, type: 3}
+  baseIngredient: {fileID: 11400000, guid: d41876e64a749ca41b5e0736a70fae0c, type: 2}
+  sauceIngredients:
+  - {fileID: 11400000, guid: 213ad455563c2f44eb0ee49bda1568f4, type: 2}
+  toppingIngredients:
+  - {fileID: 11400000, guid: 1482d27cf2c14ec438d5112c37370757, type: 2}

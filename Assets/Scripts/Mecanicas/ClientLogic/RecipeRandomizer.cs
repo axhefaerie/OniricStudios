@@ -31,18 +31,31 @@ public class RecipeRandomizer : MonoBehaviour
 
     public string orderText;       // Guarda el texto de pedido
 
+    // DIA DE NAVIDAD
+    private bool isChristmas;
+    private List<RecipeComponent> christmasRecipes;
 
     private void Start()
     {
         if (customerType != null && clientName != null) { clientName.text = customerType.customerName; }
 
-        if (requestedRecipe != null && !string.IsNullOrEmpty(orderText)) 
+        // Es navidad?
+        Christmas christmas = FindObjectOfType<Christmas>();
+
+        if (christmas != null && GameManager.Instance != null)
+        {
+            isChristmas = GameManager.Instance.currentDay == christmas.christmasDay;
+            christmasRecipes = christmas.christmasRecipes;
+        }
+
+        if (requestedRecipe != null && !string.IsNullOrEmpty(orderText) && IsRecipeAllowedToday(requestedRecipe)) 
         { 
             DisplayOrder(); 
             return; 
         }
 
-        if (GameManager.Instance != null && GameManager.Instance.requestedRecipe != null )
+        if (GameManager.Instance != null && GameManager.Instance.requestedRecipe != null &&
+            IsRecipeAllowedToday(GameManager.Instance.requestedRecipe))
         {
             // Carga los datos del pedido entre escenas para que no se pierdan
             RestoreOrder( GameManager.Instance.requestedRecipe, GameManager.Instance.requestedFlower, GameManager.Instance.orderText);
@@ -82,12 +95,18 @@ public class RecipeRandomizer : MonoBehaviour
 
         foreach (Preference preference in customerType.preferences)
         {
-            if (preference.preferenceRecipe != null &&
-                (GameManager.Instance == null ||
-                GameManager.Instance.IsRecipeUnlocked(preference.preferenceRecipe)))
-            {
-                availablePreferences.Add(preference);
-            }
+            if (preference.preferenceRecipe == null) continue;
+
+            if (GameManager.Instance != null && !GameManager.Instance.IsRecipeUnlocked(preference.preferenceRecipe))
+                continue;
+
+            bool isChristmasRecipe = christmasRecipes != null && christmasRecipes.Contains(preference.preferenceRecipe);
+
+            if (!IsRecipeAllowedToday(preference.preferenceRecipe))
+                continue;
+
+
+            availablePreferences.Add(preference);
         }
 
         if (availablePreferences.Count == 0) return;
@@ -117,6 +136,23 @@ public class RecipeRandomizer : MonoBehaviour
         // Mostrar el pedido
         DisplayOrder();
         orderCompleted = false;
+    }
+
+    private bool IsRecipeAllowedToday(RecipeComponent recipe)
+    {
+        if (recipe == null)
+            return false;
+
+        bool isChristmasRecipe = christmasRecipes != null &&
+                                 christmasRecipes.Contains(recipe);
+
+        if (isChristmas)
+            return isChristmasRecipe;
+
+        if (customerType != null && customerType.isSpecial && isChristmasRecipe)
+            return false;
+
+        return true;
     }
 
     private string BuildOrderText(RecipeComponent recipe, IngredientComponent flower, Preference chosen = null)

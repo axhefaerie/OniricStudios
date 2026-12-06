@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e59ab3c07384a4bbc9a6c1945901d6, type: 3}
+  m_Name: GalletaJengibre
+  m_EditorClassIdentifier: 
+  name: galletas de jengibre
+  recipeSprite: {fileID: 21300000, guid: 0843b6f5201ba6842873893bd88d13ab, type: 3}
+  recipeName: {fileID: 21300000, guid: 8d07958385c2531438097d9cafd36b58, type: 3}
+  bookSprite: {fileID: 21300000, guid: 781d8c25a568b2f4aa47d783498d2903, type: 3}
+  recipeCharacteristics: No las mires demasiado a los ojos...
+  ingredientsSprite: {fileID: 21300000, guid: ac1d3eaa14bce2341b8a4dcc23b1b9cd, type: 3}
+  baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
+  sauceIngredients:
+  - {fileID: 11400000, guid: 190d5163515e0f9428fd75b359844384, type: 2}
+  - {fileID: 11400000, guid: 213ad455563c2f44eb0ee49bda1568f4, type: 2}
+  - {fileID: 11400000, guid: 48bbe54a0c6b89846a7d95bad72cf3cf, type: 2}
+  toppingIngredients:
+  - {fileID: 11400000, guid: 303bf8ad0b028fa4f89e1a45b8e2319c, type: 2}
+  - {fileID: 11400000, guid: 23bb176812c16eb498bb80e19def6852, type: 2}

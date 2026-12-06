@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 4bf83759fdd5b194ca017a5d53945ded
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8033321813596061871
+    second: OreuReceta_0
+  - first:
+      213: -8066942504993523841
+    second: OreuReceta_1
+  - first:
+      213: -2676745665542454356
+    second: OreuReceta_2
+  - first:
+      213: -4182429387859610290
+    second: OreuReceta_3
+  - first:
+      213: -6449413223303947631
+    second: OreuReceta_4
+  - first:
+      213: 6231540300748105871
+    second: OreuReceta_5
+  - first:
+      213: -9071731521331398341
+    second: OreuReceta_6
+  - first:
+      213: -6992556470099981295
+    second: OreuReceta_7
+  - first:
+      213: -1910266746546968192
+    second: OreuReceta_8
+  - first:
+      213: 2549500506585179278
+    second: OreuReceta_9
+  - first:
+      213: 2873749057947131185
+    second: OreuReceta_10
+  - first:
+      213: 9165967443616968217
+    second: OreuReceta_11
+  - first:
+      213: -1390092454433472900
+    second: OreuReceta_12
+  - first:
+      213: -4943327928176948333
+    second: OreuReceta_13
+  - first:
+      213: -6350053360090356427
+    second: OreuReceta_14
+  - first:
+      213: 3032489300372781570
+    second: OreuReceta_15
+  - first:
+      213: -5093502954710087547
+    second: OreuReceta_16
+  - first:
+      213: -8476680321530594386
+    second: OreuReceta_17
+  - first:
+      213: 4874797543668880996
+    second: OreuReceta_18
+  - first:
+      213: 9219662641896508868
+    second: OreuReceta_19
+  - first:
+      213: -498480755894239310
+    second: OreuReceta_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OreuReceta_0
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 744
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa04ac980a71c7f60800000000000000
+      internalID: 8033321813596061871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_1
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 737
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f777c5e38867c0090800000000000000
+      internalID: -8066942504993523841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_2
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 774
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3864bcff94adad0800000000000000
+      internalID: -2676745665542454356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_3
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 700
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45397691a605f5c0800000000000000
+      internalID: -4182429387859610290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_4
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 707
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ad24708d41f76a0800000000000000
+      internalID: -6449413223303947631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_5
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 716
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f882f9d23e0ea7650800000000000000
+      internalID: 6231540300748105871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_6
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 645
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39f355de3cba1280800000000000000
+      internalID: -9071731521331398341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 697
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cc4d740f275fe90800000000000000
+      internalID: -6992556470099981295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_8
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 633
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089a3d9d38e5d75e0800000000000000
+      internalID: -1910266746546968192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_9
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 644
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8420b1f335a16320800000000000000
+      internalID: 2549500506585179278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_10
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 656
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d5d8cda8b91e720800000000000000
+      internalID: 2873749057947131185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_11
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 653
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ea59b93de043f70800000000000000
+      internalID: 9165967443616968217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_12
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 594
+        width: 94
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eba88174665bce0800000000000000
+      internalID: -1390092454433472900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_13
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 632
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bceb0b075c56bb0800000000000000
+      internalID: -4943327928176948333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_14
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 633
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535e90fec1410e7a0800000000000000
+      internalID: -6350053360090356427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_15
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 562
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a74eda3f0951a20800000000000000
+      internalID: 3032489300372781570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_16
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 576
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5884a1a9c0e3059b0800000000000000
+      internalID: -5093502954710087547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_17
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 584
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabff90b828cc5a80800000000000000
+      internalID: -8476680321530594386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_18
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 586
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4669456c982c6a340800000000000000
+      internalID: 4874797543668880996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_19
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 595
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd4e2f2352d2ff70800000000000000
+      internalID: 9219662641896508868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuReceta_20
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 569
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf3e81c46a0519f0800000000000000
+      internalID: -498480755894239310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OreuReceta_0: 8033321813596061871
+      OreuReceta_1: -8066942504993523841
+      OreuReceta_10: 2873749057947131185
+      OreuReceta_11: 9165967443616968217
+      OreuReceta_12: -1390092454433472900
+      OreuReceta_13: -4943327928176948333
+      OreuReceta_14: -6350053360090356427
+      OreuReceta_15: 3032489300372781570
+      OreuReceta_16: -5093502954710087547
+      OreuReceta_17: -8476680321530594386
+      OreuReceta_18: 4874797543668880996
+      OreuReceta_19: 9219662641896508868
+      OreuReceta_2: -2676745665542454356
+      OreuReceta_20: -498480755894239310
+      OreuReceta_3: -4182429387859610290
+      OreuReceta_4: -6449413223303947631
+      OreuReceta_5: 6231540300748105871
+      OreuReceta_6: -9071731521331398341
+      OreuReceta_7: -6992556470099981295
+      OreuReceta_8: -1910266746546968192
+      OreuReceta_9: 2549500506585179278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

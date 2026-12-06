@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
+  m_Name: ZombieGirl
+  m_EditorClassIdentifier: 
+  customerName: Zoimbecil
+  sprite: {fileID: 5770581514594138179, guid: ea2b786a8c3681040992d746b468667b, type: 3}
+  blinkSprite: {fileID: 3120461790115762745, guid: 88b7c60cef7254949b0c96d656f4d098, type: 3}
+  eatSprite: {fileID: -2681971295933198080, guid: 28b4470bef9ac9743aa416e05fbe47aa, type: 3}
+  iconMobileSprite: {fileID: -4774336441641080861, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: 160701667991050813, guid: 7a4143381ad879d47be57ebaebbaa852, type: 3}
+  angrySprite: {fileID: 1849451758110533536, guid: dbca81a1e8d37ee44bfd6c51fa6e32ab, type: 3}
+  isSpecial: 0
+  probabilityNoTip: 0
+  stealsAllMoney: 0
+  spawnPosition: {x: -1, y: -0.3450264, z: 0}
+  preferences:
+  - {fileID: 11400000, guid: 228a2d86645509544abe9ab6f1bd6101, type: 2}
+  - {fileID: 11400000, guid: 00c89881e725eef40ad0b996ab739ccf, type: 2}
+  - {fileID: 11400000, guid: 77cd37cfd0284fc49b5c9ab2dd70222d, type: 2}
+  - {fileID: 11400000, guid: 0c6360bc43f342b4883d43169b81f39f, type: 2}
+  - {fileID: 11400000, guid: 11e28450710462a4e99fcf43e272f828, type: 2}
+  - {fileID: 11400000, guid: dfbb66c7bab98e54daa87fb442967ce0, type: 2}
+  assignedFlower: {fileID: 11400000, guid: db77ceb90467f614790a20ff0e4b3706, type: 2}
+  enterLines:
+  - Grr....
+  correctLines:
+  - ...brr.. bie..een
+  wrongLines:
+  - Noo..
+  timeoutLines:
+  - Me..voy...tard..e
+  wrongDeliveryLines:
+  - Todo..mal..

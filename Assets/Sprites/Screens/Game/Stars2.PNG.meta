@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: ec3164fe07d587549a812dca06e4b797
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8565262563727552045
+    second: Stars2_0
+  - first:
+      213: 4418911924433872786
+    second: Stars2_1
+  - first:
+      213: -8127626887288653207
+    second: Stars2_2
+  - first:
+      213: -3459066398629794070
+    second: Stars2_3
+  - first:
+      213: -8250603754258974525
+    second: Stars2_4
+  - first:
+      213: -4045959534321656988
+    second: Stars2_5
+  - first:
+      213: 6028443141282620896
+    second: Stars2_6
+  - first:
+      213: 3275353940360148119
+    second: Stars2_7
+  - first:
+      213: -8942147590417281120
+    second: Stars2_8
+  - first:
+      213: -8891819530631431438
+    second: Stars2_9
+  - first:
+      213: 2315470393480696439
+    second: Stars2_10
+  - first:
+      213: -6579915863501230930
+    second: Stars2_11
+  - first:
+      213: -184480019124975045
+    second: Stars2_12
+  - first:
+      213: -7773058774989155219
+    second: Stars2_13
+  - first:
+      213: 9006376885669990092
+    second: Stars2_14
+  - first:
+      213: -6575142158842466233
+    second: Stars2_15
+  - first:
+      213: -6073346295230322726
+    second: Stars2_16
+  - first:
+      213: 3827104539834669026
+    second: Stars2_17
+  - first:
+      213: 6091274004069765169
+    second: Stars2_18
+  - first:
+      213: -1324801063645579470
+    second: Stars2_19
+  - first:
+      213: -5114677777273970118
+    second: Stars2_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stars2_0
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1021
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d151193413122980800000000000000
+      internalID: -8565262563727552045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_1
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1013
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2976e9d9bf0235d30800000000000000
+      internalID: 4418911924433872786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_2
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1005
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96afe34786ed43f80800000000000000
+      internalID: -8127626887288653207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_3
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 849
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee6e27ff6deeffc0800000000000000
+      internalID: -3459066398629794070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_4
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 715
+        width: 122
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8b3ec5997ff7d80800000000000000
+      internalID: -8250603754258974525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_5
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 741
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b172d6d3dd9d7c0800000000000000
+      internalID: -4045959534321656988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 621
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e56ac0d81559a350800000000000000
+      internalID: 6028443141282620896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 553
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794b7d02e05647d20800000000000000
+      internalID: 3275353940360148119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_8
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 413
+        width: 90
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af0010e42c17e380800000000000000
+      internalID: -8942147590417281120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_9
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 459
+        width: 124
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa35dd6f39e99480800000000000000
+      internalID: -8891819530631431438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_10
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 383
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772d9531e04322020800000000000000
+      internalID: 2315470393480696439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_11
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 403
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac2d0052617fa4a0800000000000000
+      internalID: -6579915863501230930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_12
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 249
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a06e76668907df0800000000000000
+      internalID: -184480019124975045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 67
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64d9824a3c802490800000000000000
+      internalID: -7773058774989155219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_14
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 49
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce06a74f041dfc70800000000000000
+      internalID: 9006376885669990092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_15
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 21
+        width: 92
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740ff7a0b0760c4a0800000000000000
+      internalID: -6575142158842466233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_16
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 19
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7acd2f8b327bba0800000000000000
+      internalID: -6073346295230322726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_17
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 73
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e751275d4b9c1530800000000000000
+      internalID: 3827104539834669026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_18
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 7
+        width: 92
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130562a0f6d888450800000000000000
+      internalID: 6091274004069765169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_19
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 19
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377853a37c5d9de0800000000000000
+      internalID: -1324801063645579470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stars2_20
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 17
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32200909a30509b0800000000000000
+      internalID: -5114677777273970118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stars2_0: -8565262563727552045
+      Stars2_1: 4418911924433872786
+      Stars2_10: 2315470393480696439
+      Stars2_11: -6579915863501230930
+      Stars2_12: -184480019124975045
+      Stars2_13: -7773058774989155219
+      Stars2_14: 9006376885669990092
+      Stars2_15: -6575142158842466233
+      Stars2_16: -6073346295230322726
+      Stars2_17: 3827104539834669026
+      Stars2_18: 6091274004069765169
+      Stars2_19: -1324801063645579470
+      Stars2_2: -8127626887288653207
+      Stars2_20: -5114677777273970118
+      Stars2_3: -3459066398629794070
+      Stars2_4: -8250603754258974525
+      Stars2_5: -4045959534321656988
+      Stars2_6: 6028443141282620896
+      Stars2_7: 3275353940360148119
+      Stars2_8: -8942147590417281120
+      Stars2_9: -8891819530631431438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

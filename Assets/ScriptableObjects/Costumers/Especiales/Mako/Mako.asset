@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
+  m_Name: Mako
+  m_EditorClassIdentifier: 
+  customerName: Mako
+  sprite: {fileID: 8077159152861155556, guid: c0d43faf8b82f724db72499bca142ec4, type: 3}
+  blinkSprite: {fileID: -5217258148675086445, guid: d362a7428a3ca8d408eef5d3ef88bcba, type: 3}
+  eatSprite: {fileID: 3851296972060719447, guid: 717a8d7921028ba4ca252f385aeb14cd, type: 3}
+  iconMobileSprite: {fileID: 9199548851412570072, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: 0}
+  angrySprite: {fileID: 0}
+  isSpecial: 1
+  probabilityNoTip: 1
+  stealsAllMoney: 0
+  spawnPosition: {x: -0.2, y: -0.3450264, z: 0}
+  preferences:
+  - {fileID: 11400000, guid: b7ab83e6fc8e0d24088eb79edac90180, type: 2}
+  - {fileID: 11400000, guid: 3a2c92f670a879440a72958f3431e610, type: 2}
+  assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
+  enterLines:
+  - Buenooo diaaa... la imagen de hoy...
+  correctLines:
+  - "\xD1am \xF1am a mi tripita que va, que rico!"
+  wrongLines:
+  - Puaj que asco, esto no lo he pedido.
+  timeoutLines:
+  - Me tengo que pirar, baibai.
+  wrongDeliveryLines:
+  - Me voy, no aguanto incompetentes.

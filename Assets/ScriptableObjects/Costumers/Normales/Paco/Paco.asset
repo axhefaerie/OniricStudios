@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
+  m_Name: Paco
+  m_EditorClassIdentifier: 
+  customerName: Paco
+  sprite: {fileID: 8016668535398612185, guid: 957fd503068d1df4b984f7c7c48c6875, type: 3}
+  blinkSprite: {fileID: 1741536087760667835, guid: a492892511c4c2043a13834fb8d25fcd, type: 3}
+  eatSprite: {fileID: 7241322858954357575, guid: 3727fc36921e82d48a195cfe76913a44, type: 3}
+  iconMobileSprite: {fileID: -4774336441641080861, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  happySprite: {fileID: -8779011556143096675, guid: d803c8b5aded71743bf5c8f275d1eb1f, type: 3}
+  angrySprite: {fileID: -1751700062253303309, guid: 39e7b1f4c655dfe4aab0e21cdfaa20bf, type: 3}
+  isSpecial: 0
+  probabilityNoTip: 0
+  stealsAllMoney: 1
+  spawnPosition: {x: -1, y: -0.3450264, z: 0}
+  preferences:
+  - {fileID: 11400000, guid: d4fe7093ea559154ea409180f752c867, type: 2}
+  - {fileID: 11400000, guid: 6896a5d12b7e0d74e93c0ca2eee64761, type: 2}
+  - {fileID: 11400000, guid: a7391cfb70de76146a5288e2d0a1680c, type: 2}
+  assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
+  enterLines:
+  - Holi!
+  correctLines:
+  - "\xD1am! Me encanta la miel!"
+  wrongLines:
+  - "Eso no es lo que quer\xEDa jo..."
+  timeoutLines:
+  - Me aburro!
+  wrongDeliveryLines:
+  - Nooo!
