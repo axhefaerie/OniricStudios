@@ -2857,7 +2857,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 12
   m_Sprite: {fileID: 4825669818480450706, guid: 7dd97b6022468a54581849dae8a8ab87, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -4572,6 +4572,7 @@ MonoBehaviour:
   exitSilhouetteFadeOut: 0.8
   bellSound2: campanita2
   nextCustomerDelay: 0.6
+  happyClientSound: happyClientSound
   probabilityNoTip: 0
   tipPopup: {fileID: 1680314698}
 --- !u!1 &842726167
@@ -5375,7 +5376,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 12
   m_Sprite: {fileID: -857649321454918358, guid: 7dd97b6022468a54581849dae8a8ab87, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -10612,7 +10613,7 @@ GameObject:
   - component: {fileID: 1735146847}
   - component: {fileID: 1735146848}
   m_Layer: 0
-  m_Name: Reloj
+  m_Name: RelojTimer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10627,7 +10628,7 @@ Transform:
   m_GameObject: {fileID: 1735146846}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -298, y: 18, z: -7416}
+  m_LocalPosition: {x: -298, y: 18, z: -9881}
   m_LocalScale: {x: 26.279947, y: 24.938393, z: 82.4}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10676,7 +10677,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 12
+  m_SortingOrder: 11
   m_Sprite: {fileID: 1881686361511009843, guid: 7dd97b6022468a54581849dae8a8ab87, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

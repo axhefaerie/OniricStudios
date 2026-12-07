@@ -107,6 +107,8 @@ public class ClientComponent : MonoBehaviour
         if (blink != null) { blink.SetPaused(true); }
         sr.sprite = type.happySprite;
         if (shake != null) { shake.Shake(); }
+
+        
     }
 
     public void ShowAngry()

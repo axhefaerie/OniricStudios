@@ -56,10 +56,15 @@ public class CustomerSpawner : MonoBehaviour
     public string bellSound2 = "campanita2"; // suena al desaparecer del todo
     public float nextCustomerDelay = 0.6f;  // espera antes del siguiente
 
+    [Header("SONIDOS CLIENTE")]
+    public string happyClientSound = "happyClientSound";
+
+    
     // Variable de lectura
     public bool IsChangingCustomer => changingCustomer;
 
     //variables para las propinas(cada cliente tiene una probabilidad de dar propina)
+    [Header("PROPINAS")]
     [Range(0f, 1f)]
     public float probabilityNoTip = 0.00f;
     public TipPopup tipPopup;
@@ -266,6 +271,12 @@ public class CustomerSpawner : MonoBehaviour
         //AwardStars();
 
         GiveTip();
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(happyClientSound);
+        }
+
         //MarkCustomerHandled();
 
         // Cada pedido correcto suma un cliente -> cuando se alcanza el objetivo, la jornada termina
