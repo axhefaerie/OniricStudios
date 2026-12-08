@@ -18,7 +18,7 @@ MonoBehaviour:
   eatSprite: {fileID: 1710956211134866283, guid: 99c32c8fc29556d4a847acd50782aa98, type: 3}
   iconMobileSprite: {fileID: 6461003491674731114, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: -4617713861045735983, guid: d9a46a7ac152a5d46822a188c2dc3285, type: 3}
-  angrySprite: {fileID: -4617713861045735983, guid: d9a46a7ac152a5d46822a188c2dc3285, type: 3}
+  angrySprite: {fileID: 2435157660975386837, guid: f04158c47db38a345b5b6193bab753eb, type: 3}
   isSpecial: 1
   probabilityNoTip: 1
   stealsAllMoney: 1

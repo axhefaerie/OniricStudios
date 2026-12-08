@@ -321,6 +321,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: c15c223abfcb0d44b881efe452de7c30, type: 3}
   - {fileID: 8300000, guid: fb6024bebdc3ab44f8fe008c4bfa3d3d, type: 3}
   - {fileID: 8300000, guid: ba4402fcaa7f1e8449ce3e2e37cff3a3, type: 3}
+  - {fileID: 8300000, guid: e7d2a9e55b8a80042b3eb70834bec3ac, type: 3}
 --- !u!4 &120030620
 Transform:
   m_ObjectHideFlags: 0
@@ -2018,8 +2019,8 @@ MonoBehaviour:
   plantBookPage: 0
   currentDay: 1
   clientsServedToday: 0
-  dayDuration: 50
-  remainingDayTime: 50
+  dayDuration: 60
+  remainingDayTime: 60
   dayTimerRunning: 0
   dailyTips: 0
   moneyAtDayStart: 0

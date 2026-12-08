@@ -351,8 +351,10 @@ public class CustomerSpawner : MonoBehaviour
         {
             Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + "pabo");
 
-            GameManager.Instance.totalMoney = 0;
-            GameManager.Instance.currentTip = 0;
+            tipPopup.MostrarPropinaPerdida(GameManager.Instance.dailyTips);
+
+            GameManager.Instance.dailyTips = 0; // Te quita las propinas que llevabas
+            GameManager.Instance.currentTip = 0; // No te da propina obv
         }
 
 
@@ -398,45 +400,6 @@ public class CustomerSpawner : MonoBehaviour
         StartCoroutine(CustomerLeavesAfterDelay());
         GameManager.Instance.timerRunning = false;
     }
-
-    // Este metodo marca cuando se ha atendido a los clientes especiales
-    /*
-    private void MarkCustomerHandled()
-    {
-        var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
-        if (randomizer != null && randomizer.customerType != null && GameManager.Instance.IsSpecialCustomer(randomizer.customerType))
-        {
-            GameManager.Instance.specialCustomersServed++;
-        }
-    }
-    */
-
-    // Se comprueba si se ha atendido a todos los clientes especiales
-    /*
-    private void CheckEndGame()
-    {
-        if (GameManager.Instance.specialCustomersServed >= GameManager.Instance.totalSpecialCustomers)
-            EndGame();
-    }
-    */
-
-    // Este método permite atribuir una puntuación al jugador para posteriormente decidir si ha ganado o perdido
-    /*
-    private void AwardStars()
-    {
-        int wrong = GameManager.Instance.wrongDeliveries;
-        int stars;
-
-        if (wrong == 0) stars = 3;
-        else if (wrong == 1) stars = 2;
-        else if (wrong == 2) stars =1;
-        else stars = -1;
-
-        GameManager.Instance.totalStarsEarned += stars;
-        GameManager.Instance.totalStarsPossible += 3;   // siempre suma 3 posibles
-        
-    }
-    */
 
     //metodo para calcular las propinas
     private void GiveTip()

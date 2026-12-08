@@ -3581,7 +3581,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sfxSound: pasarPaginaSound
+  sfxSound: pageSound
   playOnClick: 1
 --- !u!114 &695210654
 MonoBehaviour:
@@ -10859,7 +10859,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sfxSound: pasarPaginaSound
+  sfxSound: pageSound
   playOnClick: 1
 --- !u!114 &1745675130
 MonoBehaviour:
@@ -13474,6 +13474,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 660917564482941357, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
+      propertyPath: sfxSound
+      value: pageSound
+      objectReference: {fileID: 0}
     - target: {fileID: 2083279145061405711, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
       propertyPath: m_SortingOrder
       value: 2
@@ -13569,6 +13573,10 @@ PrefabInstance:
     - target: {fileID: 5448145433812605516, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5999875844660320835, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
+      propertyPath: sfxSound
+      value: pageSound
       objectReference: {fileID: 0}
     - target: {fileID: 8979269428259730141, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
       propertyPath: m_IsActive

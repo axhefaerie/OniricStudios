@@ -1,4 +1,3 @@
-
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -11,13 +10,23 @@ public class TipPopup : MonoBehaviour
 
     public void MostrarPropina(int cantidad)
     {
-        StopAllCoroutines();
-        StartCoroutine(AnimarPropina(cantidad));
+        MostrarTexto("+" + cantidad + "pabo");
     }
 
-    IEnumerator AnimarPropina(int cantidad)
+    public void MostrarPropinaPerdida(int cantidad)
     {
-        texto.text = "+" + cantidad + "pabo";
+        MostrarTexto("-" + cantidad + "pabo");
+    }
+
+    void MostrarTexto(string mensaje)
+    {
+        StopAllCoroutines();
+        StartCoroutine(AnimarPropina(mensaje));
+    }
+
+    IEnumerator AnimarPropina(string mensaje)
+    {
+        texto.text = mensaje;
         texto.gameObject.SetActive(true);
 
         Color colorInicial = texto.color;
