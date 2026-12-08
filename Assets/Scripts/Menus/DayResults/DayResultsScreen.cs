@@ -43,7 +43,8 @@ public class DayResultsScreen : MonoBehaviour
         {
             if(sprite == null) continue;
             GameObject icon = Instantiate(unlockIconPrefab, container);
-            icon.GetComponent<UnityEngine.UI.Image>().sprite = sprite;
+            icon.transform.Find("FloatingImage")
+     .GetComponent<UnityEngine.UI.Image>().sprite = sprite;
         }
 }
 
