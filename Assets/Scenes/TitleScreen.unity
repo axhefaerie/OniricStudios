@@ -308,6 +308,19 @@ MonoBehaviour:
   - {fileID: 8300000, guid: d03cc1773a4cb7b42bb7980e676a6091, type: 3}
   - {fileID: 8300000, guid: 577062c4ebeb7c848a786499d6322e8e, type: 3}
   - {fileID: 8300000, guid: 51e98a5f702811a488ed5015b40f6282, type: 3}
+  - {fileID: 8300000, guid: 99327d97187aaf44ba95397330944c78, type: 3}
+  - {fileID: 8300000, guid: aeedd20e699f1db45a6ea7f834054cf5, type: 3}
+  - {fileID: 8300000, guid: 200b25fd14c76a0498920881bb167d59, type: 3}
+  - {fileID: 8300000, guid: 52f025c5ce6bcbf4587eb2634cfd16f2, type: 3}
+  - {fileID: 8300000, guid: 0a3eeb23d33f0dd4fa6761ad863acf2b, type: 3}
+  - {fileID: 8300000, guid: 0792e73ebd1e9d4499b40bf661ab264a, type: 3}
+  - {fileID: 8300000, guid: 82a7714014ee738448fb248007cd9974, type: 3}
+  - {fileID: 8300000, guid: 501dfdc209e61dc4c91037608c8e57df, type: 3}
+  - {fileID: 8300000, guid: 08b28d45929bb1f4587c49d4d3e8d494, type: 3}
+  - {fileID: 8300000, guid: d686f8bf75ebfdf4a83e14b907a40da0, type: 3}
+  - {fileID: 8300000, guid: c15c223abfcb0d44b881efe452de7c30, type: 3}
+  - {fileID: 8300000, guid: fb6024bebdc3ab44f8fe008c4bfa3d3d, type: 3}
+  - {fileID: 8300000, guid: ba4402fcaa7f1e8449ce3e2e37cff3a3, type: 3}
 --- !u!4 &120030620
 Transform:
   m_ObjectHideFlags: 0
@@ -2005,8 +2018,8 @@ MonoBehaviour:
   plantBookPage: 0
   currentDay: 1
   clientsServedToday: 0
-  dayDuration: 10
-  remainingDayTime: 10
+  dayDuration: 50
+  remainingDayTime: 50
   dayTimerRunning: 0
   dailyTips: 0
   moneyAtDayStart: 0
@@ -2023,7 +2036,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 404302a8005a624499068aad61ee0e2e, type: 2}
   unlockedIngredients: []
   unlockedRecipes: []
-  infiniteModeUnlocked: 0
+  infiniteModeUnlocked: 1
   isInfiniteMode: 0
 --- !u!1 &589030906
 GameObject:

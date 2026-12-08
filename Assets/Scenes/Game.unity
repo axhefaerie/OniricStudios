@@ -814,6 +814,7 @@ GameObject:
   - component: {fileID: 174564735}
   - component: {fileID: 174564738}
   - component: {fileID: 174564737}
+  - component: {fileID: 174564739}
   - component: {fileID: 174564736}
   m_Layer: 0
   m_Name: SusSouce
@@ -953,6 +954,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &174564739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 174564734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: bobSauceSound
+  playOnClick: 0
 --- !u!1 &184250127
 GameObject:
   m_ObjectHideFlags: 0
@@ -1734,6 +1749,7 @@ GameObject:
   - component: {fileID: 391131201}
   - component: {fileID: 391131204}
   - component: {fileID: 391131203}
+  - component: {fileID: 391131205}
   - component: {fileID: 391131202}
   m_Layer: 0
   m_Name: Miel
@@ -1873,6 +1889,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &391131205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391131200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: sauceSound
+  playOnClick: 0
 --- !u!1 &433497448
 GameObject:
   m_ObjectHideFlags: 0
@@ -4566,13 +4596,12 @@ MonoBehaviour:
   silhouetteFadeIn: 0.8
   fadeDuration: 0.8
   bellLeadIn: 0.3
-  bellSound: campanita
   exitHoldBefore: 0.1
   exitFadeDuration: 1.2
   exitSilhouetteFadeOut: 0.8
-  bellSound2: campanita2
   nextCustomerDelay: 0.6
   happyClientSound: happyClientSound
+  enterSoundBell: doorbellSound
   probabilityNoTip: 0
   tipPopup: {fileID: 1680314698}
 --- !u!1 &842726167
@@ -5166,6 +5195,7 @@ GameObject:
   - component: {fileID: 903974439}
   - component: {fileID: 903974442}
   - component: {fileID: 903974441}
+  - component: {fileID: 903974443}
   - component: {fileID: 903974440}
   m_Layer: 0
   m_Name: PorcionMoscas
@@ -5305,6 +5335,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &903974443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 903974438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: flySound
+  playOnClick: 0
 --- !u!114 &918757818 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2886190615014326543, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
@@ -6163,6 +6207,7 @@ GameObject:
   - component: {fileID: 1092898134}
   - component: {fileID: 1092898137}
   - component: {fileID: 1092898136}
+  - component: {fileID: 1092898138}
   - component: {fileID: 1092898135}
   m_Layer: 0
   m_Name: Purpurina
@@ -6302,6 +6347,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1092898138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092898133}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: magicSauceSound
+  playOnClick: 0
 --- !u!1 &1105086558
 GameObject:
   m_ObjectHideFlags: 0
@@ -7480,6 +7539,7 @@ GameObject:
   - component: {fileID: 1301253172}
   - component: {fileID: 1301253175}
   - component: {fileID: 1301253174}
+  - component: {fileID: 1301253176}
   - component: {fileID: 1301253173}
   m_Layer: 0
   m_Name: PorcionFresas
@@ -7619,6 +7679,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1301253176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301253171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: boopSound
+  playOnClick: 0
 --- !u!1 &1304043690
 GameObject:
   m_ObjectHideFlags: 0
@@ -7630,6 +7704,7 @@ GameObject:
   - component: {fileID: 1304043691}
   - component: {fileID: 1304043694}
   - component: {fileID: 1304043693}
+  - component: {fileID: 1304043695}
   - component: {fileID: 1304043692}
   m_Layer: 0
   m_Name: CabezaSanti
@@ -7769,6 +7844,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1304043695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304043690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: santiagoSound
+  playOnClick: 0
 --- !u!1 &1318905019
 GameObject:
   m_ObjectHideFlags: 0
@@ -9838,6 +9927,7 @@ GameObject:
   - component: {fileID: 1624694761}
   - component: {fileID: 1624694764}
   - component: {fileID: 1624694763}
+  - component: {fileID: 1624694765}
   - component: {fileID: 1624694762}
   m_Layer: 0
   m_Name: PorcionWebo
@@ -9977,6 +10067,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1624694765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1624694760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: sauceSound
+  playOnClick: 0
 --- !u!1 &1626261066
 GameObject:
   m_ObjectHideFlags: 0
@@ -10075,6 +10179,7 @@ GameObject:
   - component: {fileID: 1638612543}
   - component: {fileID: 1638612546}
   - component: {fileID: 1638612545}
+  - component: {fileID: 1638612547}
   - component: {fileID: 1638612544}
   m_Layer: 0
   m_Name: Nata
@@ -10214,6 +10319,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1638612547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1638612542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: creamSound
+  playOnClick: 0
 --- !u!1 &1672871629
 GameObject:
   m_ObjectHideFlags: 0
@@ -10997,6 +11116,7 @@ GameObject:
   - component: {fileID: 1834364863}
   - component: {fileID: 1834364866}
   - component: {fileID: 1834364865}
+  - component: {fileID: 1834364867}
   - component: {fileID: 1834364864}
   m_Layer: 0
   m_Name: Sirope
@@ -11136,6 +11256,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1834364867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834364862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: sauceSound
+  playOnClick: 0
 --- !u!1 &1834585196
 GameObject:
   m_ObjectHideFlags: 0
@@ -11282,6 +11416,7 @@ GameObject:
   - component: {fileID: 1834629010}
   - component: {fileID: 1834629013}
   - component: {fileID: 1834629012}
+  - component: {fileID: 1834629014}
   - component: {fileID: 1834629011}
   m_Layer: 0
   m_Name: PorcionEstrellas
@@ -11421,6 +11556,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1834629014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834629009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: starSound
+  playOnClick: 0
 --- !u!1 &1866746523
 GameObject:
   m_ObjectHideFlags: 0
@@ -11476,6 +11625,7 @@ GameObject:
   - component: {fileID: 1901317607}
   - component: {fileID: 1901317610}
   - component: {fileID: 1901317609}
+  - component: {fileID: 1901317611}
   - component: {fileID: 1901317608}
   m_Layer: 0
   m_Name: Sangre
@@ -11615,6 +11765,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1901317611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1901317606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: bloodSound
+  playOnClick: 0
 --- !u!1 &1902145587
 GameObject:
   m_ObjectHideFlags: 0
@@ -11626,6 +11790,7 @@ GameObject:
   - component: {fileID: 1902145588}
   - component: {fileID: 1902145591}
   - component: {fileID: 1902145590}
+  - component: {fileID: 1902145592}
   - component: {fileID: 1902145589}
   m_Layer: 0
   m_Name: PorcionPepinillos
@@ -11765,6 +11930,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1902145592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902145587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: boopSound
+  playOnClick: 0
 --- !u!1 &1923071117
 GameObject:
   m_ObjectHideFlags: 0
@@ -12630,6 +12809,7 @@ GameObject:
   - component: {fileID: 2096438313}
   - component: {fileID: 2096438316}
   - component: {fileID: 2096438315}
+  - component: {fileID: 2096438317}
   - component: {fileID: 2096438314}
   m_Layer: 0
   m_Name: PorcionOjos
@@ -12769,6 +12949,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &2096438317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2096438312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: eyeSound
+  playOnClick: 0
 --- !u!1 &2115332944
 GameObject:
   m_ObjectHideFlags: 0

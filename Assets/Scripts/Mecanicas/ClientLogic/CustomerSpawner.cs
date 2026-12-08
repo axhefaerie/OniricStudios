@@ -46,20 +46,22 @@ public class CustomerSpawner : MonoBehaviour
     public float silhouetteFadeIn = 0.8f;   // silueta de 0 a negro
     public float fadeDuration = 1.2f;   // cuánto tarda en subir la opacidad
     public float bellLeadIn = 0.35f;     // pausa entre la campanita y la animación
-    public string bellSound = "campanita";      // sonido de campana
+    
     private bool spawnAnimating = false;
 
     [Header("ANIMACION SALIDA")]
     public float exitHoldBefore = 0.1f;      // espera antes de empezar a irse
     public float exitFadeDuration = 0.6f;    // sprite real a negro
     public float exitSilhouetteFadeOut = 0.3f; // negro a transparente
-    public string bellSound2 = "campanita2"; // suena al desaparecer del todo
+    
     public float nextCustomerDelay = 0.6f;  // espera antes del siguiente
 
     [Header("SONIDOS CLIENTE")]
     public string happyClientSound = "happyClientSound";
-
+    public string enterSoundBell = "doorbellSound";      // sonido de entrada
+    //public string exitSoundBell = "clientExitSound"; // suena al desaparecer del todo
     
+
     // Variable de lectura
     public bool IsChangingCustomer => changingCustomer;
 
@@ -574,7 +576,7 @@ public class CustomerSpawner : MonoBehaviour
         if (blink != null) blink.SetPaused(true);
 
         // Campanita
-        if (AudioManager.Instance != null && !string.IsNullOrEmpty(bellSound)) { AudioManager.Instance.PlaySfx(bellSound); }
+        if (AudioManager.Instance != null && !string.IsNullOrEmpty(enterSoundBell)) { AudioManager.Instance.PlaySfx(enterSoundBell); }
 
         yield return null;
 
@@ -682,7 +684,7 @@ public class CustomerSpawner : MonoBehaviour
         sr.color = new Color(0f, 0f, 0f, 0f);
 
         // Campanita 2 al desaparecer del todo
-        if (AudioManager.Instance != null && !string.IsNullOrEmpty(bellSound2)) { AudioManager.Instance.PlaySfx(bellSound2); }
+        //if (AudioManager.Instance != null && !string.IsNullOrEmpty(exitSoundBell)) { AudioManager.Instance.PlaySfx(exitSoundBell); }
 
         spawnAnimating = false;
         if (currentCustomer == customer) { currentCustomer = null; }
