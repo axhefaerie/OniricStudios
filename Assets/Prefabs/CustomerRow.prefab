@@ -27,7 +27,7 @@ RectTransform:
   m_GameObject: {fileID: 2340336449849057586}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.49050006, y: 0.31645167, z: 0.31645167}
+  m_LocalScale: {x: 0.4558168, y: 0.29407537, z: 0.29407537}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 9150720083645835656}
@@ -35,7 +35,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 200, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6908072167124640433
 CanvasRenderer:
@@ -98,7 +98,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 8
+  m_fontStyle: 16
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -130,7 +130,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -7.8127594, y: 0, z: 8.693703, w: 0}
+  m_margin: {x: -5.436722, y: -6.3613033, z: 4.750286, w: -5.9176636}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -166,7 +166,7 @@ RectTransform:
   m_GameObject: {fileID: 7045494464253154717}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.122515, y: 2.3960989, z: 1.0442}
+  m_LocalScale: {x: 1.1744312, y: 2.0965865, z: 1.0442}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6861718403572480308}
@@ -175,8 +175,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -0.02722168, y: 0}
+  m_SizeDelta: {x: 170, y: 32}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3265814458942774904
 CanvasRenderer:
@@ -328,7 +328,7 @@ RectTransform:
   m_GameObject: {fileID: 7336343642776036693}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5002917, y: 0.26706016, z: 0.5183746}
+  m_LocalScale: {x: 0.48149177, y: 0.25790814, z: 0.641898}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 9150720083645835656}

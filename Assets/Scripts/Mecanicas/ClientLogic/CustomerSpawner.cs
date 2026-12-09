@@ -302,7 +302,7 @@ public class CustomerSpawner : MonoBehaviour
         GameManager.Instance.hasCustomer = false;
 
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
-        GameManager.Instance.UnlockCustomer(randomizer.customerType);
+        GameManager.Instance.UnlockCustomer(randomizer.customerType.customerName);
 
         StartCoroutine(ChangeCustomerAfterDelay(randomizer));
     }
@@ -349,7 +349,7 @@ public class CustomerSpawner : MonoBehaviour
 
         if (type.stealsAllMoney)
         {
-            Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + "pabo");
+            Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + " pabo");
 
             tipPopup.MostrarPropinaPerdida(GameManager.Instance.dailyTips);
 

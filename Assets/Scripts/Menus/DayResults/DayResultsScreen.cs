@@ -13,11 +13,16 @@ public class DayResultsScreen : MonoBehaviour
     public Transform ingredientsContainer;
     public Transform recipesContainer;
     public GameObject unlockIconPrefab;
+    public GameObject panelDiario;
+    public GameObject panelDesbloqueos;
 
     public string gameplaySceneName = "Game";
 
     private void Start()
     {
+        panelDiario.SetActive(true);
+        panelDesbloqueos.SetActive(false);
+
         GameManager gm = GameManager.Instance;
 
         dayText.text = "DÍA " + gm.currentDay + " COMPLETADO";
@@ -52,5 +57,11 @@ public class DayResultsScreen : MonoBehaviour
     {
         GameManager.Instance.AdvanceDay();
         SceneManager.LoadScene(gameplaySceneName);
+    }
+
+    public void Conituar()
+    {
+        panelDiario.SetActive(false);
+        panelDesbloqueos.SetActive(true);
     }
 }

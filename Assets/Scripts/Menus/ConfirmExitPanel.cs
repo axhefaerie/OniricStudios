@@ -1,22 +1,28 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class ConfirmExitPanel : MonoBehaviour
 {
-    [Header("REFERENCIAS")]
-    public GameButtons gameButtons;
-
-    [Header("ESCENAS")]
+    public PhoneMenuController phone;
     public string titleSceneName = "TitleScreen";
+
+    public Animator animator;
+    public string appearState = "Panel_Appear";
+    public float appearTime = 0.35f;
+
+    public GameObject contentRoot;   // el texto y los botones Sí/No
 
     private enum ExitTarget { TitleScreen, QuitGame }
     private ExitTarget target;
 
+    private bool busy = false;
+
     private void Awake()
     {
-        if (gameButtons == null)
-            gameButtons = FindObjectOfType<GameButtons>(true);
+        if (phone == null)
+            phone = FindObjectOfType<PhoneMenuController>(true);
     }
 
     // Botón Inicio del menú de pausa
@@ -35,8 +41,26 @@ public class ConfirmExitPanel : MonoBehaviour
 
     private void Show()
     {
+        if (busy) return;
+        busy = true;
+
         gameObject.SetActive(true);
         transform.SetAsLastSibling();
+
+        contentRoot.SetActive(false);
+        animator.Play(appearState, 0, 0f);
+
+        StartCoroutine(ShowRoutine());
+    }
+
+    private IEnumerator ShowRoutine()
+    {
+        yield return null;
+        animator.Play(appearState, 0, 0f);
+        yield return new WaitForSecondsRealtime(appearTime);
+       contentRoot.SetActive(true);
+
+        busy = false;
     }
 
     // Botón "Sí"
@@ -44,15 +68,19 @@ public class ConfirmExitPanel : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        if (gameButtons != null)
-            gameButtons.isPaused = false;
+        phone.ForceUnpause();
 
         gameObject.SetActive(false);
 
         if (target == ExitTarget.TitleScreen)
+        {
             SceneManager.LoadScene(titleSceneName);
+        }          
         else
-            QuitApplication();
+        { 
+            QuitApplication(); 
+        }
+            
     }
 
     // Botón "No": solo cierra el panel, la pausa sigue

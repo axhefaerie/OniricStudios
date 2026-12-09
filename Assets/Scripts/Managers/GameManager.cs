@@ -48,6 +48,7 @@ public class GameManager : MonoBehaviour
 
     [Header("DESBLOQUEO CLIENTES MOVIL")]
     public List<string> unlockedCustomers = new List<string>(); // Lista que guarda los clientes que se van desbloqueando
+    private const string UnlockedKey = "unlocked_customers";
 
     //[Header("CONTADOR ESTRELLAS")]
     // public int totalStarsEarned = 0;   // estrellas conseguidas
@@ -109,6 +110,7 @@ public class GameManager : MonoBehaviour
 
         // Carga el progreso guardado
         highestUnlockedDay = PlayerPrefs.GetInt("HighestUnlockedDay", 1);
+        LoadCustomers();
     }
 
     //para que el temporizador funcione aunque se cambie de escena
@@ -152,10 +154,27 @@ public class GameManager : MonoBehaviour
         // bakedSprite = finalSprite;
     }
 
-    public void UnlockCustomer(CustomerType type)
+    public void UnlockCustomer(string customerName)
     {
-        if (type == null) return;
-        if (!unlockedCustomers.Contains(type.customerName)) { unlockedCustomers.Add(type.customerName); }
+        if (unlockedCustomers.Contains(customerName)) return;
+        unlockedCustomers.Add(customerName);
+        SaveCustomers();
+    }
+
+    private void SaveCustomers()
+    {
+        PlayerPrefs.SetString(UnlockedKey, string.Join("|", unlockedCustomers));
+        PlayerPrefs.Save();
+    }
+
+    private void LoadCustomers()
+    {
+        unlockedCustomers.Clear();
+        string raw = PlayerPrefs.GetString(UnlockedKey, "");
+        if (string.IsNullOrEmpty(raw)) return;
+
+        foreach (string name in raw.Split('|'))
+            if (!string.IsNullOrEmpty(name)) unlockedCustomers.Add(name);
     }
 
     public bool IsSpecialCustomer(CustomerType type)

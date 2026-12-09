@@ -15,10 +15,10 @@ MonoBehaviour:
   customerName: CaraPie
   sprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
   blinkSprite: {fileID: -7139407361142981149, guid: 24ce345c5a1820d45bd6141f4c53f5c3, type: 3}
-  eatSprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
+  eatSprite: {fileID: -4505109326113108656, guid: 836927e91b89b2847b8dbea65903f3a0, type: 3}
   iconMobileSprite: {fileID: 1395338226281906750, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: 0}
-  angrySprite: {fileID: 0}
+  angrySprite: {fileID: 4684540118041686145, guid: 2b7bc06834679554ca2a3368831f0bda, type: 3}
   isSpecial: 0
   probabilityNoTip: 0
   stealsAllMoney: 0

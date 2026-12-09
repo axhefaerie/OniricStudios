@@ -33,8 +33,8 @@ public class VaseComponent : MonoBehaviour
     // Añade la flor al jarrón si no hay previamente una puesta, devuelve si se ha podido añadir o no
     public bool AddFlower(IngredientComponent ing)
     {
-        if (ing == null || ing.type != IngredientComponent.IngredientType.Flower) return false;
-        if (flower != null) { return false; }  // ya hay una flor
+        if (ing == null || ing.type != IngredientComponent.IngredientType.Flower) { return false; }    // Si es otro tipo de ingrediente, no se hace nada
+        if (flower == ing) { return false; }  // si es la misma flor, no se hace nada
 
         flower = ing;
         Rebuild();          // Se reconstruye visuyalmente

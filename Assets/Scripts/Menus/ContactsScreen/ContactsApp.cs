@@ -21,7 +21,7 @@ public class ContactsApp : MonoBehaviour
         ShowList();
     }
 
-    // ---------- Pantalla 1 ----------
+    // Pantalla con la lista
     public void ShowList()
     {
         listScreen.SetActive(true);
@@ -29,6 +29,7 @@ public class ContactsApp : MonoBehaviour
         RefreshList();
     }
 
+    // Se actualiza la lista con los nuevos contactos
     public void RefreshList()
     {
         foreach (Transform child in content)
@@ -74,4 +75,5 @@ public class ContactsApp : MonoBehaviour
     {
         ShowList();
     }
+
 }

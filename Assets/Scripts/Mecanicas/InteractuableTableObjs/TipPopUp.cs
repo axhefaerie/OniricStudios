@@ -10,12 +10,12 @@ public class TipPopup : MonoBehaviour
 
     public void MostrarPropina(int cantidad)
     {
-        MostrarTexto("+" + cantidad + "pabo");
+        MostrarTexto("+" + cantidad + " pabo");
     }
 
     public void MostrarPropinaPerdida(int cantidad)
     {
-        MostrarTexto("-" + cantidad + "pabo");
+        MostrarTexto("-" + cantidad + " pabo");
     }
 
     void MostrarTexto(string mensaje)

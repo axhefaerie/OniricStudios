@@ -5,10 +5,9 @@ using UnityEngine.SceneManagement;
 public class GameButtons : MonoBehaviour
 {
     [Header("PANELS")]
-    public GameObject menuPausa;
-    public GameObject menuContactos;
-    public GameObject menuAjustes;
+    public PhoneMenuController phone;
     public GameObject panelLibroRecetas;
+    public GameObject menuOpciones;
     public GameObject panelLibroPlantas;
     public GameObject panelCreditos;
     public ConfirmExitPanel confirmExitPanel;
@@ -22,13 +21,11 @@ public class GameButtons : MonoBehaviour
     [Header("RECIPIE BOOK")]
     public RecipeBook recipeBook;
 
-    public bool isPaused = false;
+    public bool isPaused => phone != null && phone.IsPaused;
 
-    
     public void startGame_Btn()
     {
         Time.timeScale = 1f;
-        isPaused = false;
         GameManager.Instance.ResetCurrentDay();
         SceneManager.LoadScene("Game");
     }
@@ -41,7 +38,6 @@ public class GameButtons : MonoBehaviour
     public void startDaySelection_Btn()
     {
         Time.timeScale = 1f;
-        isPaused = false;
         SceneManager.LoadScene(daySelectionScene);
     }
 
@@ -55,7 +51,7 @@ public class GameButtons : MonoBehaviour
          confirmExitPanel.AskExitToTitle();
     }
 
-    public void ResumeGame()
+   /* public void ResumeGame()
     {
         menuPausa.SetActive(false);
         Time.timeScale = 1;
@@ -67,7 +63,7 @@ public class GameButtons : MonoBehaviour
         menuPausa.SetActive(true);
         Time.timeScale = 0; //Esto pausaria luego el juego (tipo, el tiempo) cuando tengamos algo xd osea pone la velocidad al 0
         isPaused = true;
-    }
+    }*/
 
     public void AbrirCreditos()
     {
@@ -81,10 +77,14 @@ public class GameButtons : MonoBehaviour
 
     public void Options()
     {
-        menuPausa.SetActive(false);
-        menuAjustes.SetActive(true);
+        menuOpciones.SetActive(true);
     }
 
+    public void CloseOtions()
+    {
+        menuOpciones.SetActive(false);
+    }
+    /*
     public void Contacts()
     {
         menuPausa.SetActive(false);
@@ -101,7 +101,7 @@ public class GameButtons : MonoBehaviour
     {
         menuContactos.SetActive(false);
         menuPausa.SetActive(true);
-    }
+    }*/
 
     public void AbrirLibroRecetas()
     {
