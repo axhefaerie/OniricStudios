@@ -13,17 +13,23 @@ MonoBehaviour:
   m_Name: Santiago
   m_EditorClassIdentifier: 
   customerName: Santiago
-  sprite: {fileID: -7698972732032084838, guid: 62ad6b15221969e4bbfbeb14fb355aa7, type: 3}
-  blinkSprite: {fileID: -7698972732032084838, guid: 62ad6b15221969e4bbfbeb14fb355aa7, type: 3}
-  eatSprite: {fileID: -7698972732032084838, guid: 62ad6b15221969e4bbfbeb14fb355aa7, type: 3}
-  happySprite: {fileID: 1006442778180946558, guid: b4a663e4527014e428bfcf4a5a39b2d1, type: 3}
-  angrySprite: {fileID: 6483956736344368408, guid: 725862984a2b2e146a65838e6b163387, type: 3}
+  sprite: {fileID: -1473824229516668976, guid: 8e7aa2d2659821647aca8d851a0462ba, type: 3}
+  blinkSprite: {fileID: -1473824229516668976, guid: 8e7aa2d2659821647aca8d851a0462ba, type: 3}
+  eatSprite: {fileID: -1473824229516668976, guid: 8e7aa2d2659821647aca8d851a0462ba, type: 3}
+  happySprite: {fileID: 7925933413896140286, guid: d277b5c15a8ba03488e01b88f017800e, type: 3}
+  angrySprite: {fileID: -7623561258285097075, guid: 5da93a579b526fd49b73a9b7b97d4697, type: 3}
   iconMobileSprite: {fileID: 8245175829003155614, guid: 9c736eebd10bf604aad35e41d638035f, type: 3}
   age: 51
   height: 1.93
   description: "Perdi\xF3 la cabeza no recuerda como."
   favoriteRecipe: {fileID: 11400000, guid: 09a74e59e8dca704fab996160b2deb49, type: 2}
   isSpecial: 0
+  reactionIngredient: {fileID: 11400000, guid: 77baf178677e39d40b70467954e14f22, type: 2}
+  reactionSprite: {fileID: -2956690020288192966, guid: be959725006a75d49a9f3ac7dc67c031, type: 3}
+  reactionBlinkSprite: {fileID: 1991526471598602911, guid: 9d0be3c9f97ecca4aa700e7aa86c8558, type: 3}
+  reactionEatSprite: {fileID: -2956690020288192966, guid: be959725006a75d49a9f3ac7dc67c031, type: 3}
+  reactionHappySprite: {fileID: -6617231437406671461, guid: 7d10bb00db2f544469909c8b5537db60, type: 3}
+  reactionAngrySprite: {fileID: -3387465005462171630, guid: 5f9afa7fd0ce33e40b45015b0b8be66e, type: 3}
   probabilityNoTip: 0
   stealsAllMoney: 0
   spawnPosition: {x: -0.8, y: -0.2, z: 0}

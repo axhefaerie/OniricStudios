@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dbc71b29c7d3c3b4591582952d2320bc, type: 3}
   m_Name: Seraphinna_Macarons
   m_EditorClassIdentifier: 
-  preferenceText: Rosa y salado
+  preferenceText: Las cosas no son lo que parecen.
   preferenceRecipe: {fileID: 11400000, guid: e69065d21f0775d47958d9614e79b64a, type: 2}

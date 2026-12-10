@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 1acaa695bf2a9c14b92d743677f6aaa0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8968191505712660249
+    second: GachasPage_0
+  - first:
+      213: 8656630481856758524
+    second: GachasPage_1
+  - first:
+      213: 4814268228702357817
+    second: GachasPage_2
+  - first:
+      213: 1298353566247156302
+    second: GachasPage_3
+  - first:
+      213: 7506189429952006285
+    second: GachasPage_4
+  - first:
+      213: -1254623521948853337
+    second: GachasPage_5
+  - first:
+      213: -1470952632516864897
+    second: GachasPage_6
+  - first:
+      213: 5634136581087315771
+    second: GachasPage_7
+  - first:
+      213: 4225078209119998311
+    second: GachasPage_8
+  - first:
+      213: -3096704535619823128
+    second: GachasPage_9
+  - first:
+      213: -6468142568474563710
+    second: GachasPage_10
+  - first:
+      213: 1033556214997208861
+    second: GachasPage_11
+  - first:
+      213: 2541502570591910630
+    second: GachasPage_12
+  - first:
+      213: 1974330200646230484
+    second: GachasPage_13
+  - first:
+      213: 9196168362725863497
+    second: GachasPage_14
+  - first:
+      213: 3994786956816518808
+    second: GachasPage_15
+  - first:
+      213: -8291857165874584756
+    second: GachasPage_16
+  - first:
+      213: 3001656337932902379
+    second: GachasPage_17
+  - first:
+      213: 9044365220314935800
+    second: GachasPage_18
+  - first:
+      213: 2091710952251076412
+    second: GachasPage_19
+  - first:
+      213: -6126435526491571767
+    second: GachasPage_20
+  - first:
+      213: 2252161199436318435
+    second: GachasPage_21
+  - first:
+      213: 536242720278433216
+    second: GachasPage_22
+  - first:
+      213: -377985333083209792
+    second: GachasPage_23
+  - first:
+      213: 3287985675163543013
+    second: GachasPage_24
+  - first:
+      213: 7097502132262254583
+    second: GachasPage_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GachasPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0425057559a8380800000000000000
+      internalID: -8968191505712660249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_1
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 827
+        width: 80
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf204e6fe87822870800000000000000
+      internalID: 8656630481856758524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_2
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 861
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939c0496277bfc240800000000000000
+      internalID: 4814268228702357817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_3
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 875
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4af50580bda40210800000000000000
+      internalID: 1298353566247156302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_4
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 879
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88c41d54875b2860800000000000000
+      internalID: 7506189429952006285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_5
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 816
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab9367dd8ea69ee0800000000000000
+      internalID: -1254623521948853337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_6
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 744
+        width: 289
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f741869cf50269be0800000000000000
+      internalID: -1470952632516864897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_7
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 692
+        width: 268
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b374ebb9e59703e40800000000000000
+      internalID: 5634136581087315771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_8
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 714
+        width: 98
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76157daee3e72aa30800000000000000
+      internalID: 4225078209119998311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_9
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 675
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e91a04c1ab4605d0800000000000000
+      internalID: -3096704535619823128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_10
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 688
+        width: 71
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bad798a9a8c36a0800000000000000
+      internalID: -6468142568474563710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_11
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 658
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f4e4ac6ede75e00800000000000000
+      internalID: 1033556214997208861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_12
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 671
+        width: 77
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea7fdb5f1b354320800000000000000
+      internalID: 2541502570591910630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_13
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 647
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d128d66bda366b10800000000000000
+      internalID: 1974330200646230484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_14
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 662
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940f5fa076a5f9f70800000000000000
+      internalID: 9196168362725863497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_15
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 672
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e896a6295507730800000000000000
+      internalID: 3994786956816518808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_16
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 640
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43a4cbf6d76dec80800000000000000
+      internalID: -8291857165874584756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_17
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 655
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef5a40398608a920800000000000000
+      internalID: 3001656337932902379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_18
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 611
+        width: 100
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1f4cfaf3a048d70800000000000000
+      internalID: 9044365220314935800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_19
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 593
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f28b95700470d10800000000000000
+      internalID: 2091710952251076412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_20
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 598
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9f22019578afaa0800000000000000
+      internalID: -6126435526491571767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_21
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 555
+        width: 256
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6c15dada8414f10800000000000000
+      internalID: 2252161199436318435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_22
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 535
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdc597b9ed117700800000000000000
+      internalID: 536242720278433216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_23
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 565
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf744b975021caf0800000000000000
+      internalID: -377985333083209792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_24
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 550
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e522b21d8541ad20800000000000000
+      internalID: 3287985675163543013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GachasPage_25
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 533
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7b11ac5946f7260800000000000000
+      internalID: 7097502132262254583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GachasPage_0: -8968191505712660249
+      GachasPage_1: 8656630481856758524
+      GachasPage_10: -6468142568474563710
+      GachasPage_11: 1033556214997208861
+      GachasPage_12: 2541502570591910630
+      GachasPage_13: 1974330200646230484
+      GachasPage_14: 9196168362725863497
+      GachasPage_15: 3994786956816518808
+      GachasPage_16: -8291857165874584756
+      GachasPage_17: 3001656337932902379
+      GachasPage_18: 9044365220314935800
+      GachasPage_19: 2091710952251076412
+      GachasPage_2: 4814268228702357817
+      GachasPage_20: -6126435526491571767
+      GachasPage_21: 2252161199436318435
+      GachasPage_22: 536242720278433216
+      GachasPage_23: -377985333083209792
+      GachasPage_24: 3287985675163543013
+      GachasPage_25: 7097502132262254583
+      GachasPage_3: 1298353566247156302
+      GachasPage_4: 7506189429952006285
+      GachasPage_5: -1254623521948853337
+      GachasPage_6: -1470952632516864897
+      GachasPage_7: 5634136581087315771
+      GachasPage_8: 4225078209119998311
+      GachasPage_9: -3096704535619823128
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

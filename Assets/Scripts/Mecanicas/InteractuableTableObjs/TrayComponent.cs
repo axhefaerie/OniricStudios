@@ -70,15 +70,23 @@ public class TrayComponent : MonoBehaviour
 
         // Buscar la flor añadida al plato
         IngredientComponent currentFlower = vase != null ? vase.Flower : null;
-        if (currentFlower == null && client.recipeRandomizer.WantsFlower())
-        {
-            FailDelivery(client);
-            ClearAll();
-            return false;
-        }
+
+        //if (currentFlower == null && client.recipeRandomizer.WantsFlower())
+        //{
+           // FailDelivery(client);
+            //ClearAll();
+            //return false;
+       // }
 
         // Comprobar receta y flor
         bool correct = client.ReceivePlate(delivered, currentFlower);
+
+        // Si la receta hace enfadar al cliente, se marcha directamente
+        if (client.WasAngeredByRecipe)
+        {
+            ClearAll();
+            return false;
+        }
 
         // Si el pedido es incorrecto, se tira directamente
         if (!correct)

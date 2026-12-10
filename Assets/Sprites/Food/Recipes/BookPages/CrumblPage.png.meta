@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 0ed4dbb9f07e11b4fa716969684fb763
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6165193183986424094
+    second: CrumblPage_0
+  - first:
+      213: 3044456873896344298
+    second: CrumblPage_1
+  - first:
+      213: -6317495279358676271
+    second: CrumblPage_2
+  - first:
+      213: 4881792808991075926
+    second: CrumblPage_3
+  - first:
+      213: -3003234327718842167
+    second: CrumblPage_4
+  - first:
+      213: 3112364284989157301
+    second: CrumblPage_5
+  - first:
+      213: 8169044281716436408
+    second: CrumblPage_6
+  - first:
+      213: 1247359510520415980
+    second: CrumblPage_7
+  - first:
+      213: 4675247448820457585
+    second: CrumblPage_8
+  - first:
+      213: 7163335876687919916
+    second: CrumblPage_9
+  - first:
+      213: -5426072329892151038
+    second: CrumblPage_10
+  - first:
+      213: -3778349885038176594
+    second: CrumblPage_11
+  - first:
+      213: -2121796525453606675
+    second: CrumblPage_12
+  - first:
+      213: -4771306589408588739
+    second: CrumblPage_13
+  - first:
+      213: 8488902416363795047
+    second: CrumblPage_14
+  - first:
+      213: -2697218595160562027
+    second: CrumblPage_15
+  - first:
+      213: -5215001129107472207
+    second: CrumblPage_16
+  - first:
+      213: 6537099022395278709
+    second: CrumblPage_17
+  - first:
+      213: -355075203152455314
+    second: CrumblPage_18
+  - first:
+      213: -2894890301144997308
+    second: CrumblPage_19
+  - first:
+      213: 1655441592645398043
+    second: CrumblPage_20
+  - first:
+      213: 6087717768548432775
+    second: CrumblPage_21
+  - first:
+      213: 8206105664719769254
+    second: CrumblPage_22
+  - first:
+      213: -638113790233527658
+    second: CrumblPage_23
+  - first:
+      213: -7995888795897335586
+    second: CrumblPage_24
+  - first:
+      213: -7606799848864666755
+    second: CrumblPage_25
+  - first:
+      213: -4173267759373273899
+    second: CrumblPage_26
+  - first:
+      213: -2994182776422086082
+    second: CrumblPage_27
+  - first:
+      213: -8367918325689708190
+    second: CrumblPage_28
+  - first:
+      213: 6254250285291940352
+    second: CrumblPage_29
+  - first:
+      213: -3966014458429357142
+    second: CrumblPage_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CrumblPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e664d8b675d07aa0800000000000000
+      internalID: -6165193183986424094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_1
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 867
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea76968565104a20800000000000000
+      internalID: 3044456873896344298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_2
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 882
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d27e93d38fb358a0800000000000000
+      internalID: -6317495279358676271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_3
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 888
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e28f6e1bc9fb340800000000000000
+      internalID: 4881792808991075926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_4
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 901
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c03f0f6a4e5256d0800000000000000
+      internalID: -3003234327718842167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 831
+        width: 84
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf2462c3d6513b20800000000000000
+      internalID: 3112364284989157301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_6
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 812
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bde4262e764e5170800000000000000
+      internalID: 8169044281716436408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_7
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 816
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce646c3bdd28f4110800000000000000
+      internalID: 1247359510520415980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_8
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 832
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170aeffb8c0d1e040800000000000000
+      internalID: 4675247448820457585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_9
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 842
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b7bc0e608496360800000000000000
+      internalID: 7163335876687919916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_10
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 779
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201c33be6f7b2b4b0800000000000000
+      internalID: -5426072329892151038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_11
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 719
+        width: 212
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea659215cca909bc0800000000000000
+      internalID: -3778349885038176594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_12
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 716
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de00ea64d4ddd82e0800000000000000
+      internalID: -2121796525453606675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_13
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 744
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c02d7bfe9e8cdb0800000000000000
+      internalID: -4771306589408588739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 684
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762b15485c3aec570800000000000000
+      internalID: 8488902416363795047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_15
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 696
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59660e96afd819ad0800000000000000
+      internalID: -2697218595160562027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_16
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 678
+        width: 73
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0c9447a1890a7b0800000000000000
+      internalID: -5215001129107472207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_17
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 701
+        width: 65
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5758c630de078ba50800000000000000
+      internalID: 6537099022395278709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_18
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 715
+        width: 51
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e695c87ebf4821bf0800000000000000
+      internalID: -355075203152455314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_19
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 649
+        width: 50
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4426780eb9843d7d0800000000000000
+      internalID: -2894890301144997308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_20
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 680
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e290c8b5f49f610800000000000000
+      internalID: 1655441592645398043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_21
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 660
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bb92f6e0beb7450800000000000000
+      internalID: 6087717768548432775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_22
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 675
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae41fecf91f1e170800000000000000
+      internalID: 8206105664719769254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_23
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 624
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a3ade73e6f427f0800000000000000
+      internalID: -638113790233527658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_24
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 632
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed073011185e80190800000000000000
+      internalID: -7995888795897335586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_25
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 650
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b2dea07d73f6690800000000000000
+      internalID: -7606799848864666755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_26
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 637
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d437f175139516c0800000000000000
+      internalID: -4173267759373273899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_27
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 601
+        width: 210
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ac4c2f0a68276d0800000000000000
+      internalID: -2994182776422086082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_28
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 623
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26198cf2e9e2fdb80800000000000000
+      internalID: -8367918325689708190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_29
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 564
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a263f7f7f8bc650800000000000000
+      internalID: 6254250285291940352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrumblPage_30
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 566
+        width: 124
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa34147ecd2e5f8c0800000000000000
+      internalID: -3966014458429357142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CrumblPage_0: -6165193183986424094
+      CrumblPage_1: 3044456873896344298
+      CrumblPage_10: -5426072329892151038
+      CrumblPage_11: -3778349885038176594
+      CrumblPage_12: -2121796525453606675
+      CrumblPage_13: -4771306589408588739
+      CrumblPage_14: 8488902416363795047
+      CrumblPage_15: -2697218595160562027
+      CrumblPage_16: -5215001129107472207
+      CrumblPage_17: 6537099022395278709
+      CrumblPage_18: -355075203152455314
+      CrumblPage_19: -2894890301144997308
+      CrumblPage_2: -6317495279358676271
+      CrumblPage_20: 1655441592645398043
+      CrumblPage_21: 6087717768548432775
+      CrumblPage_22: 8206105664719769254
+      CrumblPage_23: -638113790233527658
+      CrumblPage_24: -7995888795897335586
+      CrumblPage_25: -7606799848864666755
+      CrumblPage_26: -4173267759373273899
+      CrumblPage_27: -2994182776422086082
+      CrumblPage_28: -8367918325689708190
+      CrumblPage_29: 6254250285291940352
+      CrumblPage_3: 4881792808991075926
+      CrumblPage_30: -3966014458429357142
+      CrumblPage_4: -3003234327718842167
+      CrumblPage_5: 3112364284989157301
+      CrumblPage_6: 8169044281716436408
+      CrumblPage_7: 1247359510520415980
+      CrumblPage_8: 4675247448820457585
+      CrumblPage_9: 7163335876687919916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

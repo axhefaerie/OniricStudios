@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 5bdbbcd5910648b408d6eecc5dad8f60
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5298156918138352951
+    second: ChurrosPage_0
+  - first:
+      213: -7949542705172100102
+    second: ChurrosPage_1
+  - first:
+      213: -3792578978052338379
+    second: ChurrosPage_2
+  - first:
+      213: 8651241113385876575
+    second: ChurrosPage_3
+  - first:
+      213: 4386697206708411032
+    second: ChurrosPage_4
+  - first:
+      213: -4958174231935096616
+    second: ChurrosPage_5
+  - first:
+      213: 7729011394292628268
+    second: ChurrosPage_6
+  - first:
+      213: 1286019915958805394
+    second: ChurrosPage_7
+  - first:
+      213: 3556173620699995967
+    second: ChurrosPage_8
+  - first:
+      213: -6750351292288537312
+    second: ChurrosPage_9
+  - first:
+      213: -1323270246425903059
+    second: ChurrosPage_10
+  - first:
+      213: 7579302483130987013
+    second: ChurrosPage_11
+  - first:
+      213: -9199263960661265349
+    second: ChurrosPage_12
+  - first:
+      213: 1151000429916944420
+    second: ChurrosPage_13
+  - first:
+      213: 5368334246049767259
+    second: ChurrosPage_14
+  - first:
+      213: 1288852358385596208
+    second: ChurrosPage_15
+  - first:
+      213: -2843135386398916133
+    second: ChurrosPage_16
+  - first:
+      213: 2828757199534448515
+    second: ChurrosPage_17
+  - first:
+      213: -7680455445050846143
+    second: ChurrosPage_18
+  - first:
+      213: 153703869694550832
+    second: ChurrosPage_19
+  - first:
+      213: -6149615060907919518
+    second: ChurrosPage_20
+  - first:
+      213: 3125467756515559786
+    second: ChurrosPage_21
+  - first:
+      213: -7322032395660512943
+    second: ChurrosPage_22
+  - first:
+      213: 1984074104987644482
+    second: ChurrosPage_23
+  - first:
+      213: 5545834788391580948
+    second: ChurrosPage_24
+  - first:
+      213: 6167273290156450783
+    second: ChurrosPage_25
+  - first:
+      213: -1267270433950236832
+    second: ChurrosPage_26
+  - first:
+      213: -6869160884547803854
+    second: ChurrosPage_27
+  - first:
+      213: 7441631035878987596
+    second: ChurrosPage_28
+  - first:
+      213: -1083283345989225415
+    second: ChurrosPage_29
+  - first:
+      213: 3576436053049959281
+    second: ChurrosPage_30
+  - first:
+      213: 1527333737308400743
+    second: ChurrosPage_31
+  - first:
+      213: -4217866735301547537
+    second: ChurrosPage_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChurrosPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cac5129a5a2976b0800000000000000
+      internalID: -5298156918138352951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_1
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 839
+        width: 113
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb4b63370d8da190800000000000000
+      internalID: -7949542705172100102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_2
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 881
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d839e638d0e5bc0800000000000000
+      internalID: -3792578978052338379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_3
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 905
+        width: 86
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cbe95d4f16f0870800000000000000
+      internalID: 8651241113385876575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_4
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 801
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a9d072edda0ec30800000000000000
+      internalID: 4386697206708411032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_5
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 820
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8630b3ec6013bb0800000000000000
+      internalID: -4958174231935096616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_6
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 830
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b32cdb9e6f24b60800000000000000
+      internalID: 7729011394292628268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_7
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 808
+        width: 72
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2936dc8cc4cd8d110800000000000000
+      internalID: 1286019915958805394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_8
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 829
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f107d01111a5130800000000000000
+      internalID: 3556173620699995967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_9
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 837
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02dea0ab34fe152a0800000000000000
+      internalID: -6750351292288537312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_10
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 847
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20c0fbc8bcc2ade0800000000000000
+      internalID: -1323270246425903059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_11
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 752
+        width: 96
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502324893771f2960800000000000000
+      internalID: 7579302483130987013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_12
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 792
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b347bb5ea26a55080800000000000000
+      internalID: -9199263960661265349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_13
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 732
+        width: 187
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4287581facc29ff00800000000000000
+      internalID: 1151000429916944420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_14
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 669
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f5c5bdd87208a40800000000000000
+      internalID: 5368334246049767259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_15
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 682
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0377f7d246ce2e110800000000000000
+      internalID: 1288852358385596208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_16
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 702
+        width: 98
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1895dfd672b88d0800000000000000
+      internalID: -2843135386398916133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_17
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 666
+        width: 72
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f54128fa3c14720800000000000000
+      internalID: 2828757199534448515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_18
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 690
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144978c277a896590800000000000000
+      internalID: -7680455445050846143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_19
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 705
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0332fb9ead0122200800000000000000
+      internalID: 153703869694550832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_20
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 705
+        width: 47
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267f0352fad28aaa0800000000000000
+      internalID: -6149615060907919518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_21
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 631
+        width: 47
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a690c087d54ef5b20800000000000000
+      internalID: 3125467756515559786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_22
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 665
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151b0c6745ae26a90800000000000000
+      internalID: -7322032395660512943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_23
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 571
+        width: 256
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242f6dbe2e8d88b10800000000000000
+      internalID: 1984074104987644482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_24
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 647
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41575116b53c6fc40800000000000000
+      internalID: 5545834788391580948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_25
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 662
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3a78cb16e869550800000000000000
+      internalID: 6167273290156450783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_26
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 609
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f7a0e2140c96ee0800000000000000
+      internalID: -1267270433950236832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_27
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 617
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2352583e196dba0a0800000000000000
+      internalID: -6869160884547803854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_28
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 623
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47d61beffbf54760800000000000000
+      internalID: 7441631035878987596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_29
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 606
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934373b498767f0f0800000000000000
+      internalID: -1083283345989225415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_30
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 550
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17361f734ad02a130800000000000000
+      internalID: 3576436053049959281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_31
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 549
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cacb121fd223510800000000000000
+      internalID: 1527333737308400743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChurrosPage_32
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 559
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe92a6c2d802775c0800000000000000
+      internalID: -4217866735301547537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChurrosPage_0: -5298156918138352951
+      ChurrosPage_1: -7949542705172100102
+      ChurrosPage_10: -1323270246425903059
+      ChurrosPage_11: 7579302483130987013
+      ChurrosPage_12: -9199263960661265349
+      ChurrosPage_13: 1151000429916944420
+      ChurrosPage_14: 5368334246049767259
+      ChurrosPage_15: 1288852358385596208
+      ChurrosPage_16: -2843135386398916133
+      ChurrosPage_17: 2828757199534448515
+      ChurrosPage_18: -7680455445050846143
+      ChurrosPage_19: 153703869694550832
+      ChurrosPage_2: -3792578978052338379
+      ChurrosPage_20: -6149615060907919518
+      ChurrosPage_21: 3125467756515559786
+      ChurrosPage_22: -7322032395660512943
+      ChurrosPage_23: 1984074104987644482
+      ChurrosPage_24: 5545834788391580948
+      ChurrosPage_25: 6167273290156450783
+      ChurrosPage_26: -1267270433950236832
+      ChurrosPage_27: -6869160884547803854
+      ChurrosPage_28: 7441631035878987596
+      ChurrosPage_29: -1083283345989225415
+      ChurrosPage_3: 8651241113385876575
+      ChurrosPage_30: 3576436053049959281
+      ChurrosPage_31: 1527333737308400743
+      ChurrosPage_32: -4217866735301547537
+      ChurrosPage_4: 4386697206708411032
+      ChurrosPage_5: -4958174231935096616
+      ChurrosPage_6: 7729011394292628268
+      ChurrosPage_7: 1286019915958805394
+      ChurrosPage_8: 3556173620699995967
+      ChurrosPage_9: -6750351292288537312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

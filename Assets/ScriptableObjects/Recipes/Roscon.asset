@@ -13,11 +13,9 @@ MonoBehaviour:
   m_Name: Roscon
   m_EditorClassIdentifier: 
   name: "rosc\xF3n"
-  recipeSprite: {fileID: 21300000, guid: b19e021024938c6459d21919a7085e3c, type: 3}
-  recipeName: {fileID: 21300000, guid: 7c43a3d95dd1c9c4f9a18c48f2950b10, type: 3}
-  bookSprite: {fileID: 21300000, guid: ea34afee3b26d38418bc329dfeaa1b66, type: 3}
+  recipeSprite: {fileID: 21300000, guid: 9d099ab9bbad96e45afe79c38c9ecdbd, type: 3}
+  recipeData: {fileID: 21300000, guid: 394b0335dc2b3e54aae9b1ded8804f06, type: 3}
   recipeCharacteristics: No le quites la fruta!
-  ingredientsSprite: {fileID: 21300000, guid: 67dd0d7f0c9e3484c822b534733496ff, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: f07c92df9ab496c4d90ae09702784aa9, type: 2}

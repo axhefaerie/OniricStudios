@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: e5692fb2e9eb2964492244497dbc0a7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4161732047738099382
+    second: AgujeroPage_0
+  - first:
+      213: -9193757225855492401
+    second: AgujeroPage_1
+  - first:
+      213: 2426267249887795012
+    second: AgujeroPage_2
+  - first:
+      213: -953885478065151696
+    second: AgujeroPage_3
+  - first:
+      213: 7973551966569269347
+    second: AgujeroPage_4
+  - first:
+      213: -3331363003952031311
+    second: AgujeroPage_5
+  - first:
+      213: -3066679978289590008
+    second: AgujeroPage_6
+  - first:
+      213: -2041994414981564312
+    second: AgujeroPage_7
+  - first:
+      213: -3307576456849362820
+    second: AgujeroPage_8
+  - first:
+      213: 2888344564363687490
+    second: AgujeroPage_9
+  - first:
+      213: -3502244562479001541
+    second: AgujeroPage_10
+  - first:
+      213: 1688716608589054049
+    second: AgujeroPage_11
+  - first:
+      213: -7656272845477024108
+    second: AgujeroPage_12
+  - first:
+      213: 1973193851240042400
+    second: AgujeroPage_13
+  - first:
+      213: -6737975009103420695
+    second: AgujeroPage_14
+  - first:
+      213: 4398005144925801241
+    second: AgujeroPage_15
+  - first:
+      213: -4487480329718761263
+    second: AgujeroPage_16
+  - first:
+      213: -194797369071964231
+    second: AgujeroPage_17
+  - first:
+      213: -1446972548063225895
+    second: AgujeroPage_18
+  - first:
+      213: -5965010903288564664
+    second: AgujeroPage_19
+  - first:
+      213: -1874574109057680914
+    second: AgujeroPage_20
+  - first:
+      213: 7612865002100579074
+    second: AgujeroPage_21
+  - first:
+      213: 2592719336136955741
+    second: AgujeroPage_22
+  - first:
+      213: 1153619440174368629
+    second: AgujeroPage_23
+  - first:
+      213: -6753755904199640334
+    second: AgujeroPage_24
+  - first:
+      213: -2134726423183748733
+    second: AgujeroPage_25
+  - first:
+      213: -5492740638548794141
+    second: AgujeroPage_26
+  - first:
+      213: -1602649792653587587
+    second: AgujeroPage_27
+  - first:
+      213: -9182648928092772719
+    second: AgujeroPage_28
+  - first:
+      213: -6972834574906457878
+    second: AgujeroPage_29
+  - first:
+      213: -3382643243128091394
+    second: AgujeroPage_30
+  - first:
+      213: 7798655712895585264
+    second: AgujeroPage_31
+  - first:
+      213: -2510120014866789292
+    second: AgujeroPage_32
+  - first:
+      213: 304642853067711170
+    second: AgujeroPage_33
+  - first:
+      213: 2674263215286151828
+    second: AgujeroPage_34
+  - first:
+      213: -1372232077285271329
+    second: AgujeroPage_35
+  - first:
+      213: -23613116318903873
+    second: AgujeroPage_36
+  - first:
+      213: -6938386561132052444
+    second: AgujeroPage_37
+  - first:
+      213: 1085021753556610025
+    second: AgujeroPage_38
+  - first:
+      213: 155267198558233378
+    second: AgujeroPage_39
+  - first:
+      213: 245089231417192732
+    second: AgujeroPage_40
+  - first:
+      213: -6605970206620218459
+    second: AgujeroPage_41
+  - first:
+      213: -2472858616265573280
+    second: AgujeroPage_42
+  - first:
+      213: -2132676959750858897
+    second: AgujeroPage_43
+  - first:
+      213: -9116080421809205335
+    second: AgujeroPage_44
+  - first:
+      213: 1971998504722486496
+    second: AgujeroPage_45
+  - first:
+      213: 9072444085817617534
+    second: AgujeroPage_46
+  - first:
+      213: 6222243239255430582
+    second: AgujeroPage_47
+  - first:
+      213: 3369483658384562261
+    second: AgujeroPage_48
+  - first:
+      213: 6267238147075340680
+    second: AgujeroPage_49
+  - first:
+      213: 968838911454255998
+    second: AgujeroPage_50
+  - first:
+      213: 7284550816314744138
+    second: AgujeroPage_51
+  - first:
+      213: 2030201397631945826
+    second: AgujeroPage_52
+  - first:
+      213: -8887192975816192842
+    second: AgujeroPage_53
+  - first:
+      213: 2741325395631410284
+    second: AgujeroPage_54
+  - first:
+      213: -1425737163594253514
+    second: AgujeroPage_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AgujeroPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 347
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49263c90ce8e36c0800000000000000
+      internalID: -4161732047738099382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 924
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fced3b18386396080800000000000000
+      internalID: -9193757225855492401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_2
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 921
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447d9b77535dba120800000000000000
+      internalID: 2426267249887795012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_3
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 788
+        width: 333
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031e58b263e13c2f0800000000000000
+      internalID: -953885478065151696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_4
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 776
+        width: 158
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3688a75944fb7ae60800000000000000
+      internalID: 7973551966569269347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 738
+        width: 92
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b99f8b8ffe94c1d0800000000000000
+      internalID: -3331363003952031311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_6
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 813
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8011f36cec6f075d0800000000000000
+      internalID: -3066679978289590008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_7
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 774
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86831b506e069a3e0800000000000000
+      internalID: -2041994414981564312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_8
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 717
+        width: 228
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c707c0e9cb02912d0800000000000000
+      internalID: -3307576456849362820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_9
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 615
+        width: 225
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246f3d30416751820800000000000000
+      internalID: 2888344564363687490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_10
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 787
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3055e84027856fc0800000000000000
+      internalID: -3502244562479001541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_11
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 766
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160c04deec68f6710800000000000000
+      internalID: 1688716608589054049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_12
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 771
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e6fd569647fb590800000000000000
+      internalID: -7656272845477024108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_13
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 702
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afc5207a51326b10800000000000000
+      internalID: 1973193851240042400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_14
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 730
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e26ee4bd67ed72a0800000000000000
+      internalID: -6737975009103420695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_15
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 676
+        width: 178
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b84afa06ad80d30800000000000000
+      internalID: 4398005144925801241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 689
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d87f827a6449b1c0800000000000000
+      internalID: -4487480329718761263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_17
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 696
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfe84d23d0fb4df0800000000000000
+      internalID: -194797369071964231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_18
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 664
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d713f842225bebe0800000000000000
+      internalID: -1446972548063225895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_19
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 647
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844372cff26083da0800000000000000
+      internalID: -5965010903288564664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_20
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 655
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9f87c97cc2cf5e0800000000000000
+      internalID: -1874574109057680914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_21
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 633
+        width: 88
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b553d726456a960800000000000000
+      internalID: 7612865002100579074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_22
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 437
+        width: 189
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57dab8df703bf320800000000000000
+      internalID: 2592719336136955741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_23
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 619
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5770499c4ca720010800000000000000
+      internalID: 1153619440174368629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_24
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 620
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fabb7eb9c6d542a0800000000000000
+      internalID: -6753755904199640334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_25
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 598
+        width: 83
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3811e7dd0adef52e0800000000000000
+      internalID: -2134726423183748733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_26
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 603
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e462f3bd7dd5c3b0800000000000000
+      internalID: -5492740638548794141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_27
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 570
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b8789318e32c9e0800000000000000
+      internalID: -1602649792653587587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_28
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 593
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196a8ef937da09080800000000000000
+      internalID: -9182648928092772719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_29
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 605
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae08325d5e38b3f90800000000000000
+      internalID: -6972834574906457878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_30
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 610
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc897374ef6e01d0800000000000000
+      internalID: -3382643243128091394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_31
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 553
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb46b44d046a3c60800000000000000
+      internalID: 7798655712895585264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_32
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 592
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c444a45234a2dd0800000000000000
+      internalID: -2510120014866789292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_33
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 588
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c266709f0f4a3400800000000000000
+      internalID: 304642853067711170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_34
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 582
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a6607b934ec1520800000000000000
+      internalID: 2674263215286151828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_35
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 557
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8d304323ad4fce0800000000000000
+      internalID: -1372232077285271329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_36
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 563
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb195cdeefb1caff0800000000000000
+      internalID: -23613116318903873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_37
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 574
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420416d0f26e5bf90800000000000000
+      internalID: -6938386561132052444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_38
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 531
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb20524985ce0f00800000000000000
+      internalID: 1085021753556610025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_39
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 539
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2236557c1be972200800000000000000
+      internalID: 155267198558233378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_40
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 527
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1135e08b5bb66300800000000000000
+      internalID: 245089231417192732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_41
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 535
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab8695d811e254a0800000000000000
+      internalID: -6605970206620218459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_42
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 534
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cf9b5b034aeadd0800000000000000
+      internalID: -2472858616265573280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_43
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 544
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67d361ca953762e0800000000000000
+      internalID: -2132676959750858897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_44
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 503
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af4b2ac72d2d7180800000000000000
+      internalID: -9116080421809205335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_45
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 521
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4d5932132fd5b10800000000000000
+      internalID: 1971998504722486496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_46
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 508
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ca0c304dbc7ed70800000000000000
+      internalID: 9072444085817617534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_47
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 507
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b555ed5249d95650800000000000000
+      internalID: 6222243239255430582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_48
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 492
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558de76f88fc2ce20800000000000000
+      internalID: 3369483658384562261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_49
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 458
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889f337b3e3b9f650800000000000000
+      internalID: 6267238147075340680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_50
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 453
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b9ec95bd1027d00800000000000000
+      internalID: 968838911454255998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_51
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 476
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dd8ba4f5ce71560800000000000000
+      internalID: 7284550816314744138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_52
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 440
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c8a582a69bc2c10800000000000000
+      internalID: 2030201397631945826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_53
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 368
+        width: 146
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc012a23195aa480800000000000000
+      internalID: -8887192975816192842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_54
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 445
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c0e545ce42b0620800000000000000
+      internalID: 2741325395631410284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AgujeroPage_55
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 323
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b34e48a93c63ce0800000000000000
+      internalID: -1425737163594253514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AgujeroPage_0: -4161732047738099382
+      AgujeroPage_1: -9193757225855492401
+      AgujeroPage_10: -3502244562479001541
+      AgujeroPage_11: 1688716608589054049
+      AgujeroPage_12: -7656272845477024108
+      AgujeroPage_13: 1973193851240042400
+      AgujeroPage_14: -6737975009103420695
+      AgujeroPage_15: 4398005144925801241
+      AgujeroPage_16: -4487480329718761263
+      AgujeroPage_17: -194797369071964231
+      AgujeroPage_18: -1446972548063225895
+      AgujeroPage_19: -5965010903288564664
+      AgujeroPage_2: 2426267249887795012
+      AgujeroPage_20: -1874574109057680914
+      AgujeroPage_21: 7612865002100579074
+      AgujeroPage_22: 2592719336136955741
+      AgujeroPage_23: 1153619440174368629
+      AgujeroPage_24: -6753755904199640334
+      AgujeroPage_25: -2134726423183748733
+      AgujeroPage_26: -5492740638548794141
+      AgujeroPage_27: -1602649792653587587
+      AgujeroPage_28: -9182648928092772719
+      AgujeroPage_29: -6972834574906457878
+      AgujeroPage_3: -953885478065151696
+      AgujeroPage_30: -3382643243128091394
+      AgujeroPage_31: 7798655712895585264
+      AgujeroPage_32: -2510120014866789292
+      AgujeroPage_33: 304642853067711170
+      AgujeroPage_34: 2674263215286151828
+      AgujeroPage_35: -1372232077285271329
+      AgujeroPage_36: -23613116318903873
+      AgujeroPage_37: -6938386561132052444
+      AgujeroPage_38: 1085021753556610025
+      AgujeroPage_39: 155267198558233378
+      AgujeroPage_4: 7973551966569269347
+      AgujeroPage_40: 245089231417192732
+      AgujeroPage_41: -6605970206620218459
+      AgujeroPage_42: -2472858616265573280
+      AgujeroPage_43: -2132676959750858897
+      AgujeroPage_44: -9116080421809205335
+      AgujeroPage_45: 1971998504722486496
+      AgujeroPage_46: 9072444085817617534
+      AgujeroPage_47: 6222243239255430582
+      AgujeroPage_48: 3369483658384562261
+      AgujeroPage_49: 6267238147075340680
+      AgujeroPage_5: -3331363003952031311
+      AgujeroPage_50: 968838911454255998
+      AgujeroPage_51: 7284550816314744138
+      AgujeroPage_52: 2030201397631945826
+      AgujeroPage_53: -8887192975816192842
+      AgujeroPage_54: 2741325395631410284
+      AgujeroPage_55: -1425737163594253514
+      AgujeroPage_6: -3066679978289590008
+      AgujeroPage_7: -2041994414981564312
+      AgujeroPage_8: -3307576456849362820
+      AgujeroPage_9: 2888344564363687490
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

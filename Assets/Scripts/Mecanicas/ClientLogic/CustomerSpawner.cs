@@ -1,5 +1,4 @@
-﻿
-using NUnit.Framework.Internal;
+﻿using NUnit.Framework.Internal;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -71,6 +70,7 @@ public class CustomerSpawner : MonoBehaviour
     public float probabilityNoTip = 0.00f;
     public TipPopup tipPopup;
 
+
     private void Start()
     {
         GameManager.Instance.StartDayTimer();
@@ -98,6 +98,11 @@ public class CustomerSpawner : MonoBehaviour
         Vector3 pos = type != null ? type.spawnPosition : spawnPoint.position;
 
         currentCustomer = Instantiate(customerPrefab, pos, Quaternion.identity);
+
+        var sr = currentCustomer.GetComponent<SpriteRenderer>();
+
+        if (sr != null)
+            sr.sprite = GetCustomerSprite(type);
 
         // Restaurar el tipo de cliente guardado
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
@@ -127,7 +132,6 @@ public class CustomerSpawner : MonoBehaviour
             timerBar.maxValue = gm.maxTime;
             timerBar.value = gm.remainingTime;
         }
-
 
         changingCustomer = false;
         spawning = false;
@@ -164,9 +168,11 @@ public class CustomerSpawner : MonoBehaviour
         if (book != null) book.ResetBook();
 
         // Sprite desde el CustomerType
+        Sprite initialSprite = GetCustomerSprite(type);
+
         var sr = currentCustomer.GetComponent<SpriteRenderer>();
-        sr.sprite = type.sprite;
-        sr.color = new Color(0f, 0f, 0f, 0f);   // invisible desde el frame 0
+        sr.sprite = initialSprite;
+        sr.color = new Color(0f, 0f, 0f, 0f);
         sr.enabled = false;
 
         // Asignar el tipo ANTES de generar la receta
@@ -181,7 +187,7 @@ public class CustomerSpawner : MonoBehaviour
 
         // Guardar estado para el cambio de escena
         GameManager.Instance.customerType = type;
-        GameManager.Instance.customerSprite = type.sprite;
+        GameManager.Instance.customerSprite = initialSprite;
         GameManager.Instance.requestedRecipe = randomizer.requestedRecipe;
         GameManager.Instance.requestedFlower = randomizer.requestedFlower;
         GameManager.Instance.orderText = randomizer.orderText;
@@ -196,7 +202,7 @@ public class CustomerSpawner : MonoBehaviour
         changingCustomer = false;
         spawning = false;
 
-        StartCoroutine(SpawnAnimation(currentCustomer, sr, type.sprite));
+        StartCoroutine(SpawnAnimation(currentCustomer, sr, initialSprite));
     }
 
     // Decide si toca normal o especial (2-4 normales → 1 especial)
@@ -205,6 +211,8 @@ public class CustomerSpawner : MonoBehaviour
         // Ver que clientes estan disponibles (cuales pueden pedir recetas desbloqueadas)
         List<CustomerType> availableNormals = new List<CustomerType>();
         List<CustomerType> availableSpecials = new List<CustomerType>();
+
+        var gm = GameManager.Instance;
 
         foreach (CustomerType customer in normalCustomers)
         {
@@ -225,13 +233,10 @@ public class CustomerSpawner : MonoBehaviour
             return null;
 
         if (!canNormal)
-            return availableSpecials[Random.Range(0, availableSpecials.Count)];
+            return GetNextCustomer(availableSpecials, gm.specialCustomerBag, ref gm.lastSpecialCustomer);
 
         if (!canSpecial)
-            return availableNormals[Random.Range(0, availableNormals.Count)];
-
-
-        var gm = GameManager.Instance;
+            return GetNextCustomer(availableNormals, gm.normalCustomerBag, ref gm.lastNormalCustomer);
 
         //if (gm == null)
           //  return normalCustomers[Random.Range(0, normalCustomers.Count)];
@@ -241,12 +246,54 @@ public class CustomerSpawner : MonoBehaviour
             gm.normalCount = 0;
             gm.nextNormalsTarget = Random.Range(minNormals, maxNormals + 1);
 
-            return availableSpecials[Random.Range(0, availableSpecials.Count)]; //return specialCustomers[Random.Range(0, specialCustomers.Count)];
+            return GetNextCustomer(availableSpecials, gm.specialCustomerBag, ref gm.lastSpecialCustomer);
+            //return availableSpecials[Random.Range(0, availableSpecials.Count)]; //return specialCustomers[Random.Range(0, specialCustomers.Count)];
         }
 
         gm.normalCount++;
 
-        return availableNormals[Random.Range(0, availableNormals.Count)]; // return normalCustomers[Random.Range(0, normalCustomers.Count)];
+        return GetNextCustomer(availableNormals, gm.normalCustomerBag, ref gm.lastNormalCustomer);
+        //return availableNormals[Random.Range(0, availableNormals.Count)]; // return normalCustomers[Random.Range(0, normalCustomers.Count)];
+    }
+
+    // METODO que se encarga de sacar clientes de la bolsa
+    private CustomerType GetNextCustomer(List<CustomerType> available, List<CustomerType> bag, ref CustomerType lastCustomer)
+    {
+        // Eliminar clientes que ya no esten disponibles
+        bag.RemoveAll(customer => !available.Contains(customer));
+
+        // Si la bolsa esta vacía, introducir todos los disponibles
+        if (bag.Count == 0)
+        {
+            bag.AddRange(available);
+
+            // Mezclar la bolsa
+            for (int i = 0; i < bag.Count; i++)
+            {
+                int randomIndex = Random.Range(i, bag.Count);
+
+                CustomerType temp = bag[i];
+                bag[i] = bag[randomIndex];
+                bag[randomIndex] = temp;
+            }
+
+            // Evitar que el primero sea el mismo que el último anterior
+            if (bag.Count > 1 && bag[0] == lastCustomer)
+            {
+                int randomIndex = Random.Range(1, bag.Count);
+
+                CustomerType temp = bag[0];
+                bag[0] = bag[randomIndex];
+                bag[randomIndex] = temp;
+            }
+        }
+
+        CustomerType selected = bag[0];
+        bag.RemoveAt(0);
+
+        lastCustomer = selected;
+
+        return selected;
     }
 
     private void Update()
@@ -327,6 +374,19 @@ public class CustomerSpawner : MonoBehaviour
         if (changingCustomer) return;
         if (currentCustomer == null) return;
 
+        /*
+        CustomerType type = currentCustomer.GetComponent<RecipeRandomizer>().customerType;
+
+        // Comprobar si la receta entregada enfada al cliente
+        if (type.recipesThatAnger != null &&
+            type.recipesThatAnger.Contains(deliveredRecipe))
+        {
+            OnCustomerAngeredByRecipe();
+            return;
+        }
+*/
+
+        // Si no le enfada, se aplica el sistema normal de fallos
         GameManager.Instance.wrongDeliveries++;
 
         if (GameManager.Instance.wrongDeliveries >= maxWrongDeliveries)
@@ -338,6 +398,7 @@ public class CustomerSpawner : MonoBehaviour
         {
             var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
             var clientComp = currentCustomer.GetComponent<ClientComponent>();
+
             if (clientComp != null)
             {
                 clientComp.ShowAngry();
@@ -346,6 +407,27 @@ public class CustomerSpawner : MonoBehaviour
             if (randomizer != null) { randomizer.OnWrongPlate(); }
             // si no llega a 3, no pasa nada: el cliente sigue esperando
         }
+    }
+
+    // Metodo que hace que se marche si le das la receta prohibida
+    public void OnCustomerAngeredByRecipe()
+    {
+        if (changingCustomer || currentCustomer == null) return;
+
+        changingCustomer = true;
+        GameManager.Instance.timerRunning = false;
+        GameManager.Instance.hasCustomer = false;
+
+        var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
+        var clientComp = currentCustomer.GetComponent<ClientComponent>();
+
+        if (clientComp != null)
+            clientComp.ShowAngry();
+
+        if (randomizer != null)
+            randomizer.ShowAngryRecipe();
+
+        StartCoroutine(CustomerLeavesAfterDelay());
     }
 
     // Se llama cuando el jugador se equivoca 3 veces con elmismo cliente
@@ -726,4 +808,18 @@ public class CustomerSpawner : MonoBehaviour
         return false;
     }
 
+    private Sprite GetCustomerSprite(CustomerType type)
+    {
+        if (type == null)
+            return null;
+
+        GameManager gm = GameManager.Instance;
+
+        if (gm != null && gm.IsCustomerTransformed(type) && type.reactionSprite != null)
+            return type.reactionSprite;
+
+        return type.sprite;
+    }
+
+    
 }

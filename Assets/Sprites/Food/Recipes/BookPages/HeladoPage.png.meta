@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: bcdb2fe862f31f344862da8336c88d77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5768716065374132677
+    second: HeladoPage_0
+  - first:
+      213: 4562159523822560672
+    second: HeladoPage_1
+  - first:
+      213: -3894101071140107686
+    second: HeladoPage_2
+  - first:
+      213: 1099407315785361559
+    second: HeladoPage_3
+  - first:
+      213: -295275113740495044
+    second: HeladoPage_4
+  - first:
+      213: 4532338816345560553
+    second: HeladoPage_5
+  - first:
+      213: -7117263934751353781
+    second: HeladoPage_6
+  - first:
+      213: 2877731130855961847
+    second: HeladoPage_7
+  - first:
+      213: -5095172434477531118
+    second: HeladoPage_8
+  - first:
+      213: 8059232428914905861
+    second: HeladoPage_9
+  - first:
+      213: 9214529191475574454
+    second: HeladoPage_10
+  - first:
+      213: -6636024601787888797
+    second: HeladoPage_11
+  - first:
+      213: 1065067657519342503
+    second: HeladoPage_12
+  - first:
+      213: -88761480800826734
+    second: HeladoPage_13
+  - first:
+      213: -6983491670535232919
+    second: HeladoPage_14
+  - first:
+      213: 6167555571558153862
+    second: HeladoPage_15
+  - first:
+      213: 8598335754423930343
+    second: HeladoPage_16
+  - first:
+      213: 5960425735883804835
+    second: HeladoPage_17
+  - first:
+      213: -2616473483055558941
+    second: HeladoPage_18
+  - first:
+      213: -5049412985670893428
+    second: HeladoPage_19
+  - first:
+      213: -3698337772858746391
+    second: HeladoPage_20
+  - first:
+      213: -2345757167312365983
+    second: HeladoPage_21
+  - first:
+      213: -965090367002539981
+    second: HeladoPage_22
+  - first:
+      213: -1576183774664587765
+    second: HeladoPage_23
+  - first:
+      213: -4970642792721856309
+    second: HeladoPage_24
+  - first:
+      213: -3752956887953792019
+    second: HeladoPage_25
+  - first:
+      213: 5332397827795935293
+    second: HeladoPage_26
+  - first:
+      213: -2500850876722944090
+    second: HeladoPage_27
+  - first:
+      213: 2167434959398686525
+    second: HeladoPage_28
+  - first:
+      213: -5548846759401342243
+    second: HeladoPage_29
+  - first:
+      213: -9177826771646547423
+    second: HeladoPage_30
+  - first:
+      213: -6187652295677900069
+    second: HeladoPage_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeladoPage_0
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3629417d4761ffa0800000000000000
+      internalID: -5768716065374132677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_1
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 858
+        width: 84
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5eb126aeb005f30800000000000000
+      internalID: 4562159523822560672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_2
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 896
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ac93725bf55f9c0800000000000000
+      internalID: -3894101071140107686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_3
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 852
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7982ad8f021e14f00800000000000000
+      internalID: 1099407315785361559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_4
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 811
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c371c7639d8f6ebf0800000000000000
+      internalID: -295275113740495044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_5
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 825
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5ddfdd32a16ee30800000000000000
+      internalID: 4532338816345560553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_6
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 838
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44527409266a3d90800000000000000
+      internalID: -7117263934751353781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_7
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 850
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4b0c57731cfe720800000000000000
+      internalID: 2877731130855961847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_8
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 812
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ca9d8aaf4a49b0800000000000000
+      internalID: -5095172434477531118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_9
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 829
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50318c7c13528df60800000000000000
+      internalID: 8059232428914905861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_10
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 836
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b67e5e9a7590ef70800000000000000
+      internalID: 9214529191475574454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_11
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 757
+        width: 147
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b0ea9a8ca18e3a0800000000000000
+      internalID: -6636024601787888797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_12
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 813
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3a23c3461e7ce00800000000000000
+      internalID: 1065067657519342503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_13
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 697
+        width: 97
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a012b47e7a4cef0800000000000000
+      internalID: -88761480800826734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_14
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 747
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96229d56357a51f90800000000000000
+      internalID: -6983491670535232919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_15
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 702
+        width: 82
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e743f7d1f879550800000000000000
+      internalID: 6167555571558153862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_16
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 731
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed8afd00dc635770800000000000000
+      internalID: 8598335754423930343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_17
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 732
+        width: 145
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0537980afa7b250800000000000000
+      internalID: 5960425735883804835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_18
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 669
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee8e36da3b60bbd0800000000000000
+      internalID: -2616473483055558941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_19
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 682
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8087d874a1ece9b0800000000000000
+      internalID: -5049412985670893428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_20
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 631
+        width: 256
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e95855e36ddcacc0800000000000000
+      internalID: -3698337772858746391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_21
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 627
+        width: 66
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1661501e842327fd0800000000000000
+      internalID: -2345757167312365983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_22
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 692
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33889aaac6f4b92f0800000000000000
+      internalID: -965090367002539981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_23
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 666
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06026a3535402ae0800000000000000
+      internalID: -1576183774664587765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_24
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 679
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8457237bab40bb0800000000000000
+      internalID: -4970642792721856309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_25
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 607
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3a82c2891daebc0800000000000000
+      internalID: -3752956887953792019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_26
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 609
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3067d6729b700a40800000000000000
+      internalID: 5332397827795935293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_27
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 619
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a764b0b0613b4dd0800000000000000
+      internalID: -2500850876722944090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_28
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 583
+        width: 225
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fc8bcac96441e10800000000000000
+      internalID: 2167434959398686525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_29
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 548
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda3ec875498ef2b0800000000000000
+      internalID: -5548846759401342243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_30
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 549
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12affe96d2fc1a080800000000000000
+      internalID: -9177826771646547423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeladoPage_31
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 562
+        width: 76
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda0d7a450b012aa0800000000000000
+      internalID: -6187652295677900069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeladoPage_0: -5768716065374132677
+      HeladoPage_1: 4562159523822560672
+      HeladoPage_10: 9214529191475574454
+      HeladoPage_11: -6636024601787888797
+      HeladoPage_12: 1065067657519342503
+      HeladoPage_13: -88761480800826734
+      HeladoPage_14: -6983491670535232919
+      HeladoPage_15: 6167555571558153862
+      HeladoPage_16: 8598335754423930343
+      HeladoPage_17: 5960425735883804835
+      HeladoPage_18: -2616473483055558941
+      HeladoPage_19: -5049412985670893428
+      HeladoPage_2: -3894101071140107686
+      HeladoPage_20: -3698337772858746391
+      HeladoPage_21: -2345757167312365983
+      HeladoPage_22: -965090367002539981
+      HeladoPage_23: -1576183774664587765
+      HeladoPage_24: -4970642792721856309
+      HeladoPage_25: -3752956887953792019
+      HeladoPage_26: 5332397827795935293
+      HeladoPage_27: -2500850876722944090
+      HeladoPage_28: 2167434959398686525
+      HeladoPage_29: -5548846759401342243
+      HeladoPage_3: 1099407315785361559
+      HeladoPage_30: -9177826771646547423
+      HeladoPage_31: -6187652295677900069
+      HeladoPage_4: -295275113740495044
+      HeladoPage_5: 4532338816345560553
+      HeladoPage_6: -7117263934751353781
+      HeladoPage_7: 2877731130855961847
+      HeladoPage_8: -5095172434477531118
+      HeladoPage_9: 8059232428914905861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

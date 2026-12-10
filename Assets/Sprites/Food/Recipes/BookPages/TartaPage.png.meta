@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 16e2225e5b05b1443aa5f9d3a4717157
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5877663071159236040
+    second: TartaPage_0
+  - first:
+      213: -7413164565088456424
+    second: TartaPage_1
+  - first:
+      213: -3989687673787038241
+    second: TartaPage_2
+  - first:
+      213: -96349938305621807
+    second: TartaPage_3
+  - first:
+      213: 6138689835016142549
+    second: TartaPage_4
+  - first:
+      213: 8039026106214085964
+    second: TartaPage_5
+  - first:
+      213: -2004372201617751380
+    second: TartaPage_6
+  - first:
+      213: -1173252799838826659
+    second: TartaPage_7
+  - first:
+      213: 3867486119614901624
+    second: TartaPage_8
+  - first:
+      213: 5636979787915137756
+    second: TartaPage_9
+  - first:
+      213: -772429053603769879
+    second: TartaPage_10
+  - first:
+      213: 1883273956116635953
+    second: TartaPage_11
+  - first:
+      213: -6325289737231037959
+    second: TartaPage_12
+  - first:
+      213: -1235458255707939077
+    second: TartaPage_13
+  - first:
+      213: -2060610115325167696
+    second: TartaPage_14
+  - first:
+      213: 6019231380803333604
+    second: TartaPage_15
+  - first:
+      213: 8614279629543838185
+    second: TartaPage_16
+  - first:
+      213: 8033995908642914931
+    second: TartaPage_17
+  - first:
+      213: 7943136392523050228
+    second: TartaPage_18
+  - first:
+      213: -6856416729058312964
+    second: TartaPage_19
+  - first:
+      213: 4355555683075529448
+    second: TartaPage_20
+  - first:
+      213: -3475836653529376948
+    second: TartaPage_21
+  - first:
+      213: -7016216735220885251
+    second: TartaPage_22
+  - first:
+      213: -6529122651984960205
+    second: TartaPage_23
+  - first:
+      213: 761931015791891791
+    second: TartaPage_24
+  - first:
+      213: 4068492258743692296
+    second: TartaPage_25
+  - first:
+      213: 2324447938489550685
+    second: TartaPage_26
+  - first:
+      213: 9004350584772682731
+    second: TartaPage_27
+  - first:
+      213: -4460391622184097948
+    second: TartaPage_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TartaPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5b0e90c67a19150800000000000000
+      internalID: 5877663071159236040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_1
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 849
+        width: 52
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811b36cca162f1990800000000000000
+      internalID: -7413164565088456424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_2
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 865
+        width: 77
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd54b2fe238c1a8c0800000000000000
+      internalID: -3989687673787038241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_3
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 885
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0a929dd32b9aef0800000000000000
+      internalID: -96349938305621807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_4
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 896
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de307a71e1013550800000000000000
+      internalID: 6138689835016142549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_5
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 833
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c457bf8a6ab509f60800000000000000
+      internalID: 8039026106214085964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_6
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 819
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca208ec2a1a0f24e0800000000000000
+      internalID: -2004372201617751380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_7
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 779
+        width: 130
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fcfd17bc4c7bfe0800000000000000
+      internalID: -1173252799838826659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_8
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 758
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d666d82221ca530800000000000000
+      internalID: 3867486119614901624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_9
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 811
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd21db840439a3e40800000000000000
+      internalID: 5636979787915137756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 750
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e191c54ed7c745f0800000000000000
+      internalID: -772429053603769879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_11
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 779
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131a3116fabb22a10800000000000000
+      internalID: 1883273956116635953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_12
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 716
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f98bee2f7e0838a0800000000000000
+      internalID: -6325289737231037959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 729
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe54bd1345cadee0800000000000000
+      internalID: -1235458255707939077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_14
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 689
+        width: 209
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b77777840e3763e0800000000000000
+      internalID: -2060610115325167696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_15
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 695
+        width: 58
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edaaa1bc0b988350800000000000000
+      internalID: 6019231380803333604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_16
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 653
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e118d2cea11c8770800000000000000
+      internalID: 8614279629543838185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_17
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 657
+        width: 104
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3724a9586bc7e7f60800000000000000
+      internalID: 8033995908642914931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_18
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 625
+        width: 224
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc60d6e670bb3e60800000000000000
+      internalID: 7943136392523050228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_19
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 643
+        width: 65
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcfe60df4d19d0a0800000000000000
+      internalID: -6856416729058312964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_20
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 597
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea962921da027c30800000000000000
+      internalID: 4355555683075529448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_21
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 609
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c475919baf853cfc0800000000000000
+      internalID: -3475836653529376948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_22
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 619
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df812068d0461ae90800000000000000
+      internalID: -7016216735220885251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_23
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 554
+        width: 256
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335ea717a85e365a0800000000000000
+      internalID: -6529122651984960205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_24
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 595
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45d0a3d83ce29a00800000000000000
+      internalID: 761931015791891791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_25
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 533
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c28dd4720367830800000000000000
+      internalID: 4068492258743692296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_26
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 563
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d570f88a519124020800000000000000
+      internalID: 2324447938489550685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_27
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 549
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3e4765621e5fc70800000000000000
+      internalID: 9004350584772682731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TartaPage_28
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 531
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467a698a3718912c0800000000000000
+      internalID: -4460391622184097948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TartaPage_0: 5877663071159236040
+      TartaPage_1: -7413164565088456424
+      TartaPage_10: -772429053603769879
+      TartaPage_11: 1883273956116635953
+      TartaPage_12: -6325289737231037959
+      TartaPage_13: -1235458255707939077
+      TartaPage_14: -2060610115325167696
+      TartaPage_15: 6019231380803333604
+      TartaPage_16: 8614279629543838185
+      TartaPage_17: 8033995908642914931
+      TartaPage_18: 7943136392523050228
+      TartaPage_19: -6856416729058312964
+      TartaPage_2: -3989687673787038241
+      TartaPage_20: 4355555683075529448
+      TartaPage_21: -3475836653529376948
+      TartaPage_22: -7016216735220885251
+      TartaPage_23: -6529122651984960205
+      TartaPage_24: 761931015791891791
+      TartaPage_25: 4068492258743692296
+      TartaPage_26: 2324447938489550685
+      TartaPage_27: 9004350584772682731
+      TartaPage_28: -4460391622184097948
+      TartaPage_3: -96349938305621807
+      TartaPage_4: 6138689835016142549
+      TartaPage_5: 8039026106214085964
+      TartaPage_6: -2004372201617751380
+      TartaPage_7: -1173252799838826659
+      TartaPage_8: 3867486119614901624
+      TartaPage_9: 5636979787915137756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

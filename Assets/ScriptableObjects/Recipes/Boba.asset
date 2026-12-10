@@ -14,10 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: boba
   recipeSprite: {fileID: 21300000, guid: b19e021024938c6459d21919a7085e3c, type: 3}
-  recipeName: {fileID: 21300000, guid: 7c43a3d95dd1c9c4f9a18c48f2950b10, type: 3}
-  bookSprite: {fileID: 21300000, guid: ea34afee3b26d38418bc329dfeaa1b66, type: 3}
+  recipeData: {fileID: 21300000, guid: 31b06d5a8c5c22a4cbc8ebaa7691215f, type: 3}
   recipeCharacteristics: Mmmm bolitas dulces!
-  ingredientsSprite: {fileID: 21300000, guid: 67dd0d7f0c9e3484c822b534733496ff, type: 3}
   baseIngredient: {fileID: 11400000, guid: d41876e64a749ca41b5e0736a70fae0c, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: f07c92df9ab496c4d90ae09702784aa9, type: 2}

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dbc71b29c7d3c3b4591582952d2320bc, type: 3}
   m_Name: Mako_Roscon
   m_EditorClassIdentifier: 
-  preferenceText: "Dame algo navide\xF1o con muuucha nata!"
+  preferenceText: NATA NATA NATA!
   preferenceRecipe: {fileID: 11400000, guid: 80e45b47a6b622e4b9b72ecf8f0c0c35, type: 2}

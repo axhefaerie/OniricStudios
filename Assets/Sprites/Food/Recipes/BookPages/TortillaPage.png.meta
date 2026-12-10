@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: f275721512b4db547b01cae7af174c85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4219637056550965457
+    second: TortillaPage_0
+  - first:
+      213: 6629819259461994089
+    second: TortillaPage_1
+  - first:
+      213: -1953016979514437527
+    second: TortillaPage_2
+  - first:
+      213: 2122719212844585503
+    second: TortillaPage_3
+  - first:
+      213: -5638715932922986284
+    second: TortillaPage_4
+  - first:
+      213: -4277379806941587912
+    second: TortillaPage_5
+  - first:
+      213: 3886758081503791293
+    second: TortillaPage_6
+  - first:
+      213: 8503365069815112726
+    second: TortillaPage_7
+  - first:
+      213: -8194921650252663959
+    second: TortillaPage_8
+  - first:
+      213: 2981848326294111494
+    second: TortillaPage_9
+  - first:
+      213: 8081122595804853374
+    second: TortillaPage_10
+  - first:
+      213: 6240638535239208919
+    second: TortillaPage_11
+  - first:
+      213: 4771763958377948844
+    second: TortillaPage_12
+  - first:
+      213: 1133841652435364011
+    second: TortillaPage_13
+  - first:
+      213: 5736024566323052255
+    second: TortillaPage_14
+  - first:
+      213: 397457312612593071
+    second: TortillaPage_15
+  - first:
+      213: -7509282235346422842
+    second: TortillaPage_16
+  - first:
+      213: -4389296865519182237
+    second: TortillaPage_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TortillaPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d09bccdb892f8a30800000000000000
+      internalID: 4219637056550965457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_1
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 873
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966864d7d79d10c50800000000000000
+      internalID: 6629819259461994089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_2
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 904
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9605cb7976d75e4e0800000000000000
+      internalID: -1953016979514437527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_3
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 831
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f129f7f90e9657d10800000000000000
+      internalID: 2122719212844585503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_4
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 848
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d04ac4fbb14fb1b0800000000000000
+      internalID: -5638715932922986284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_5
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 863
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83651d56ab1b3a4c0800000000000000
+      internalID: -4277379806941587912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_6
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 810
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db889e7d1e980f530800000000000000
+      internalID: 3886758081503791293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 820
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6146bcd6a75020670800000000000000
+      internalID: 8503365069815112726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_8
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 773
+        width: 175
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963388a7d2ac54e80800000000000000
+      internalID: -8194921650252663959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_9
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 711
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6058ad61147a16920800000000000000
+      internalID: 2981848326294111494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_10
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 724
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74b45d6f2ae52070800000000000000
+      internalID: 8081122595804853374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_11
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 743
+        width: 82
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df0c88fea33b9650800000000000000
+      internalID: 6240638535239208919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_12
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 673
+        width: 309
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6212bc906b83240800000000000000
+      internalID: 4771763958377948844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_13
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 709
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8a3fcb9f63cbf00800000000000000
+      internalID: 1133841652435364011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_14
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 653
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde799ac3f37a9f40800000000000000
+      internalID: 5736024566323052255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_15
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 662
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fada7abe15d048500800000000000000
+      internalID: 397457312612593071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_16
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 667
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c37604c79ba9c790800000000000000
+      internalID: -7509282235346422842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortillaPage_17
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 646
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e5efc91c51613c0800000000000000
+      internalID: -4389296865519182237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TortillaPage_0: 4219637056550965457
+      TortillaPage_1: 6629819259461994089
+      TortillaPage_10: 8081122595804853374
+      TortillaPage_11: 6240638535239208919
+      TortillaPage_12: 4771763958377948844
+      TortillaPage_13: 1133841652435364011
+      TortillaPage_14: 5736024566323052255
+      TortillaPage_15: 397457312612593071
+      TortillaPage_16: -7509282235346422842
+      TortillaPage_17: -4389296865519182237
+      TortillaPage_2: -1953016979514437527
+      TortillaPage_3: 2122719212844585503
+      TortillaPage_4: -5638715932922986284
+      TortillaPage_5: -4277379806941587912
+      TortillaPage_6: 3886758081503791293
+      TortillaPage_7: 8503365069815112726
+      TortillaPage_8: -8194921650252663959
+      TortillaPage_9: 2981848326294111494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 1fd28d5a32431d746898309ffec20ba5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1503668362084432322
+    second: CupcakePage_0
+  - first:
+      213: 2317146693712527334
+    second: CupcakePage_1
+  - first:
+      213: 625891211133748745
+    second: CupcakePage_2
+  - first:
+      213: 8734263311749809240
+    second: CupcakePage_3
+  - first:
+      213: 4385193159163819236
+    second: CupcakePage_4
+  - first:
+      213: -4358687609310961571
+    second: CupcakePage_5
+  - first:
+      213: 4791443061117239762
+    second: CupcakePage_6
+  - first:
+      213: 6419969502521684732
+    second: CupcakePage_7
+  - first:
+      213: -1990147871579634212
+    second: CupcakePage_8
+  - first:
+      213: -229101084580448440
+    second: CupcakePage_9
+  - first:
+      213: 1060974690384732950
+    second: CupcakePage_10
+  - first:
+      213: -3091711470566681417
+    second: CupcakePage_11
+  - first:
+      213: 5660551443758966833
+    second: CupcakePage_12
+  - first:
+      213: -5056416316959508410
+    second: CupcakePage_13
+  - first:
+      213: -8967467478131745287
+    second: CupcakePage_14
+  - first:
+      213: -563638675124462516
+    second: CupcakePage_15
+  - first:
+      213: -6314525158877596980
+    second: CupcakePage_16
+  - first:
+      213: 6885646421625499366
+    second: CupcakePage_17
+  - first:
+      213: -3813340133749462362
+    second: CupcakePage_18
+  - first:
+      213: 102292773310833364
+    second: CupcakePage_19
+  - first:
+      213: 3590201103375673104
+    second: CupcakePage_20
+  - first:
+      213: -4974620396053776737
+    second: CupcakePage_21
+  - first:
+      213: 1616292031273422900
+    second: CupcakePage_22
+  - first:
+      213: 7185460770077757626
+    second: CupcakePage_23
+  - first:
+      213: 5578034975521831870
+    second: CupcakePage_24
+  - first:
+      213: -3510899941117026016
+    second: CupcakePage_25
+  - first:
+      213: -654364712111934931
+    second: CupcakePage_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CupcakePage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36c6f96795e12be0800000000000000
+      internalID: -1503668362084432322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_1
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 799
+        width: 305
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efb43324a8282020800000000000000
+      internalID: 2317146693712527334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_2
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 921
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9068aab8dbc9fa800800000000000000
+      internalID: 625891211133748745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_3
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 745
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8540397b436563970800000000000000
+      internalID: 8734263311749809240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_4
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 735
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4be6bc1f55bdc30800000000000000
+      internalID: 4385193159163819236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_5
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 763
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50af1076b4d283c0800000000000000
+      internalID: -4358687609310961571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_6
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 692
+        width: 225
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d14763f310ae7240800000000000000
+      internalID: 4791443061117239762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_7
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 763
+        width: 195
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf275a28f30581950800000000000000
+      internalID: 6419969502521684732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_8
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 699
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd50ff71e039164e0800000000000000
+      internalID: -1990147871579634212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_9
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 703
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847fce307c112dcf0800000000000000
+      internalID: -229101084580448440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_10
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 715
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613ef001cd659be00800000000000000
+      internalID: 1060974690384732950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_11
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 610
+        width: 299
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b45fd05cc80815d0800000000000000
+      internalID: -3091711470566681417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_12
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 643
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138e3161c815e8e40800000000000000
+      internalID: 5660551443758966833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_13
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 670
+        width: 92
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b327562004d9b0800000000000000
+      internalID: -5056416316959508410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_14
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 488
+        width: 294
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdd61f17d72d8380800000000000000
+      internalID: -8967467478131745287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_15
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 639
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cd88b7c9d8d28f0800000000000000
+      internalID: -563638675124462516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_16
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 585
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc275d3e2dc4e58a0800000000000000
+      internalID: -6314525158877596980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_17
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 582
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee6de150fabe8f50800000000000000
+      internalID: 6885646421625499366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_18
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 594
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa6f103a5b441bc0800000000000000
+      internalID: -3813340133749462362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_19
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 521
+        width: 80
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d228404cba6b6100800000000000000
+      internalID: 102292773310833364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_20
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 548
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0172ceeb1e4f2d130800000000000000
+      internalID: 3590201103375673104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_21
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 516
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f963dc04b1996fab0800000000000000
+      internalID: -4974620396053776737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_22
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 478
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430d859f9093e6610800000000000000
+      internalID: 1616292031273422900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_23
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 464
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab05dfb0082e7b360800000000000000
+      internalID: 7185460770077757626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_24
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 461
+        width: 94
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbfeaca149296d40800000000000000
+      internalID: 5578034975521831870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_25
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 477
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021a7c7ea17c64fc0800000000000000
+      internalID: -3510899941117026016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CupcakePage_26
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 395
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d227405e2ca3be6f0800000000000000
+      internalID: -654364712111934931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CupcakePage_0: -1503668362084432322
+      CupcakePage_1: 2317146693712527334
+      CupcakePage_10: 1060974690384732950
+      CupcakePage_11: -3091711470566681417
+      CupcakePage_12: 5660551443758966833
+      CupcakePage_13: -5056416316959508410
+      CupcakePage_14: -8967467478131745287
+      CupcakePage_15: -563638675124462516
+      CupcakePage_16: -6314525158877596980
+      CupcakePage_17: 6885646421625499366
+      CupcakePage_18: -3813340133749462362
+      CupcakePage_19: 102292773310833364
+      CupcakePage_2: 625891211133748745
+      CupcakePage_20: 3590201103375673104
+      CupcakePage_21: -4974620396053776737
+      CupcakePage_22: 1616292031273422900
+      CupcakePage_23: 7185460770077757626
+      CupcakePage_24: 5578034975521831870
+      CupcakePage_25: -3510899941117026016
+      CupcakePage_26: -654364712111934931
+      CupcakePage_3: 8734263311749809240
+      CupcakePage_4: 4385193159163819236
+      CupcakePage_5: -4358687609310961571
+      CupcakePage_6: 4791443061117239762
+      CupcakePage_7: 6419969502521684732
+      CupcakePage_8: -1990147871579634212
+      CupcakePage_9: -229101084580448440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

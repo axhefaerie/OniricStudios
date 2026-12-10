@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 8f8a29040159c2c40817fb2dfde148f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2704226580307071237
+    second: BrowniePage_0
+  - first:
+      213: -8822312267447765299
+    second: BrowniePage_1
+  - first:
+      213: 4847967252293749282
+    second: BrowniePage_2
+  - first:
+      213: 5456734578301282863
+    second: BrowniePage_3
+  - first:
+      213: -8131653171643446620
+    second: BrowniePage_4
+  - first:
+      213: 3761416991508386442
+    second: BrowniePage_5
+  - first:
+      213: 2842411537670728591
+    second: BrowniePage_6
+  - first:
+      213: 9082608851310941990
+    second: BrowniePage_7
+  - first:
+      213: 6634514802510885285
+    second: BrowniePage_8
+  - first:
+      213: -8031377362219433741
+    second: BrowniePage_9
+  - first:
+      213: 468392236505012272
+    second: BrowniePage_10
+  - first:
+      213: 1415376202826449346
+    second: BrowniePage_11
+  - first:
+      213: -8898907298485970536
+    second: BrowniePage_12
+  - first:
+      213: 7904097535895496501
+    second: BrowniePage_13
+  - first:
+      213: 7331635501181073350
+    second: BrowniePage_14
+  - first:
+      213: -3812300428228383230
+    second: BrowniePage_15
+  - first:
+      213: -5387506895925533130
+    second: BrowniePage_16
+  - first:
+      213: 3494767783934979398
+    second: BrowniePage_17
+  - first:
+      213: -6372983984984452837
+    second: BrowniePage_18
+  - first:
+      213: -4786332750727665335
+    second: BrowniePage_19
+  - first:
+      213: 2264367784251146432
+    second: BrowniePage_20
+  - first:
+      213: -587432335609384487
+    second: BrowniePage_21
+  - first:
+      213: 6955593462074113580
+    second: BrowniePage_22
+  - first:
+      213: 1379021582053221723
+    second: BrowniePage_23
+  - first:
+      213: -2532169589631160231
+    second: BrowniePage_24
+  - first:
+      213: -5478715885370676064
+    second: BrowniePage_25
+  - first:
+      213: -136339000858604890
+    second: BrowniePage_26
+  - first:
+      213: 8670601269551810572
+    second: BrowniePage_27
+  - first:
+      213: 1079325166653432730
+    second: BrowniePage_28
+  - first:
+      213: -6304270937017155897
+    second: BrowniePage_29
+  - first:
+      213: -6262002888617908129
+    second: BrowniePage_30
+  - first:
+      213: 2542832901741208084
+    second: BrowniePage_31
+  - first:
+      213: 590138721986808850
+    second: BrowniePage_32
+  - first:
+      213: 780006219671326715
+    second: BrowniePage_33
+  - first:
+      213: -2590576087662144200
+    second: BrowniePage_34
+  - first:
+      213: 8554482211005488701
+    second: BrowniePage_35
+  - first:
+      213: -3741933147263262920
+    second: BrowniePage_36
+  - first:
+      213: 5422559424278307312
+    second: BrowniePage_37
+  - first:
+      213: 3674898627369414143
+    second: BrowniePage_38
+  - first:
+      213: 7890877081203209363
+    second: BrowniePage_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BrowniePage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5015f574fb7578520800000000000000
+      internalID: 2704226580307071237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_1
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 852
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc674314cb9d09580800000000000000
+      internalID: -8822312267447765299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_2
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 855
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a02b3c780774340800000000000000
+      internalID: 4847967252293749282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 871
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a2d3d10373abb40800000000000000
+      internalID: 5456734578301282863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_4
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 886
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa83831680962f80800000000000000
+      internalID: -8131653171643446620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_5
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 895
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82d9fe23dc333430800000000000000
+      internalID: 3761416991508386442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_6
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 781
+        width: 134
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8be558db36427720800000000000000
+      internalID: 2842411537670728591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_7
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 752
+        width: 82
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6271538e0a8eb0e70800000000000000
+      internalID: 9082608851310941990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_8
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 779
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a17bbccf08821c50800000000000000
+      internalID: 6634514802510885285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_9
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 779
+        width: 186
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f00cc357d0da8090800000000000000
+      internalID: -8031377362219433741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_10
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 747
+        width: 47
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0389e68e140108600800000000000000
+      internalID: 468392236505012272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_11
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 721
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c10301582d64a310800000000000000
+      internalID: 1415376202826449346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_12
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 733
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899dc90e5fab08480800000000000000
+      internalID: -8898907298485970536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_13
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 713
+        width: 73
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5376719c4def0bd60800000000000000
+      internalID: 7904097535895496501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_14
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 736
+        width: 64
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c77a86c4a33fb560800000000000000
+      internalID: 7331635501181073350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_15
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 750
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ea06e75fcf71bc0800000000000000
+      internalID: -3812300428228383230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_16
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 717
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636246bb50bbb35b0800000000000000
+      internalID: -5387506895925533130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_17
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 696
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d6ced88c8ef7030800000000000000
+      internalID: 3494767783934979398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_18
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 636
+        width: 260
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b119fb7c4dc9e87a0800000000000000
+      internalID: -6372983984984452837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_19
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 660
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9492f08e8b7839db0800000000000000
+      internalID: -4786332750727665335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_20
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 668
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0c02da086ac6f10800000000000000
+      internalID: 2264367784251146432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_21
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 686
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1bc62376509d7f0800000000000000
+      internalID: -587432335609384487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_22
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 673
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ef4f4c66b378060800000000000000
+      internalID: 6955593462074113580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_23
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 660
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5521ef82d4432310800000000000000
+      internalID: 1379021582053221723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_24
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 607
+        width: 179
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950fcfa9c2debdcd0800000000000000
+      internalID: -2532169589631160231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_25
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 599
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ace0330ee0b7f3b0800000000000000
+      internalID: -5478715885370676064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_26
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 601
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa8acca660ab1ef0800000000000000
+      internalID: -136339000858604890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_27
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 609
+        width: 103
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08cfa47ae9245870800000000000000
+      internalID: 8670601269551810572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_28
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 575
+        width: 118
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93648345888afe00800000000000000
+      internalID: 1079325166653432730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_29
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 524
+        width: 232
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cef547fbfab288a0800000000000000
+      internalID: -6304270937017155897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_30
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 539
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58a571ec85e819a0800000000000000
+      internalID: -6262002888617908129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_31
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 566
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412e5773d05f94320800000000000000
+      internalID: 2542832901741208084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_32
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 548
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c0a3c7a08903800800000000000000
+      internalID: 590138721986808850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_33
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 556
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffca1e268323da00800000000000000
+      internalID: 780006219671326715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_34
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 561
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835d64316cc6c0cd0800000000000000
+      internalID: -2590576087662144200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_35
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 539
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e51605f30a7b670800000000000000
+      internalID: 8554482211005488701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_36
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 504
+        width: 83
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f1d10d0abf11cc0800000000000000
+      internalID: -3741933147263262920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_37
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 478
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f12e81011dc04b40800000000000000
+      internalID: 5422559424278307312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_38
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 499
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdace5c4dcdff230800000000000000
+      internalID: 3674898627369414143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BrowniePage_39
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 477
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394736fc5e6028d60800000000000000
+      internalID: 7890877081203209363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BrowniePage_0: 2704226580307071237
+      BrowniePage_1: -8822312267447765299
+      BrowniePage_10: 468392236505012272
+      BrowniePage_11: 1415376202826449346
+      BrowniePage_12: -8898907298485970536
+      BrowniePage_13: 7904097535895496501
+      BrowniePage_14: 7331635501181073350
+      BrowniePage_15: -3812300428228383230
+      BrowniePage_16: -5387506895925533130
+      BrowniePage_17: 3494767783934979398
+      BrowniePage_18: -6372983984984452837
+      BrowniePage_19: -4786332750727665335
+      BrowniePage_2: 4847967252293749282
+      BrowniePage_20: 2264367784251146432
+      BrowniePage_21: -587432335609384487
+      BrowniePage_22: 6955593462074113580
+      BrowniePage_23: 1379021582053221723
+      BrowniePage_24: -2532169589631160231
+      BrowniePage_25: -5478715885370676064
+      BrowniePage_26: -136339000858604890
+      BrowniePage_27: 8670601269551810572
+      BrowniePage_28: 1079325166653432730
+      BrowniePage_29: -6304270937017155897
+      BrowniePage_3: 5456734578301282863
+      BrowniePage_30: -6262002888617908129
+      BrowniePage_31: 2542832901741208084
+      BrowniePage_32: 590138721986808850
+      BrowniePage_33: 780006219671326715
+      BrowniePage_34: -2590576087662144200
+      BrowniePage_35: 8554482211005488701
+      BrowniePage_36: -3741933147263262920
+      BrowniePage_37: 5422559424278307312
+      BrowniePage_38: 3674898627369414143
+      BrowniePage_39: 7890877081203209363
+      BrowniePage_4: -8131653171643446620
+      BrowniePage_5: 3761416991508386442
+      BrowniePage_6: 2842411537670728591
+      BrowniePage_7: 9082608851310941990
+      BrowniePage_8: 6634514802510885285
+      BrowniePage_9: -8031377362219433741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

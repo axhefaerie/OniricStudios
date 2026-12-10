@@ -14,10 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "almendras garrapi\xF1adas"
   recipeSprite: {fileID: 21300000, guid: 14870453785b8974abecbd488b4ed769, type: 3}
-  recipeName: {fileID: 21300000, guid: 4aba8ec87599aef40b91f5fbc2aa1266, type: 3}
-  bookSprite: {fileID: 21300000, guid: d954f54cbf92d2042ba8f0e38aab2270, type: 3}
+  recipeData: {fileID: 21300000, guid: 13a6b91aab5fc9f40bc00f8b15447d3d, type: 3}
   recipeCharacteristics: Dulces y crujientes.
-  ingredientsSprite: {fileID: 21300000, guid: 58cd627e5b930c54f97df494192db6d8, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: f07c92df9ab496c4d90ae09702784aa9, type: 2}

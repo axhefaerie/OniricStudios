@@ -31,6 +31,8 @@ MonoBehaviour:
   preferences:
   - {fileID: 11400000, guid: b7ab83e6fc8e0d24088eb79edac90180, type: 2}
   - {fileID: 11400000, guid: 3a2c92f670a879440a72958f3431e610, type: 2}
+  - {fileID: 11400000, guid: 10544aa1019b5164d88367782055b7fc, type: 2}
+  - {fileID: 11400000, guid: e921dc29946453844af6b620c656d3c4, type: 2}
   assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
   enterLines:
   - Buenooo diaaa... la imagen de hoy...

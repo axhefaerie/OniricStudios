@@ -25,9 +25,14 @@ public class ClientBlink : MonoBehaviour
 
     private void Start()
     {
-        var randomizer = GetComponent<RecipeRandomizer>();
-        if (randomizer != null && randomizer.customerType != null)
-            SetSprites(randomizer.customerType.sprite, randomizer.customerType.blinkSprite);
+        var client = GetComponent<ClientComponent>();
+
+        if (client != null)
+            SetSprites(client.GetNormalSprite(), client.GetBlinkSprite());
+
+        //var randomizer = GetComponent<RecipeRandomizer>();
+        //if (randomizer != null && randomizer.customerType != null)
+        //   SetSprites(randomizer.customerType.sprite, randomizer.customerType.blinkSprite);
     }
 
     private void Update()

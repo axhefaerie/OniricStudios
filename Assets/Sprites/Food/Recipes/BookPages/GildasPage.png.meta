@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 64c75c285527cc140a586fb655d07def
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3880038434616808566
+    second: GildasPage_0
+  - first:
+      213: -1423112973537290222
+    second: GildasPage_1
+  - first:
+      213: 3717743696544402873
+    second: GildasPage_2
+  - first:
+      213: 6838810518680788880
+    second: GildasPage_3
+  - first:
+      213: -6546937115227446195
+    second: GildasPage_4
+  - first:
+      213: 267085592019551661
+    second: GildasPage_5
+  - first:
+      213: 7877389610548711913
+    second: GildasPage_6
+  - first:
+      213: -1799502559637767476
+    second: GildasPage_7
+  - first:
+      213: -8571744699458005999
+    second: GildasPage_8
+  - first:
+      213: -6776642321905859357
+    second: GildasPage_9
+  - first:
+      213: -3187543534128541236
+    second: GildasPage_10
+  - first:
+      213: -7784076616342942525
+    second: GildasPage_11
+  - first:
+      213: 5750048774177342302
+    second: GildasPage_12
+  - first:
+      213: 2735717505885098279
+    second: GildasPage_13
+  - first:
+      213: -5919065432777176970
+    second: GildasPage_14
+  - first:
+      213: 1183497556598315338
+    second: GildasPage_15
+  - first:
+      213: 7889024621589488094
+    second: GildasPage_16
+  - first:
+      213: 7355701570351814864
+    second: GildasPage_17
+  - first:
+      213: -3639645108453859373
+    second: GildasPage_18
+  - first:
+      213: -635332122476555065
+    second: GildasPage_19
+  - first:
+      213: 1707155075349107416
+    second: GildasPage_20
+  - first:
+      213: 1210258367421740776
+    second: GildasPage_21
+  - first:
+      213: 1482892105822045238
+    second: GildasPage_22
+  - first:
+      213: -1629604099429590194
+    second: GildasPage_23
+  - first:
+      213: 869884203565713790
+    second: GildasPage_24
+  - first:
+      213: 6772019130826710204
+    second: GildasPage_25
+  - first:
+      213: 127369634417538259
+    second: GildasPage_26
+  - first:
+      213: -3935715002414974041
+    second: GildasPage_27
+  - first:
+      213: 2468205322292968884
+    second: GildasPage_28
+  - first:
+      213: 5277617962527399511
+    second: GildasPage_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GildasPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b6dcdd995572ac0800000000000000
+      internalID: -3880038434616808566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_1
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 845
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2185f016a46104ce0800000000000000
+      internalID: -1423112973537290222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_2
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 869
+        width: 46
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd0a7ec134189330800000000000000
+      internalID: 3717743696544402873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_3
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 892
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f5c24eee558ee50800000000000000
+      internalID: 6838810518680788880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_4
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 791
+        width: 51
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d442c00816b9425a0800000000000000
+      internalID: -6546937115227446195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_5
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 813
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da543fc4ee0e4b300800000000000000
+      internalID: 267085592019551661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_6
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 826
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1db165d1c125d60800000000000000
+      internalID: 7877389610548711913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_7
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 807
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca7268c4f1e607e0800000000000000
+      internalID: -1799502559637767476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_8
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 722
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114d7736c9b0b0980800000000000000
+      internalID: -8571744699458005999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_9
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 751
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e44ce066b784f1a0800000000000000
+      internalID: -6776642321905859357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 738
+        width: 226
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1dc264b0293c3d0800000000000000
+      internalID: -3187543534128541236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_11
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 690
+        width: 194
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc447a2f8769f390800000000000000
+      internalID: -7784076616342942525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_12
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 739
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53c20225e64ccf40800000000000000
+      internalID: 5750048774177342302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_13
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 709
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7215910c39837f520800000000000000
+      internalID: 2735717505885098279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_14
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 717
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678c50579514bdda0800000000000000
+      internalID: -5919065432777176970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_15
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 687
+        width: 64
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49d59dd1c0ac6010800000000000000
+      internalID: 1183497556598315338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_16
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 649
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1e62278127b7d60800000000000000
+      internalID: 7889024621589488094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_17
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 655
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d85a962b93b41660800000000000000
+      internalID: 7355701570351814864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_18
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 663
+        width: 103
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df9e1abe026d7dc0800000000000000
+      internalID: -3639645108453859373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_19
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 609
+        width: 258
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4d36dfcc8de27f0800000000000000
+      internalID: -635332122476555065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_20
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 628
+        width: 67
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d250b20f7801b710800000000000000
+      internalID: 1707155075349107416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_21
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 589
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6fd9ca293bbc010800000000000000
+      internalID: 1210258367421740776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_22
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 619
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63401c7738a449410800000000000000
+      internalID: 1482892105822045238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_23
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 604
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b9af0a4bb7269e0800000000000000
+      internalID: -1629604099429590194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_24
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 577
+        width: 178
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7902450313721c00800000000000000
+      internalID: 869884203565713790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_25
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 595
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc5311158b0bfd50800000000000000
+      internalID: 6772019130826710204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_26
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 552
+        width: 93
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4f0a6f10284c100800000000000000
+      internalID: 127369634417538259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_27
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 533
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab31efbe088169c0800000000000000
+      internalID: -3935715002414974041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_28
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 532
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd300cd9a3d04220800000000000000
+      internalID: 2468205322292968884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GildasPage_29
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 537
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e9aac239ddd3940800000000000000
+      internalID: 5277617962527399511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GildasPage_0: -3880038434616808566
+      GildasPage_1: -1423112973537290222
+      GildasPage_10: -3187543534128541236
+      GildasPage_11: -7784076616342942525
+      GildasPage_12: 5750048774177342302
+      GildasPage_13: 2735717505885098279
+      GildasPage_14: -5919065432777176970
+      GildasPage_15: 1183497556598315338
+      GildasPage_16: 7889024621589488094
+      GildasPage_17: 7355701570351814864
+      GildasPage_18: -3639645108453859373
+      GildasPage_19: -635332122476555065
+      GildasPage_2: 3717743696544402873
+      GildasPage_20: 1707155075349107416
+      GildasPage_21: 1210258367421740776
+      GildasPage_22: 1482892105822045238
+      GildasPage_23: -1629604099429590194
+      GildasPage_24: 869884203565713790
+      GildasPage_25: 6772019130826710204
+      GildasPage_26: 127369634417538259
+      GildasPage_27: -3935715002414974041
+      GildasPage_28: 2468205322292968884
+      GildasPage_29: 5277617962527399511
+      GildasPage_3: 6838810518680788880
+      GildasPage_4: -6546937115227446195
+      GildasPage_5: 267085592019551661
+      GildasPage_6: 7877389610548711913
+      GildasPage_7: -1799502559637767476
+      GildasPage_8: -8571744699458005999
+      GildasPage_9: -6776642321905859357
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

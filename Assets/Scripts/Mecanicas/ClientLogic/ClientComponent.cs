@@ -7,10 +7,55 @@ public class ClientComponent : MonoBehaviour
     public CustomerSpawner spawner;
     public GameObject specialSparks;
 
+    public bool WasAngeredByRecipe { get; private set; }
+
     public SpriteRenderer sr;
-    private Sprite normalSprite;
+    //private Sprite normalSprite;
     private ClientBlink blink;
     private SpriteShake shake;
+
+    private CustomerType Type =>
+        recipeRandomizer != null ? recipeRandomizer.customerType : null;
+
+    private bool IsTransformed =>
+        Type != null &&
+        GameManager.Instance != null &&
+        GameManager.Instance.IsCustomerTransformed(Type);
+
+    public Sprite GetNormalSprite()
+    {
+        if (Type == null) return null;
+        return IsTransformed && Type.reactionSprite != null
+            ? Type.reactionSprite : Type.sprite;
+    }
+
+    public Sprite GetBlinkSprite()
+    {
+        if (Type == null) return null;
+        return IsTransformed && Type.reactionBlinkSprite != null
+            ? Type.reactionBlinkSprite : Type.blinkSprite;
+    }
+
+    private Sprite GetEatSprite()
+    {
+        if (Type == null) return null;
+        return IsTransformed && Type.reactionEatSprite != null
+            ? Type.reactionEatSprite : Type.eatSprite;
+    }
+
+    private Sprite GetHappySprite()
+    {
+        if (Type == null) return null;
+        return IsTransformed && Type.reactionHappySprite != null
+            ? Type.reactionHappySprite : Type.happySprite;
+    }
+
+    private Sprite GetAngrySprite()
+    {
+        if (Type == null) return null;
+        return IsTransformed && Type.reactionAngrySprite != null
+            ? Type.reactionAngrySprite : Type.angrySprite;
+    }
 
     private void Awake()
     {
@@ -30,14 +75,42 @@ public class ClientComponent : MonoBehaviour
 
             specialSparks.SetActive(isSpecial);
         }
+
+        UpdateBlinkSprites();
+
+        if (sr != null && GetNormalSprite() != null)
+            sr.sprite = GetNormalSprite();
+    }
+
+    private void UpdateBlinkSprites()
+    {
+        if (blink != null)
+            blink.SetSprites(GetNormalSprite(), GetBlinkSprite());
     }
 
     public bool ReceivePlate(RecipeComponent deliveredRecipe, IngredientComponent deliveredFlower)
     {
+        WasAngeredByRecipe = false;
+
         // Comprobamos que existe una receta entregada
         if (deliveredRecipe == null)
             return false;
-        
+
+        CustomerType type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+
+        // Comprobar si esta receta hace enfadar al cliente
+        if (type != null &&
+            type.recipesThatAnger != null &&
+            type.recipesThatAnger.Contains(deliveredRecipe))
+        {
+            WasAngeredByRecipe = true;
+
+            if (spawner != null)
+                spawner.OnCustomerAngeredByRecipe();
+
+            return false;
+        }
+
         // Comprobamos que hay una flor SOLO si el cliente la pide
         if (deliveredFlower == null && recipeRandomizer != null && recipeRandomizer.WantsFlower())
             return false;
@@ -72,12 +145,15 @@ public class ClientComponent : MonoBehaviour
         var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
         if (type == null) { return; }
 
-        if (eating && type.eatSprite != null)
+        if (eating)
         {
-            // Se para el pestañeo para que no haya cambios a ese sprite
-            if (blink != null) { blink.SetPaused(true); }
-            sr.sprite = type.eatSprite; // Se cambia al sprite compiendo
-            if (shake != null) { shake.Shake(); }
+            Sprite eatSprite = GetEatSprite();
+
+            if (eatSprite != null)
+            {
+                if (blink != null) blink.SetPaused(true); // Se para el pestañeo para que no haya cambios a ese sprite
+                sr.sprite = eatSprite; // Se cambia al sprite compiendo
+            }
         }
         else
         {
@@ -88,9 +164,9 @@ public class ClientComponent : MonoBehaviour
                 // Se llama a este metodo para que se active directamente y se sobreponga
                 blink.ForceOpen();
             }
-            else if (type.sprite != null)
+            else //if (type.sprite != null)
             {
-                sr.sprite = type.sprite;    // Se pone el sprite normal
+                sr.sprite = GetNormalSprite();    // Se pone el sprite normal
             }
             // Se aplica la vibración
             if (shake != null) { shake.Shake(); }
@@ -100,46 +176,84 @@ public class ClientComponent : MonoBehaviour
     // Este método cambia al sprite feliz tras entregar el pedido correcto
     public void ShowHappy()
     {
-        if (sr == null) { return; }
-        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
-        if (type == null || type.happySprite == null) { return; }
+        if (sr == null || Type == null) { return; }
+
+        Sprite happySprite = GetHappySprite();
+        if (happySprite == null) return;
+
+        //var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+        //if (type == null || type.happySprite == null) { return; }
 
         if (blink != null) { blink.SetPaused(true); }
-        sr.sprite = type.happySprite;
-        if (shake != null) { shake.Shake(); }
+        sr.sprite = happySprite;
 
-        
+        if (shake != null) { shake.Shake(); }     
     }
 
     public void ShowAngry()
     {
-        if (sr == null) { return; }
-        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
-        if (type == null || type.angrySprite == null) { return; }
+        if (sr == null || Type == null) { return; }
+
+        Sprite angrySprite = GetAngrySprite();
+        if (angrySprite == null) return;
+
+        //var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+        //if (type == null || type.angrySprite == null) { return; }
 
         if (blink != null) { blink.SetPaused(true); }
-        sr.sprite = type.angrySprite;
+        sr.sprite = angrySprite;
+
         if (shake != null) { shake.Shake(); }
     }
 
     // Vuelve al sprite normal y reactiva el blink
     public void RestoreNormalSprite()
     {
-        if (sr == null) { return; }
-        var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
+        if (sr == null || Type == null) { return; }
+
+        UpdateBlinkSprites();
+
+        //var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;
 
         if (blink != null)
         {
             blink.SetPaused(false);
             blink.ForceOpen();
-            if(type != null && type.sprite != null) { sr.sprite = type.sprite; }
+            //if(type != null && type.sprite != null) { sr.sprite = type.sprite; }
         }
-        else if (type != null && type.sprite != null)
+        else // (type != null && type.sprite != null)
         {
-            sr.sprite = type.sprite;
+            sr.sprite = GetNormalSprite(); //type.sprite;
         }
 
         if (shake != null) { shake.Shake(); }
+    }
+
+    public bool TryReactToIngredient(IngredientComponent ingredient)
+    {
+        if (Type == null || ingredient == null || GameManager.Instance == null)
+            return false;
+
+        if (Type.reactionIngredient == null ||
+            Type.reactionIngredient != ingredient ||
+            Type.reactionSprite == null)
+            return false;
+
+        GameManager.Instance.TransformCustomer(Type);
+
+        UpdateBlinkSprites();
+
+        if (blink != null)
+        {
+            blink.SetPaused(false);
+            blink.ForceOpen();
+        }
+        else if (sr != null)
+        {
+            sr.sprite = GetNormalSprite();
+        }
+
+        return true;
     }
 }
 

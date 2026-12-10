@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 1ba4558dc54dd71409c4f3fbc6079f9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4808706268495761764
+    second: SantiagoPage_0
+  - first:
+      213: -4966422024492260444
+    second: SantiagoPage_1
+  - first:
+      213: -5290054681380311729
+    second: SantiagoPage_2
+  - first:
+      213: 758930369211702070
+    second: SantiagoPage_3
+  - first:
+      213: 472522467481300250
+    second: SantiagoPage_4
+  - first:
+      213: -8395800245437334073
+    second: SantiagoPage_5
+  - first:
+      213: -3355494764318599235
+    second: SantiagoPage_6
+  - first:
+      213: -7961314855004379533
+    second: SantiagoPage_7
+  - first:
+      213: 8551540124744710759
+    second: SantiagoPage_8
+  - first:
+      213: 2692816695751919822
+    second: SantiagoPage_9
+  - first:
+      213: 2661951923662663242
+    second: SantiagoPage_10
+  - first:
+      213: 5047230531540123246
+    second: SantiagoPage_11
+  - first:
+      213: 3993601057274678162
+    second: SantiagoPage_12
+  - first:
+      213: 602656125241417516
+    second: SantiagoPage_13
+  - first:
+      213: -1282266963372785479
+    second: SantiagoPage_14
+  - first:
+      213: 5294639503818655023
+    second: SantiagoPage_15
+  - first:
+      213: 8403220566994262415
+    second: SantiagoPage_16
+  - first:
+      213: 3647600676542870540
+    second: SantiagoPage_17
+  - first:
+      213: 7275140064343134709
+    second: SantiagoPage_18
+  - first:
+      213: 2702657210872270274
+    second: SantiagoPage_19
+  - first:
+      213: -3248198496061691214
+    second: SantiagoPage_20
+  - first:
+      213: 5854636267911250465
+    second: SantiagoPage_21
+  - first:
+      213: 5515740202108923555
+    second: SantiagoPage_22
+  - first:
+      213: -5399512083336265400
+    second: SantiagoPage_23
+  - first:
+      213: 562060346395837813
+    second: SantiagoPage_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SantiagoPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46152e2afd4fbb240800000000000000
+      internalID: 4808706268495761764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_1
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 839
+        width: 120
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a366716b79b31bb0800000000000000
+      internalID: -4966422024492260444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_2
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 901
+        width: 90
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d2fe19b43f596b0800000000000000
+      internalID: -5290054681380311729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 852
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b9e1a5623488a00800000000000000
+      internalID: 758930369211702070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_4
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 827
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d2d9e3eacbe8600800000000000000
+      internalID: 472522467481300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_5
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 810
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdf19dd8202c7b80800000000000000
+      internalID: -8395800245437334073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_6
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 827
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db75b1f3a43ee61d0800000000000000
+      internalID: -3355494764318599235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_7
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 839
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3766c6af15ab38190800000000000000
+      internalID: -7961314855004379533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_8
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 837
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a78e97f6c2da670800000000000000
+      internalID: 8551540124744710759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_9
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 773
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8c883848ece5520800000000000000
+      internalID: 2692816695751919822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_10
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 793
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ea413cb2721f420800000000000000
+      internalID: 2661951923662663242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_11
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 776
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e74f35d6d5b0640800000000000000
+      internalID: 5047230531540123246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_12
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 709
+        width: 99
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b4b79a00f1c6730800000000000000
+      internalID: 3993601057274678162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_13
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 657
+        width: 248
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f5aba8d801d5800800000000000000
+      internalID: 602656125241417516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_14
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 737
+        width: 146
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b042f49df8743ee0800000000000000
+      internalID: -1282266963372785479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_15
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 673
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f258cd693965a7940800000000000000
+      internalID: 5294639503818655023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_16
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 677
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8913f0659c3e9470800000000000000
+      internalID: 8403220566994262415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_17
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 689
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04ffcf4d71ee9230800000000000000
+      internalID: 3647600676542870540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_18
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 606
+        width: 233
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1926ad75d76f460800000000000000
+      internalID: 7275140064343134709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_19
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 613
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd80bbf964c18520800000000000000
+      internalID: 2702657210872270274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_20
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 617
+        width: 131
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bae8427da41ce2d0800000000000000
+      internalID: -3248198496061691214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_21
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 564
+        width: 110
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12208fd9aa8df3150800000000000000
+      internalID: 5854636267911250465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_22
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 600
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae2b0c7d78db8c40800000000000000
+      internalID: 5515740202108923555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_23
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 558
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84100583e541115b0800000000000000
+      internalID: -5399512083336265400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SantiagoPage_24
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 555
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575c14938e6dcc700800000000000000
+      internalID: 562060346395837813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SantiagoPage_0: 4808706268495761764
+      SantiagoPage_1: -4966422024492260444
+      SantiagoPage_10: 2661951923662663242
+      SantiagoPage_11: 5047230531540123246
+      SantiagoPage_12: 3993601057274678162
+      SantiagoPage_13: 602656125241417516
+      SantiagoPage_14: -1282266963372785479
+      SantiagoPage_15: 5294639503818655023
+      SantiagoPage_16: 8403220566994262415
+      SantiagoPage_17: 3647600676542870540
+      SantiagoPage_18: 7275140064343134709
+      SantiagoPage_19: 2702657210872270274
+      SantiagoPage_2: -5290054681380311729
+      SantiagoPage_20: -3248198496061691214
+      SantiagoPage_21: 5854636267911250465
+      SantiagoPage_22: 5515740202108923555
+      SantiagoPage_23: -5399512083336265400
+      SantiagoPage_24: 562060346395837813
+      SantiagoPage_3: 758930369211702070
+      SantiagoPage_4: 472522467481300250
+      SantiagoPage_5: -8395800245437334073
+      SantiagoPage_6: -3355494764318599235
+      SantiagoPage_7: -7961314855004379533
+      SantiagoPage_8: 8551540124744710759
+      SantiagoPage_9: 2692816695751919822
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

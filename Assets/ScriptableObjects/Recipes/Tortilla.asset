@@ -14,10 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: tortilla
   recipeSprite: {fileID: 21300000, guid: 8af635b4c35ec4b48b107ddf52b59dee, type: 3}
-  recipeName: {fileID: 21300000, guid: e0ff818c1f782fc4181c367a76369704, type: 3}
-  bookSprite: {fileID: 21300000, guid: 5232940af647c7b43ac17d3723748010, type: 3}
+  recipeData: {fileID: 21300000, guid: f275721512b4db547b01cae7af174c85, type: 3}
   recipeCharacteristics: Le falta la cebolla :(
-  ingredientsSprite: {fileID: 21300000, guid: 0715b3ef0d892bd45b5d319a00ac1fe7, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients: []
   toppingIngredients:

@@ -13,11 +13,9 @@ MonoBehaviour:
   m_Name: GalletaJengibre
   m_EditorClassIdentifier: 
   name: galletas de jengibre
-  recipeSprite: {fileID: 21300000, guid: 0843b6f5201ba6842873893bd88d13ab, type: 3}
-  recipeName: {fileID: 21300000, guid: 8d07958385c2531438097d9cafd36b58, type: 3}
-  bookSprite: {fileID: 21300000, guid: 781d8c25a568b2f4aa47d783498d2903, type: 3}
+  recipeSprite: {fileID: 21300000, guid: 15131f54eb1535c47a85531258a1e88b, type: 3}
+  recipeData: {fileID: 21300000, guid: a83ec489049f81641833fa9c95f3e79c, type: 3}
   recipeCharacteristics: No las mires demasiado a los ojos...
-  ingredientsSprite: {fileID: 21300000, guid: ac1d3eaa14bce2341b8a4dcc23b1b9cd, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: 190d5163515e0f9428fd75b359844384, type: 2}

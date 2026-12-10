@@ -14,10 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: crumbl cookie
   recipeSprite: {fileID: 21300000, guid: fdc96d05cd5d7fd4d9ce328a87cca977, type: 3}
-  recipeName: {fileID: 21300000, guid: 5d85e59840ee73949a015d5c6009bd16, type: 3}
-  bookSprite: {fileID: 21300000, guid: 759989bbb2c8a3449afcc3d3053f7b48, type: 3}
+  recipeData: {fileID: 21300000, guid: 0ed4dbb9f07e11b4fa716969684fb763, type: 3}
   recipeCharacteristics: Una galleta muy dulce, no se aconseja repartirla en halloween.
-  ingredientsSprite: {fileID: 21300000, guid: d860cd3923b27714299f54b1e38db619, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: 48bbe54a0c6b89846a7d95bad72cf3cf, type: 2}

@@ -25,12 +25,27 @@ MonoBehaviour:
     original. Odia el chocolate.
   favoriteRecipe: {fileID: 11400000, guid: 5578184d913b5674481019798e99a5f9, type: 2}
   isSpecial: 1
+  recipesThatAnger:
+  - {fileID: 11400000, guid: 47c87cfdd8bbfa444aecd586a160f3c6, type: 2}
+  - {fileID: 11400000, guid: 335f078ccee887b429d6c82b8d428463, type: 2}
+  - {fileID: 11400000, guid: d7d01b07f877d7e46ae5cba7dae94a9d, type: 2}
+  - {fileID: 11400000, guid: c99a59b9673d00d4fa241ef295db4616, type: 2}
+  angryRecipeLines:
+  - "\xA1Odio el chocolate!"
+  reactionIngredient: {fileID: 0}
+  reactionSprite: {fileID: 0}
+  reactionBlinkSprite: {fileID: 0}
+  reactionEatSprite: {fileID: 0}
+  reactionHappySprite: {fileID: 0}
+  reactionAngrySprite: {fileID: 0}
   probabilityNoTip: 0
   stealsAllMoney: 0
   spawnPosition: {x: -1, y: -0.3450264, z: 0}
   preferences:
   - {fileID: 11400000, guid: 06f2c7c29f85aed4b8d2f82f1ce61d98, type: 2}
   - {fileID: 11400000, guid: fd9f1bd55cbd8c74bb787c98d9442898, type: 2}
+  - {fileID: 11400000, guid: 570c57d6f13be8244a22266aa1cd5570, type: 2}
+  - {fileID: 11400000, guid: 5d7678cbf6244554aa6eed90512cddb1, type: 2}
   assignedFlower: {fileID: 11400000, guid: 85eb8bd151b294a4ca3dd7e5b2f4a2c1, type: 2}
   enterLines:
   - Hoooola

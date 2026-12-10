@@ -13,7 +13,12 @@ MonoBehaviour:
   m_Name: base masa normal
   m_EditorClassIdentifier: 
   id: 0
-  name: Base normal
+  name: Masa madre
   type: 0
   cooked: 0
+  bookName: 
   sprite: {fileID: 21300000, guid: aba8a44cde8ad7342b5242f5e8ee362d, type: 3}
+  plateSprite: {fileID: 0}
+  bookSprite: {fileID: 0}
+  nameSprite: {fileID: 0}
+  flowerDescription: 

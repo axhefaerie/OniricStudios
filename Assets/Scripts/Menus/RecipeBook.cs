@@ -8,10 +8,11 @@ public class RecipeBook : MonoBehaviour
 {
     [Header("ELEMENTOS LIBRO")]
     public RecipeBookComponent recipeBook; // Referencia al libro de recetas
-    public Image recipeName; // NOmbre de la receta
-    public Image recipeImage; // Imagen receta
+    //public Image recipeName; // NOmbre de la receta
+    //public Image recipeImage; // Imagen receta
     public TMP_Text recipeDescription; // Descripcion receta
-    public Image recipeIngredientsImage;
+    //public Image recipeIngredientsImage;
+    public Image recipeData; // Datos receta 
 
     public GameObject recipeContent;
     //public Transform ingredientsContainer; // Contenedor donde va a mostrarse
@@ -175,11 +176,12 @@ public class RecipeBook : MonoBehaviour
         */
 
         // Borrar el texto y la imagen anteriores
-        recipeName.sprite = null;
-        recipeImage.sprite = null;
+        recipeData.sprite = null;
+        //recipeName.sprite = null;
+        //recipeImage.sprite = null;
         recipeDescription.text = "";
 
-        recipeIngredientsImage.sprite = null;
+        //recipeIngredientsImage.sprite = null;
 
         // Reiniciar completamente la animación
         bookAnimator.Rebind();
@@ -230,12 +232,13 @@ public class RecipeBook : MonoBehaviour
 
         RecipeComponent recipe = availableRecipes[currentPage - 1];
 
-        recipeName.sprite = recipe.recipeName;
-        recipeImage.sprite = recipe.bookSprite;
+        recipeData.sprite = recipe.recipeData;
+        //recipeName.sprite = recipe.recipeName;
+        //recipeImage.sprite = recipe.bookSprite;
         recipeDescription.text = recipe.recipeCharacteristics;
 
-        recipeIngredientsImage.sprite = recipe.ingredientsSprite;
-        recipeIngredientsImage.preserveAspect = true;
+        //recipeIngredientsImage.sprite = recipe.ingredientsSprite;
+        //recipeIngredientsImage.preserveAspect = true;
 
         /*
         foreach (Transform child in ingredientsContainer)
@@ -314,9 +317,10 @@ public class RecipeBook : MonoBehaviour
 
     private void ClearRecipeContent()
     {
-        recipeName.sprite = null;
-        recipeImage.sprite = null;
+        recipeData.sprite = null;
+        //recipeName.sprite = null;
+        //recipeImage.sprite = null;
         recipeDescription.text = "";
-        recipeIngredientsImage.sprite = null;
+        //recipeIngredientsImage.sprite = null;
     }
 }

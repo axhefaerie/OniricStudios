@@ -10,10 +10,12 @@ public class RecipeComponent : ScriptableObject
 {
     public string name;              // Nombre de la receta
     public Sprite recipeSprite;      // Sprite de la receta final
-    public Sprite recipeName;       // Sprite del nombre de la receta
-    public Sprite bookSprite;      // Sprite de la receta final deformado para el libro
+    public Sprite recipeData;        // Datos de la receta para el libro
     public string recipeCharacteristics; // Caracteristicas de la receta
-    public Sprite ingredientsSprite; // Imagen con la lista de ingredientes
+
+    //public Sprite recipeName;       // Sprite del nombre de la receta
+    //public Sprite bookSprite;      // Sprite de la receta final deformado para el libro   
+    //public Sprite ingredientsSprite; // Imagen con la lista de ingredientes
 
     // Ingredientes que forman una receta
     // Una receta está compuesta por: 1 base, X salsas, X toppings

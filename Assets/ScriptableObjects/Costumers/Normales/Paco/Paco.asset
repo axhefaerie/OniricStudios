@@ -26,7 +26,7 @@ MonoBehaviour:
   favoriteRecipe: {fileID: 11400000, guid: 7a09a8b840d0bc34d92b27cf7b1e68b2, type: 2}
   isSpecial: 0
   probabilityNoTip: 0
-  stealsAllMoney: 1
+  stealsAllMoney: 0
   spawnPosition: {x: -1, y: -0.3450264, z: 0}
   preferences:
   - {fileID: 11400000, guid: d4fe7093ea559154ea409180f752c867, type: 2}

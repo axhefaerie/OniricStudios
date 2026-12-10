@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: a4654818a398a08498658cac439af7b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5197145570478524595
+    second: Tostadas_0
+  - first:
+      213: 7676307203059137383
+    second: Tostadas_1
+  - first:
+      213: -2817047130202679611
+    second: Tostadas_2
+  - first:
+      213: -2903526104184988966
+    second: Tostadas_3
+  - first:
+      213: -7361053918452970471
+    second: Tostadas_4
+  - first:
+      213: 6921211297171165815
+    second: Tostadas_5
+  - first:
+      213: 8194476857280727976
+    second: Tostadas_6
+  - first:
+      213: 4200202108470795704
+    second: Tostadas_7
+  - first:
+      213: -8587423512681604677
+    second: Tostadas_8
+  - first:
+      213: -8037748400013786898
+    second: Tostadas_9
+  - first:
+      213: 5728678184629256419
+    second: Tostadas_10
+  - first:
+      213: 184805624111296279
+    second: Tostadas_11
+  - first:
+      213: -4853429497198443186
+    second: Tostadas_12
+  - first:
+      213: 5964164102330619698
+    second: Tostadas_13
+  - first:
+      213: 5399021518731533385
+    second: Tostadas_14
+  - first:
+      213: -8255324332953825686
+    second: Tostadas_15
+  - first:
+      213: -7887437266866249286
+    second: Tostadas_16
+  - first:
+      213: -8237139447900125806
+    second: Tostadas_17
+  - first:
+      213: 1733060917648391243
+    second: Tostadas_18
+  - first:
+      213: -2706821243260707804
+    second: Tostadas_19
+  - first:
+      213: -4365437589709457325
+    second: Tostadas_20
+  - first:
+      213: -1561320783503483334
+    second: Tostadas_21
+  - first:
+      213: -6658231807971319979
+    second: Tostadas_22
+  - first:
+      213: 3300082476852172043
+    second: Tostadas_23
+  - first:
+      213: 8648096885483755349
+    second: Tostadas_24
+  - first:
+      213: 6234702627379058596
+    second: Tostadas_25
+  - first:
+      213: 5612030721098074963
+    second: Tostadas_26
+  - first:
+      213: -651106727408867941
+    second: Tostadas_27
+  - first:
+      213: 7384042547039317183
+    second: Tostadas_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tostadas_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b80e565c58ff1840800000000000000
+      internalID: 5197145570478524595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_1
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 854
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bbc19fab8b78a60800000000000000
+      internalID: 7676307203059137383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_2
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 867
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c65cb87f86d7e8d0800000000000000
+      internalID: -2817047130202679611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_3
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 892
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adadafb446a94b7d0800000000000000
+      internalID: -2903526104184988966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_4
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 902
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c0d12367848d990800000000000000
+      internalID: -7361053918452970471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_5
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 806
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772de4f21051d0060800000000000000
+      internalID: 6921211297171165815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_6
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 820
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab80661941a8b170800000000000000
+      internalID: 8194476857280727976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_7
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 832
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd9f34609d1a4a30800000000000000
+      internalID: 4200202108470795704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_8
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 849
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb996c630d753d880800000000000000
+      internalID: -8587423512681604677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_9
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 827
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0c63f7a6e247090800000000000000
+      internalID: -8037748400013786898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_10
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 759
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e04b53057a508f40800000000000000
+      internalID: 5728678184629256419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_11
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 686
+        width: 310
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fe5a96cbf809200800000000000000
+      internalID: 184805624111296279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_12
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 787
+        width: 146
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45851d369725acb0800000000000000
+      internalID: -4853429497198443186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_13
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 727
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2379d8dc6a7f4c250800000000000000
+      internalID: 5964164102330619698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_14
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 739
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cdeae477d2dea40800000000000000
+      internalID: 5399021518731533385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_15
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 637
+        width: 278
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e06acf1423f6d80800000000000000
+      internalID: -8255324332953825686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_16
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 756
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1624068913a8290800000000000000
+      internalID: -7887437266866249286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_17
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 666
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2954e8a705dcfad80800000000000000
+      internalID: -8237139447900125806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_18
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 697
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c7b82f8b11d0810800000000000000
+      internalID: 1733060917648391243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_19
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 678
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cd6fcab607f6ad0800000000000000
+      internalID: -2706821243260707804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_20
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 687
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358fa3824a9da63c0800000000000000
+      internalID: -4365437589709457325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_21
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 573
+        width: 295
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e17d60503155ae0800000000000000
+      internalID: -1561320783503483334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_22
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 665
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f99ad82753993a0800000000000000
+      internalID: -6658231807971319979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_23
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 606
+        width: 87
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05d342378f3ccd20800000000000000
+      internalID: 3300082476852172043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_24
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 637
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557db6a3c46340870800000000000000
+      internalID: 8648096885483755349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_25
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 608
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a79f19b10d168650800000000000000
+      internalID: 6234702627379058596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_26
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 543
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b41aff430f1ed40800000000000000
+      internalID: 5612030721098074963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_27
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 546
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b956de191edc6f6f0800000000000000
+      internalID: -651106727408867941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tostadas_28
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 558
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc26aef293697660800000000000000
+      internalID: 7384042547039317183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tostadas_0: 5197145570478524595
+      Tostadas_1: 7676307203059137383
+      Tostadas_10: 5728678184629256419
+      Tostadas_11: 184805624111296279
+      Tostadas_12: -4853429497198443186
+      Tostadas_13: 5964164102330619698
+      Tostadas_14: 5399021518731533385
+      Tostadas_15: -8255324332953825686
+      Tostadas_16: -7887437266866249286
+      Tostadas_17: -8237139447900125806
+      Tostadas_18: 1733060917648391243
+      Tostadas_19: -2706821243260707804
+      Tostadas_2: -2817047130202679611
+      Tostadas_20: -4365437589709457325
+      Tostadas_21: -1561320783503483334
+      Tostadas_22: -6658231807971319979
+      Tostadas_23: 3300082476852172043
+      Tostadas_24: 8648096885483755349
+      Tostadas_25: 6234702627379058596
+      Tostadas_26: 5612030721098074963
+      Tostadas_27: -651106727408867941
+      Tostadas_28: 7384042547039317183
+      Tostadas_3: -2903526104184988966
+      Tostadas_4: -7361053918452970471
+      Tostadas_5: 6921211297171165815
+      Tostadas_6: 8194476857280727976
+      Tostadas_7: 4200202108470795704
+      Tostadas_8: -8587423512681604677
+      Tostadas_9: -8037748400013786898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

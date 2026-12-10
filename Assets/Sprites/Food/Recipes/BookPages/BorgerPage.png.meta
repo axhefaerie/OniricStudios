@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 527521a6fadded6488da815e2f333573
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9027641539317930309
+    second: BorgerPage_0
+  - first:
+      213: -3651378808378833720
+    second: BorgerPage_1
+  - first:
+      213: -723775508633788074
+    second: BorgerPage_2
+  - first:
+      213: -1442954745318089269
+    second: BorgerPage_3
+  - first:
+      213: 8851942367016400560
+    second: BorgerPage_4
+  - first:
+      213: 5841887810986100673
+    second: BorgerPage_5
+  - first:
+      213: 1859109975225860998
+    second: BorgerPage_6
+  - first:
+      213: 1474340850670968841
+    second: BorgerPage_7
+  - first:
+      213: -1507990586594531991
+    second: BorgerPage_8
+  - first:
+      213: -4882438593346697518
+    second: BorgerPage_9
+  - first:
+      213: 4266850446705050122
+    second: BorgerPage_10
+  - first:
+      213: 6108587003133550365
+    second: BorgerPage_11
+  - first:
+      213: -3610265042628081113
+    second: BorgerPage_12
+  - first:
+      213: 3641119263441082568
+    second: BorgerPage_13
+  - first:
+      213: -407305140052372293
+    second: BorgerPage_14
+  - first:
+      213: 4240518916445875290
+    second: BorgerPage_15
+  - first:
+      213: 5732091931165868460
+    second: BorgerPage_16
+  - first:
+      213: 913448865752773315
+    second: BorgerPage_17
+  - first:
+      213: 994917817947394555
+    second: BorgerPage_18
+  - first:
+      213: -3275080981454840582
+    second: BorgerPage_19
+  - first:
+      213: 2594911291679389091
+    second: BorgerPage_20
+  - first:
+      213: 2760633072776169658
+    second: BorgerPage_21
+  - first:
+      213: -1954248292354323388
+    second: BorgerPage_22
+  - first:
+      213: 5748198380990056285
+    second: BorgerPage_23
+  - first:
+      213: 2455105322624433656
+    second: BorgerPage_24
+  - first:
+      213: 1444210860682259991
+    second: BorgerPage_25
+  - first:
+      213: 6832286727133117668
+    second: BorgerPage_26
+  - first:
+      213: 1743938000822806351
+    second: BorgerPage_27
+  - first:
+      213: -6791668590048770726
+    second: BorgerPage_28
+  - first:
+      213: -8278298081668532487
+    second: BorgerPage_29
+  - first:
+      213: 2487965859120720898
+    second: BorgerPage_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BorgerPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6e469b9df57b280800000000000000
+      internalID: -9027641539317930309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_1
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 844
+        width: 59
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4c032d152b35dc0800000000000000
+      internalID: -3651378808378833720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_2
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 858
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65161c67202a4f5f0800000000000000
+      internalID: -723775508633788074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_3
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 872
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdd952ed4899fbe0800000000000000
+      internalID: -1442954745318089269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_4
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 886
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b63e36eeaa68da70800000000000000
+      internalID: 8851942367016400560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_5
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 808
+        width: 91
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7c28f230e821150800000000000000
+      internalID: 5841887810986100673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_6
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 738
+        width: 242
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68309b72ca2ecc910800000000000000
+      internalID: 1859109975225860998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_7
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 816
+        width: 62
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900271a3139e57410800000000000000
+      internalID: 1474340850670968841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_8
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 735
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96566691d8a821be0800000000000000
+      internalID: -1507990586594531991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_9
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 716
+        width: 85
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d689e5b7f71e3cb0800000000000000
+      internalID: -4882438593346697518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_10
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 695
+        width: 194
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a024291efd5e63b30800000000000000
+      internalID: 4266850446705050122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_11
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 690
+        width: 80
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fd751c38f06c450800000000000000
+      internalID: 6108587003133550365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_12
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 739
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a842d5213c5edc0800000000000000
+      internalID: -3610265042628081113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_13
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 712
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8dc3abdaad78230800000000000000
+      internalID: 3641119263441082568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_14
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 684
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4dcf31226f85af0800000000000000
+      internalID: -407305140052372293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_15
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 650
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ca41ebc7959da30800000000000000
+      internalID: 4240518916445875290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_16
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 653
+        width: 88
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca14601dd3b7c8f40800000000000000
+      internalID: 5732091931165868460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_17
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 553
+        width: 322
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c27dab57e83dac00800000000000000
+      internalID: 913448865752773315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_18
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 623
+        width: 226
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1167feb78aecd00800000000000000
+      internalID: 994917817947394555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_19
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 593
+        width: 88
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc1fb113339c82d0800000000000000
+      internalID: -3275080981454840582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_20
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 623
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a53334421af20420800000000000000
+      internalID: 2594911291679389091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_21
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 539
+        width: 179
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8c40a372dbf4620800000000000000
+      internalID: 2760633072776169658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_22
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 588
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c8e4b388d11e4e0800000000000000
+      internalID: -1954248292354323388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 534
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d574365e8f3b5cf40800000000000000
+      internalID: 5748198380990056285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_24
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 543
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd33318849421220800000000000000
+      internalID: 2455105322624433656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_25
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 547
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e2ab3402eda0410800000000000000
+      internalID: 1444210860682259991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_26
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 507
+        width: 118
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecb26e449821de50800000000000000
+      internalID: 6832286727133117668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_27
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 527
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4729593f56b33810800000000000000
+      internalID: 1743938000822806351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_28
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 471
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5507f1b6652fb1a0800000000000000
+      internalID: -6791668590048770726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_29
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 493
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6795941c39d1d80800000000000000
+      internalID: -8278298081668532487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BorgerPage_30
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 469
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ca03e54c7078220800000000000000
+      internalID: 2487965859120720898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BorgerPage_0: -9027641539317930309
+      BorgerPage_1: -3651378808378833720
+      BorgerPage_10: 4266850446705050122
+      BorgerPage_11: 6108587003133550365
+      BorgerPage_12: -3610265042628081113
+      BorgerPage_13: 3641119263441082568
+      BorgerPage_14: -407305140052372293
+      BorgerPage_15: 4240518916445875290
+      BorgerPage_16: 5732091931165868460
+      BorgerPage_17: 913448865752773315
+      BorgerPage_18: 994917817947394555
+      BorgerPage_19: -3275080981454840582
+      BorgerPage_2: -723775508633788074
+      BorgerPage_20: 2594911291679389091
+      BorgerPage_21: 2760633072776169658
+      BorgerPage_22: -1954248292354323388
+      BorgerPage_23: 5748198380990056285
+      BorgerPage_24: 2455105322624433656
+      BorgerPage_25: 1444210860682259991
+      BorgerPage_26: 6832286727133117668
+      BorgerPage_27: 1743938000822806351
+      BorgerPage_28: -6791668590048770726
+      BorgerPage_29: -8278298081668532487
+      BorgerPage_3: -1442954745318089269
+      BorgerPage_30: 2487965859120720898
+      BorgerPage_4: 8851942367016400560
+      BorgerPage_5: 5841887810986100673
+      BorgerPage_6: 1859109975225860998
+      BorgerPage_7: 1474340850670968841
+      BorgerPage_8: -1507990586594531991
+      BorgerPage_9: -4882438593346697518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

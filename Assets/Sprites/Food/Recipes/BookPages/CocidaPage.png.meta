@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 9b23225661493f44fa42412093a3bb7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 959721344518357555
+    second: CocidaPage_0
+  - first:
+      213: 3496060971174249279
+    second: CocidaPage_1
+  - first:
+      213: 2754674020521058561
+    second: CocidaPage_2
+  - first:
+      213: 4782108939188172057
+    second: CocidaPage_3
+  - first:
+      213: 5087797081823849456
+    second: CocidaPage_4
+  - first:
+      213: 8007772134123055140
+    second: CocidaPage_5
+  - first:
+      213: 5065405711977416851
+    second: CocidaPage_6
+  - first:
+      213: 6460271766937531798
+    second: CocidaPage_7
+  - first:
+      213: 8548529047929520896
+    second: CocidaPage_8
+  - first:
+      213: -1062317108229496966
+    second: CocidaPage_9
+  - first:
+      213: 1574190060350446019
+    second: CocidaPage_10
+  - first:
+      213: 607576096045132937
+    second: CocidaPage_11
+  - first:
+      213: -1105269675459583626
+    second: CocidaPage_12
+  - first:
+      213: 3575672407169476248
+    second: CocidaPage_13
+  - first:
+      213: 235219240530228618
+    second: CocidaPage_14
+  - first:
+      213: -2252044797392604822
+    second: CocidaPage_15
+  - first:
+      213: -7013172018227286444
+    second: CocidaPage_16
+  - first:
+      213: -5132065673969205947
+    second: CocidaPage_17
+  - first:
+      213: 4573604376386944938
+    second: CocidaPage_18
+  - first:
+      213: -7174314424807558196
+    second: CocidaPage_19
+  - first:
+      213: 7546881482026571613
+    second: CocidaPage_20
+  - first:
+      213: 131114539135428266
+    second: CocidaPage_21
+  - first:
+      213: -7883356664928867909
+    second: CocidaPage_22
+  - first:
+      213: 8233980098483149051
+    second: CocidaPage_23
+  - first:
+      213: -5176317313292047557
+    second: CocidaPage_24
+  - first:
+      213: -8209940810228296173
+    second: CocidaPage_25
+  - first:
+      213: -8632917531242994819
+    second: CocidaPage_26
+  - first:
+      213: -4829185659156203410
+    second: CocidaPage_27
+  - first:
+      213: 6799480353313340407
+    second: CocidaPage_28
+  - first:
+      213: 7197411298825257893
+    second: CocidaPage_29
+  - first:
+      213: -1788029330391862325
+    second: CocidaPage_30
+  - first:
+      213: 7605449409034703197
+    second: CocidaPage_31
+  - first:
+      213: 8817938176569541024
+    second: CocidaPage_32
+  - first:
+      213: -881920286583633748
+    second: CocidaPage_33
+  - first:
+      213: -5913928344887393387
+    second: CocidaPage_34
+  - first:
+      213: 134973653692551747
+    second: CocidaPage_35
+  - first:
+      213: 489277103313093651
+    second: CocidaPage_36
+  - first:
+      213: -5085895308082719200
+    second: CocidaPage_37
+  - first:
+      213: -3591716771477680911
+    second: CocidaPage_38
+  - first:
+      213: 8712564481907327481
+    second: CocidaPage_39
+  - first:
+      213: 2946153796229287249
+    second: CocidaPage_40
+  - first:
+      213: -1207167620316923332
+    second: CocidaPage_41
+  - first:
+      213: 8282829666200280302
+    second: CocidaPage_42
+  - first:
+      213: -7952540209842235784
+    second: CocidaPage_43
+  - first:
+      213: -4936400905738826677
+    second: CocidaPage_44
+  - first:
+      213: 8227962641977215168
+    second: CocidaPage_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CocidaPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332806f5a7d915d00800000000000000
+      internalID: 959721344518357555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_1
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 865
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33c2fb2ee0848030800000000000000
+      internalID: 3496060971174249279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_2
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 882
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101a7214d619a3620800000000000000
+      internalID: 2754674020521058561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_3
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 890
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915f7855eb67d5240800000000000000
+      internalID: 4782108939188172057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_4
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 909
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb21675d7c7b9640800000000000000
+      internalID: 5087797081823849456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_5
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 873
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4282da83452512f60800000000000000
+      internalID: 8007772134123055140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_6
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 838
+        width: 76
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39806a948afeb4640800000000000000
+      internalID: 5065405711977416851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_7
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 828
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695fbcca1fe77a950800000000000000
+      internalID: 6460271766937531798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_8
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 858
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00382f580e972a670800000000000000
+      internalID: 8548529047929520896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_9
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 887
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f192de734e141f0800000000000000
+      internalID: -1062317108229496966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_10
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 762
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9932cf485a8d510800000000000000
+      internalID: 1574190060350446019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_11
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 785
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ce9c28d3b8e6800800000000000000
+      internalID: 607576096045132937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_12
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 795
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671683d061b49a0f0800000000000000
+      internalID: -1105269675459583626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_13
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 728
+        width: 225
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896a08e0c175f9130800000000000000
+      internalID: 3575672407169476248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_14
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 809
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85342c27aaa34300800000000000000
+      internalID: 235219240530228618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_15
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 725
+        width: 82
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61b52940312fb0e0800000000000000
+      internalID: -2252044797392604822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_16
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 699
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e6ad0f4353cae90800000000000000
+      internalID: -7013172018227286444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_17
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 706
+        width: 85
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54df61bd57d37c8b0800000000000000
+      internalID: -5132065673969205947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_18
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 675
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf37b5c2f4b87f30800000000000000
+      internalID: 4573604376386944938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_19
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 686
+        width: 178
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc37262ba07bf6c90800000000000000
+      internalID: -7174314424807558196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_20
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 677
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57da2a09b8ebb860800000000000000
+      internalID: 7546881482026571613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_21
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 639
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa66e0a8affc1d100800000000000000
+      internalID: 131114539135428266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_22
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 643
+        width: 88
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9e43d81e0b89290800000000000000
+      internalID: -7883356664928867909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_23
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 620
+        width: 209
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf859b92649f44270800000000000000
+      internalID: 8233980098483149051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_24
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 608
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3be58034d60a28b0800000000000000
+      internalID: -5176317313292047557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_25
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 584
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3161c5bc45e601e80800000000000000
+      internalID: -8209940810228296173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_26
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 592
+        width: 104
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73e4079e37b13880800000000000000
+      internalID: -8632917531242994819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_27
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 583
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e687597aa394bfcb0800000000000000
+      internalID: -4829185659156203410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_28
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 590
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb3d7c2b5b9c5e50800000000000000
+      internalID: 6799480353313340407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_29
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 592
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3ccd8517752e360800000000000000
+      internalID: 7197411298825257893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_30
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 611
+        width: 51
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc373022cc4af27e0800000000000000
+      internalID: -1788029330391862325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_31
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 585
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51d7be21fbfb8960800000000000000
+      internalID: 7605449409034703197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_32
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 534
+        width: 100
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a188c95d0c9f5a70800000000000000
+      internalID: 8817938176569541024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_33
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 569
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8c8f50c2ac2c3f0800000000000000
+      internalID: -881920286583633748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_34
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 557
+        width: 65
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5938fdfe0818deda0800000000000000
+      internalID: -5913928344887393387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_35
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 522
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342916aa2d58fd100800000000000000
+      internalID: 134973653692551747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_36
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 522
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31485b3eee24ac600800000000000000
+      internalID: 489277103313093651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_37
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 478
+        width: 257
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02657ecd9254b69b0800000000000000
+      internalID: -5085895308082719200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_38
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 502
+        width: 76
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc824640a8a72ec0800000000000000
+      internalID: -3591716771477680911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_39
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 458
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f185c23c3f39e870800000000000000
+      internalID: 8712564481907327481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_40
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 488
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d4aeda447d2e820800000000000000
+      internalID: 2946153796229287249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_41
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 473
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af7a6f1774f3fe0800000000000000
+      internalID: -1207167620316923332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_42
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 427
+        width: 226
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec5fe472b582f270800000000000000
+      internalID: 8282829666200280302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_43
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 461
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876d75240d6e2a190800000000000000
+      internalID: -7952540209842235784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_44
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 395
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c4588c7816e7bb0800000000000000
+      internalID: -4936400905738826677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CocidaPage_45
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 401
+        width: 94
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c88c34ed689f2270800000000000000
+      internalID: 8227962641977215168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CocidaPage_0: 959721344518357555
+      CocidaPage_1: 3496060971174249279
+      CocidaPage_10: 1574190060350446019
+      CocidaPage_11: 607576096045132937
+      CocidaPage_12: -1105269675459583626
+      CocidaPage_13: 3575672407169476248
+      CocidaPage_14: 235219240530228618
+      CocidaPage_15: -2252044797392604822
+      CocidaPage_16: -7013172018227286444
+      CocidaPage_17: -5132065673969205947
+      CocidaPage_18: 4573604376386944938
+      CocidaPage_19: -7174314424807558196
+      CocidaPage_2: 2754674020521058561
+      CocidaPage_20: 7546881482026571613
+      CocidaPage_21: 131114539135428266
+      CocidaPage_22: -7883356664928867909
+      CocidaPage_23: 8233980098483149051
+      CocidaPage_24: -5176317313292047557
+      CocidaPage_25: -8209940810228296173
+      CocidaPage_26: -8632917531242994819
+      CocidaPage_27: -4829185659156203410
+      CocidaPage_28: 6799480353313340407
+      CocidaPage_29: 7197411298825257893
+      CocidaPage_3: 4782108939188172057
+      CocidaPage_30: -1788029330391862325
+      CocidaPage_31: 7605449409034703197
+      CocidaPage_32: 8817938176569541024
+      CocidaPage_33: -881920286583633748
+      CocidaPage_34: -5913928344887393387
+      CocidaPage_35: 134973653692551747
+      CocidaPage_36: 489277103313093651
+      CocidaPage_37: -5085895308082719200
+      CocidaPage_38: -3591716771477680911
+      CocidaPage_39: 8712564481907327481
+      CocidaPage_4: 5087797081823849456
+      CocidaPage_40: 2946153796229287249
+      CocidaPage_41: -1207167620316923332
+      CocidaPage_42: 8282829666200280302
+      CocidaPage_43: -7952540209842235784
+      CocidaPage_44: -4936400905738826677
+      CocidaPage_45: 8227962641977215168
+      CocidaPage_5: 8007772134123055140
+      CocidaPage_6: 5065405711977416851
+      CocidaPage_7: 6460271766937531798
+      CocidaPage_8: 8548529047929520896
+      CocidaPage_9: -1062317108229496966
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

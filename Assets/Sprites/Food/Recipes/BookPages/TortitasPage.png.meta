@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 0533708f84a721546b9024eaf665cdf3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5884468866040380574
+    second: TortitasPage_0
+  - first:
+      213: 2497179376714586117
+    second: TortitasPage_1
+  - first:
+      213: -607890819850904666
+    second: TortitasPage_2
+  - first:
+      213: 7530640609945952035
+    second: TortitasPage_3
+  - first:
+      213: -7036999980072794418
+    second: TortitasPage_4
+  - first:
+      213: 2169230236207365782
+    second: TortitasPage_5
+  - first:
+      213: -7471798153037449031
+    second: TortitasPage_6
+  - first:
+      213: -4774356287422948759
+    second: TortitasPage_7
+  - first:
+      213: 747996299287685061
+    second: TortitasPage_8
+  - first:
+      213: 7669322079836713527
+    second: TortitasPage_9
+  - first:
+      213: -8314991067970708236
+    second: TortitasPage_10
+  - first:
+      213: -1970264252559419325
+    second: TortitasPage_11
+  - first:
+      213: -7044473632297195595
+    second: TortitasPage_12
+  - first:
+      213: 6008794094738966334
+    second: TortitasPage_13
+  - first:
+      213: 6845443057479273477
+    second: TortitasPage_14
+  - first:
+      213: 4700536918693870363
+    second: TortitasPage_15
+  - first:
+      213: -2747325887690046937
+    second: TortitasPage_16
+  - first:
+      213: -9217820487851299235
+    second: TortitasPage_17
+  - first:
+      213: 2280695480863643949
+    second: TortitasPage_18
+  - first:
+      213: 37419846031238293
+    second: TortitasPage_19
+  - first:
+      213: -5927448794539584790
+    second: TortitasPage_20
+  - first:
+      213: -6063654864502076103
+    second: TortitasPage_21
+  - first:
+      213: 4250532864817393317
+    second: TortitasPage_22
+  - first:
+      213: -6457814204007659902
+    second: TortitasPage_23
+  - first:
+      213: -4863748795426118437
+    second: TortitasPage_24
+  - first:
+      213: -6243716948890545734
+    second: TortitasPage_25
+  - first:
+      213: 7272946726201852787
+    second: TortitasPage_26
+  - first:
+      213: -641161199619551052
+    second: TortitasPage_27
+  - first:
+      213: -944109967816233500
+    second: TortitasPage_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TortitasPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cbe24a145d9a150800000000000000
+      internalID: 5884468866040380574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_1
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 844
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50811899963c7a220800000000000000
+      internalID: 2497179376714586117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_2
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 879
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd09425865097f0800000000000000
+      internalID: -607890819850904666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_3
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 887
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f95f65cb5328860800000000000000
+      internalID: 7530640609945952035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_4
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 890
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6845f3dcd875e90800000000000000
+      internalID: -7036999980072794418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_5
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 902
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3d212867aa1e10800000000000000
+      internalID: 2169230236207365782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_6
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 816
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b878c6ca27de4890800000000000000
+      internalID: -7471798153037449031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 830
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a900190441ebdb0800000000000000
+      internalID: -4774356287422948759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_8
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 774
+        width: 183
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c76950dbaa616a00800000000000000
+      internalID: 747996299287685061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_9
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 714
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7323abc3cc7ee6a60800000000000000
+      internalID: 7669322079836713527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_10
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 726
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc5f0bada73b9c80800000000000000
+      internalID: -8314991067970708236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_11
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 746
+        width: 99
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3489b88e91738a4e0800000000000000
+      internalID: -1970264252559419325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_12
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 673
+        width: 241
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7e15dfd800d3e90800000000000000
+      internalID: -7044473632297195595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_13
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 743
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e378169a466836350800000000000000
+      internalID: 6008794094738966334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_14
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 672
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c473b2136effe50800000000000000
+      internalID: 6845443057479273477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_15
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 710
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b7b5c4c69ab3140800000000000000
+      internalID: 4700536918693870363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_16
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 654
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722000e39a98fd9d0800000000000000
+      internalID: -2747325887690046937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_17
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 666
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e2e4aba19b31080800000000000000
+      internalID: -9217820487851299235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_18
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 674
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2957b9c478a6af10800000000000000
+      internalID: 2280695480863643949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_19
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 614
+        width: 241
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594ed36d621f48000800000000000000
+      internalID: 37419846031238293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_20
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 621
+        width: 67
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae29621f9b87dbda0800000000000000
+      internalID: -5927448794539584790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_21
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 650
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dc8c0070299dba0800000000000000
+      internalID: -6063654864502076103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_22
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 595
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae6099ce1decfa30800000000000000
+      internalID: 4250532864817393317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_23
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 593
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286c6a8423c3166a0800000000000000
+      internalID: -6457814204007659902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_24
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 603
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd464e36d3e708cb0800000000000000
+      internalID: -4863748795426118437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_25
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 578
+        width: 178
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab11b4ff38cd959a0800000000000000
+      internalID: -6243716948890545734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 533
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3730a958382bee460800000000000000
+      internalID: 7272946726201852787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_27
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 533
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0d9e439432a17f0800000000000000
+      internalID: -641161199619551052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TortitasPage_28
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 538
+        width: 123
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed68638cf8d5e2f0800000000000000
+      internalID: -944109967816233500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TortitasPage_0: 5884468866040380574
+      TortitasPage_1: 2497179376714586117
+      TortitasPage_10: -8314991067970708236
+      TortitasPage_11: -1970264252559419325
+      TortitasPage_12: -7044473632297195595
+      TortitasPage_13: 6008794094738966334
+      TortitasPage_14: 6845443057479273477
+      TortitasPage_15: 4700536918693870363
+      TortitasPage_16: -2747325887690046937
+      TortitasPage_17: -9217820487851299235
+      TortitasPage_18: 2280695480863643949
+      TortitasPage_19: 37419846031238293
+      TortitasPage_2: -607890819850904666
+      TortitasPage_20: -5927448794539584790
+      TortitasPage_21: -6063654864502076103
+      TortitasPage_22: 4250532864817393317
+      TortitasPage_23: -6457814204007659902
+      TortitasPage_24: -4863748795426118437
+      TortitasPage_25: -6243716948890545734
+      TortitasPage_26: 7272946726201852787
+      TortitasPage_27: -641161199619551052
+      TortitasPage_28: -944109967816233500
+      TortitasPage_3: 7530640609945952035
+      TortitasPage_4: -7036999980072794418
+      TortitasPage_5: 2169230236207365782
+      TortitasPage_6: -7471798153037449031
+      TortitasPage_7: -4774356287422948759
+      TortitasPage_8: 747996299287685061
+      TortitasPage_9: 7669322079836713527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -22,6 +22,22 @@ public class CustomerType : ScriptableObject
     public RecipeComponent favoriteRecipe;
     public bool isSpecial;  // true si es especia
 
+    [Header("Recetas que le hacen enfadarse")]
+    public List<RecipeComponent> recipesThatAnger;
+
+    [Header("Diálogos por receta que le enfada")]
+    public List<string> angryRecipeLines;
+
+    [Header("Reacción a ingredientes")]
+    public IngredientComponent reactionIngredient;
+    public Sprite reactionSprite;
+
+    [Header("Sprites después de la reacción")]
+    public Sprite reactionBlinkSprite;
+    public Sprite reactionEatSprite;
+    public Sprite reactionHappySprite;
+    public Sprite reactionAngrySprite;
+
     [Header("Propinas")]
     [Range(0f, 1f)]
     public float probabilityNoTip = 0f;

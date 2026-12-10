@@ -25,12 +25,14 @@ MonoBehaviour:
     de la persona que tenga delante.
   favoriteRecipe: {fileID: 11400000, guid: d7d01b07f877d7e46ae5cba7dae94a9d, type: 2}
   isSpecial: 1
-  probabilityNoTip: 1
+  probabilityNoTip: 0.8
   stealsAllMoney: 1
   spawnPosition: {x: -1, y: -1.4, z: 0}
   preferences:
   - {fileID: 11400000, guid: b644d4db0b7d4f2408ea1d84ecc25a96, type: 2}
   - {fileID: 11400000, guid: 73a398a63ae847c49ac2c0b45ad4df93, type: 2}
+  - {fileID: 11400000, guid: d9d4a3285d8382146aeb851de6b0efeb, type: 2}
+  - {fileID: 11400000, guid: 7f80eb972646a2b47803366870c2cf3a, type: 2}
   assignedFlower: {fileID: 11400000, guid: 159d743d2a361cb419256297df369ac6, type: 2}
   enterLines:
   - Por las precarias!
@@ -41,4 +43,4 @@ MonoBehaviour:
   timeoutLines:
   - Por tardar me llevo tu dinero...
   wrongDeliveryLines:
-  - Pff que pesado, a ver si aprendes...
+  - El local de al lao me lo alqulan por menos pabo...y son menos incompetentes.

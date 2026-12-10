@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 5f9cc21b050ceed45a96fceb655efa1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3423926212623143971
+    second: NailPage_0
+  - first:
+      213: 1864959473801941083
+    second: NailPage_1
+  - first:
+      213: -7566667537517188808
+    second: NailPage_2
+  - first:
+      213: 7498158539075023758
+    second: NailPage_3
+  - first:
+      213: 4805722139456460155
+    second: NailPage_4
+  - first:
+      213: -6350348088113150756
+    second: NailPage_5
+  - first:
+      213: 414011565737907148
+    second: NailPage_6
+  - first:
+      213: 7007089923938069676
+    second: NailPage_7
+  - first:
+      213: -2913393676262978693
+    second: NailPage_8
+  - first:
+      213: -1226644437868074082
+    second: NailPage_9
+  - first:
+      213: -4738287596881682003
+    second: NailPage_10
+  - first:
+      213: 7635117603937806893
+    second: NailPage_11
+  - first:
+      213: -6722630968970882043
+    second: NailPage_12
+  - first:
+      213: 9121923525620570178
+    second: NailPage_13
+  - first:
+      213: 2198415872813548355
+    second: NailPage_14
+  - first:
+      213: 1299599633593834705
+    second: NailPage_15
+  - first:
+      213: 6068488081538707998
+    second: NailPage_16
+  - first:
+      213: 4478952785339517212
+    second: NailPage_17
+  - first:
+      213: 8358032611245147588
+    second: NailPage_18
+  - first:
+      213: -3729362593624093990
+    second: NailPage_19
+  - first:
+      213: 3514811315712830156
+    second: NailPage_20
+  - first:
+      213: -3665352173679795946
+    second: NailPage_21
+  - first:
+      213: -2139756719409334055
+    second: NailPage_22
+  - first:
+      213: 5855862066025660086
+    second: NailPage_23
+  - first:
+      213: -8039408795316330344
+    second: NailPage_24
+  - first:
+      213: -4228232455564143550
+    second: NailPage_25
+  - first:
+      213: 2379591729510738951
+    second: NailPage_26
+  - first:
+      213: -1136998131804305057
+    second: NailPage_27
+  - first:
+      213: 4952840560445791710
+    second: NailPage_28
+  - first:
+      213: 6662605062220419427
+    second: NailPage_29
+  - first:
+      213: 5273155497677355374
+    second: NailPage_30
+  - first:
+      213: -2428079914511730387
+    second: NailPage_31
+  - first:
+      213: 11557170915308566
+    second: NailPage_32
+  - first:
+      213: 4455172201985061443
+    second: NailPage_33
+  - first:
+      213: -8101143748815092303
+    second: NailPage_34
+  - first:
+      213: 4536510542920471402
+    second: NailPage_35
+  - first:
+      213: -4559550890372690424
+    second: NailPage_36
+  - first:
+      213: 9084613076613536746
+    second: NailPage_37
+  - first:
+      213: -505461713889733874
+    second: NailPage_38
+  - first:
+      213: 6065308226793631288
+    second: NailPage_39
+  - first:
+      213: 8619105768443941242
+    second: NailPage_40
+  - first:
+      213: 4726943330096187595
+    second: NailPage_41
+  - first:
+      213: -4277020709180985419
+    second: NailPage_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NailPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbe2771045cb70d0800000000000000
+      internalID: -3423926212623143971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_1
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 879
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50d67ca2caa1e910800000000000000
+      internalID: 1864959473801941083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_2
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 917
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839eecce6fbcdf690800000000000000
+      internalID: -7566667537517188808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_3
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 896
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83f02fd67fce0860800000000000000
+      internalID: 7498158539075023758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_4
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 835
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b755883f2da51b240800000000000000
+      internalID: 4805722139456460155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_5
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 787
+        width: 241
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd44fe73f080fd7a0800000000000000
+      internalID: -6350348088113150756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_6
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 850
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc316b4535ddeb500800000000000000
+      internalID: 414011565737907148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_7
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 858
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac2c81292f2e3160800000000000000
+      internalID: 7007089923938069676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 868
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bc97323eb8197d0800000000000000
+      internalID: -2913393676262978693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_9
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 861
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b2a2ff1651afee0800000000000000
+      internalID: -1226644437868074082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_10
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 811
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da16a3009883e3eb0800000000000000
+      internalID: -4738287596881682003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_11
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 827
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a6b09120365f960800000000000000
+      internalID: 7635117603937806893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_12
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 546
+        width: 318
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504537270ca64b2a0800000000000000
+      internalID: -6722630968970882043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_13
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 771
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24894e4dd15979e70800000000000000
+      internalID: 9121923525620570178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_14
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 800
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343c1afa697528e10800000000000000
+      internalID: 2198415872813548355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_15
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 722
+        width: 258
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc969e2bfa190210800000000000000
+      internalID: 1299599633593834705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_16
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 766
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e127ec702c9973450800000000000000
+      internalID: 6068488081538707998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_17
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 702
+        width: 64
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1988e7e3df682e30800000000000000
+      internalID: 4478952785339517212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_18
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 732
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c56e8062bdf370800000000000000
+      internalID: 8358032611245147588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_19
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 722
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada0868ea74ae3cc0800000000000000
+      internalID: -3729362593624093990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_20
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 698
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca2695f44e17c030800000000000000
+      internalID: 3514811315712830156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_21
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 674
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6112c1f2e9d022dc0800000000000000
+      internalID: -3665352173679795946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_22
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 636
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8f9d1c99e0e42e0800000000000000
+      internalID: -2139756719409334055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_23
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 642
+        width: 88
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bef42bf583344150800000000000000
+      internalID: 5855862066025660086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_24
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 581
+        width: 87
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890e4079b484e6090800000000000000
+      internalID: -8039408795316330344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_25
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 612
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244525adbfc4255c0800000000000000
+      internalID: -4228232455564143550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_26
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 542
+        width: 258
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ce1f30212060120800000000000000
+      internalID: 2379591729510738951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_27
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 580
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59858329329830f0800000000000000
+      internalID: -1136998131804305057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_28
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 521
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd948a9f360cb440800000000000000
+      internalID: 4952840560445791710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_29
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 530
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3611e5c0104567c50800000000000000
+      internalID: 6662605062220419427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_30
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 514
+        width: 72
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69f47c9cf20e2940800000000000000
+      internalID: 5273155497677355374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_31
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 449
+        width: 231
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d297449ae2abd4ed0800000000000000
+      internalID: -2428079914511730387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_32
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 537
+        width: 65
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614f30b8f2f092000800000000000000
+      internalID: 11557170915308566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_33
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 518
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342b3806383f3dd30800000000000000
+      internalID: 4455172201985061443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_34
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 496
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b50081aea4f29f80800000000000000
+      internalID: -8101143748815092303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_35
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 511
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63d696ad4ce4fe30800000000000000
+      internalID: 4536510542920471402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_36
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 461
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e050c6f9839b0c0800000000000000
+      internalID: -4559550890372690424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_37
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 468
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb1b69f577031e70800000000000000
+      internalID: 9084613076613536746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_38
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 487
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03da00df3d3cf8f0800000000000000
+      internalID: -505461713889733874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_39
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 473
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ee94762bd4c2450800000000000000
+      internalID: 6065308226793631288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_40
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 457
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a711f99c7073d9770800000000000000
+      internalID: 8619105768443941242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_41
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 400
+        width: 165
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc809cf0ae9799140800000000000000
+      internalID: 4726943330096187595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NailPage_42
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 402
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf274c5358f4a4c0800000000000000
+      internalID: -4277020709180985419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NailPage_0: -3423926212623143971
+      NailPage_1: 1864959473801941083
+      NailPage_10: -4738287596881682003
+      NailPage_11: 7635117603937806893
+      NailPage_12: -6722630968970882043
+      NailPage_13: 9121923525620570178
+      NailPage_14: 2198415872813548355
+      NailPage_15: 1299599633593834705
+      NailPage_16: 6068488081538707998
+      NailPage_17: 4478952785339517212
+      NailPage_18: 8358032611245147588
+      NailPage_19: -3729362593624093990
+      NailPage_2: -7566667537517188808
+      NailPage_20: 3514811315712830156
+      NailPage_21: -3665352173679795946
+      NailPage_22: -2139756719409334055
+      NailPage_23: 5855862066025660086
+      NailPage_24: -8039408795316330344
+      NailPage_25: -4228232455564143550
+      NailPage_26: 2379591729510738951
+      NailPage_27: -1136998131804305057
+      NailPage_28: 4952840560445791710
+      NailPage_29: 6662605062220419427
+      NailPage_3: 7498158539075023758
+      NailPage_30: 5273155497677355374
+      NailPage_31: -2428079914511730387
+      NailPage_32: 11557170915308566
+      NailPage_33: 4455172201985061443
+      NailPage_34: -8101143748815092303
+      NailPage_35: 4536510542920471402
+      NailPage_36: -4559550890372690424
+      NailPage_37: 9084613076613536746
+      NailPage_38: -505461713889733874
+      NailPage_39: 6065308226793631288
+      NailPage_4: 4805722139456460155
+      NailPage_40: 8619105768443941242
+      NailPage_41: 4726943330096187595
+      NailPage_42: -4277020709180985419
+      NailPage_5: -6350348088113150756
+      NailPage_6: 414011565737907148
+      NailPage_7: 7007089923938069676
+      NailPage_8: -2913393676262978693
+      NailPage_9: -1226644437868074082
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -26,6 +26,9 @@ public class GameManager : MonoBehaviour
     public string recipeText;
     public int wrongDeliveries = 0;
 
+    [Header("Personajes transformados")]
+    public List<CustomerType> transformedCustomers = new List<CustomerType>();
+
     [Header("TEMPORIZADOR")]
     public float maxTime = 120f;
     public float remainingTime = 120f;
@@ -45,6 +48,18 @@ public class GameManager : MonoBehaviour
     [Header("CLIENTES NORMALES")]
     public int normalCount = 0;
     public int nextNormalsTarget = 0;
+
+    [Header("DISTRIBUCIÓN DE CLIENTES")]
+    public List<CustomerType> normalCustomerBag = new List<CustomerType>();
+    public List<CustomerType> specialCustomerBag = new List<CustomerType>();
+
+    public CustomerType lastNormalCustomer;
+    public CustomerType lastSpecialCustomer;
+
+    // BOLSA ALEATORIA:
+    // se mezclan todos los clientes disponibles y se van sacando uno a uno.
+    // Cuando se han utilizado todos, se vuelve a mezclar la lista.
+
 
     [Header("DESBLOQUEO CLIENTES MOVIL")]
     public List<string> unlockedCustomers = new List<string>(); // Lista que guarda los clientes que se van desbloqueando
@@ -205,6 +220,15 @@ public class GameManager : MonoBehaviour
         recipeText = "";
         orderText = "";
         hasCustomer = false;
+
+        transformedCustomers.Clear();
+
+        // BOLSA ALEATORIA
+        normalCustomerBag.Clear();
+        specialCustomerBag.Clear();
+
+        lastNormalCustomer = null;
+        lastSpecialCustomer = null;
 
         // Temporizador
         remainingTime = maxTime;
@@ -419,6 +443,13 @@ public class GameManager : MonoBehaviour
         hasCustomer = false;
         wrongDeliveries = 0;
 
+        // BOLSA ALEATORIA
+        normalCustomerBag.Clear();
+        specialCustomerBag.Clear();
+
+        lastNormalCustomer = null;
+        lastSpecialCustomer = null;
+
         // Propina
         totalMoney = moneyAtDayStart;
         currentTip = 0;
@@ -444,6 +475,17 @@ public class GameManager : MonoBehaviour
         plantBookPage = 0;
 
         ApplyUnlocksUpToCurrentDay();
+    }
+
+    public bool IsCustomerTransformed(CustomerType customer)
+    {
+        return transformedCustomers.Contains(customer);
+    }
+
+    public void TransformCustomer(CustomerType customer)
+    {
+        if (customer != null && !transformedCustomers.Contains(customer))
+            transformedCustomers.Add(customer);
     }
 }
 

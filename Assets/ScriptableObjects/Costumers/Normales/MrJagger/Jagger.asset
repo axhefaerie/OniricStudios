@@ -31,12 +31,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7f7b2ad0f54ab3e48945551e9d62b52b, type: 2}
   assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
   enterLines:
-  - aa
+  - Esto son...50 formas de pedir tu comida!
   correctLines:
-  - aa
+  - Muy bien.
   wrongLines:
-  - aa
+  - Si le hubieses puesto salpeper...
   timeoutLines:
-  - aa
+  - AAAAAAAAAAAAAAAAAAA
   wrongDeliveryLines:
   - a

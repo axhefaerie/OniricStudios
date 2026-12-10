@@ -40,6 +40,17 @@ public class DragIngredient : Draggable
 
         foreach (var h in hits)
         {
+            var client = h.GetComponentInParent<ClientComponent>();
+
+            if (client != null && client.TryReactToIngredient(ingredientData))
+            {
+                if (sfx != null)
+                    sfx.PlaySfxSound();
+
+                placed = true;
+                break;
+            }
+
             if (ingredientData.type == IngredientComponent.IngredientType.Flower)
             {
                 var vase = h.GetComponentInParent<VaseComponent>();

@@ -13,11 +13,9 @@ MonoBehaviour:
   m_Name: Pizza
   m_EditorClassIdentifier: 
   name: pizza
-  recipeSprite: {fileID: 3710951866432002906, guid: 36746f6e015cec043b6d974ed6300239, type: 3}
-  recipeName: {fileID: 21300000, guid: e0ff818c1f782fc4181c367a76369704, type: 3}
-  bookSprite: {fileID: 21300000, guid: 5232940af647c7b43ac17d3723748010, type: 3}
+  recipeSprite: {fileID: 21300000, guid: 22d9eed987f75324dae7ea0b0472dce5, type: 3}
+  recipeData: {fileID: 21300000, guid: 6994c80a2f44ba648a63c9f60d0b6f9d, type: 3}
   recipeCharacteristics: aa
-  ingredientsSprite: {fileID: 21300000, guid: 0715b3ef0d892bd45b5d319a00ac1fe7, type: 3}
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: 190d5163515e0f9428fd75b359844384, type: 2}

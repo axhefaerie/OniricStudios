@@ -2531,6 +2531,8 @@ MonoBehaviour:
   susSprite: {fileID: 2506980966881370458, guid: 63849ce86a3474a469400728fd06f22e, type: 3}
   burntSprite: {fileID: -4874306897608974326, guid: b0938466a5bc9534b8254acc020bc1bf, type: 3}
   ingredients: []
+  baseSortingOrder: 7
+  ingredientOffset: 2
 --- !u!212 &476761010
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -7023,7 +7025,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -3
   m_Sprite: {fileID: 21300000, guid: 6e01277c8f1cc8f4f909ef231ae82456, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -10148,7 +10150,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: -1
   m_Sprite: {fileID: 21300000, guid: 11b5016541046924c92ebf6036aae54e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

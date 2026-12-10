@@ -143,14 +143,10 @@ public class RecipeRandomizer : MonoBehaviour
         if (recipe == null)
             return false;
 
-        bool isChristmasRecipe = christmasRecipes != null &&
-                                 christmasRecipes.Contains(recipe);
+        bool isChristmasRecipe = christmasRecipes != null && christmasRecipes.Contains(recipe);
 
         if (isChristmas)
             return isChristmasRecipe;
-
-        if (customerType != null && customerType.isSpecial && isChristmasRecipe)
-            return false;
 
         return true;
     }
@@ -259,5 +255,21 @@ public class RecipeRandomizer : MonoBehaviour
 
         if (!orderCompleted && recipeText != null)
             recipeText.text = orderText;
+    }
+
+    public void ShowAngryRecipe()
+    {
+        StopAllCoroutines();
+
+        if (recipeText != null && customerType != null &&
+            customerType.angryRecipeLines != null &&
+            customerType.angryRecipeLines.Count > 0)
+        {
+            recipeText.text = customerType.GetRandomLine(customerType.angryRecipeLines);
+        }
+        else if (recipeText != null)
+        {
+            recipeText.text = "¡Qué asco!";
+        }
     }
 }

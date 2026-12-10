@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dbc71b29c7d3c3b4591582952d2320bc, type: 3}
   m_Name: Julletta_Amendras
   m_EditorClassIdentifier: 
-  preferenceText: Unas almendras dulces !
+  preferenceText: Las almendras son saladas no?
   preferenceRecipe: {fileID: 11400000, guid: 274cc6f4cbd41004594c3ba6cef75f85, type: 2}

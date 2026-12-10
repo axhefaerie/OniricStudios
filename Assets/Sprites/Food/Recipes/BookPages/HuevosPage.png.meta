@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 7c432c7426318c24db445eb34b09ddea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8951797678058452185
+    second: HuevosPage_0
+  - first:
+      213: 6433055563970613588
+    second: HuevosPage_1
+  - first:
+      213: -8693938928385837940
+    second: HuevosPage_2
+  - first:
+      213: 2592330167166481182
+    second: HuevosPage_3
+  - first:
+      213: 1466258002969483170
+    second: HuevosPage_4
+  - first:
+      213: 9031386701156363606
+    second: HuevosPage_5
+  - first:
+      213: 3059033420940907418
+    second: HuevosPage_6
+  - first:
+      213: 1071527575859547356
+    second: HuevosPage_7
+  - first:
+      213: 4599921988645041736
+    second: HuevosPage_8
+  - first:
+      213: 8412733669131802566
+    second: HuevosPage_9
+  - first:
+      213: 3274046336867749771
+    second: HuevosPage_10
+  - first:
+      213: 2343952313141773950
+    second: HuevosPage_11
+  - first:
+      213: 6316285601723757752
+    second: HuevosPage_12
+  - first:
+      213: -340453208997986474
+    second: HuevosPage_13
+  - first:
+      213: -3682324370284781661
+    second: HuevosPage_14
+  - first:
+      213: 3380622626289884488
+    second: HuevosPage_15
+  - first:
+      213: -8624168107981038080
+    second: HuevosPage_16
+  - first:
+      213: 1888235602472836050
+    second: HuevosPage_17
+  - first:
+      213: 8784493355262890496
+    second: HuevosPage_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HuevosPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc822c073d4c380800000000000000
+      internalID: -8951797678058452185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_1
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 863
+        width: 71
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45191de93fdc64950800000000000000
+      internalID: 6433055563970613588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_2
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 896
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843f9a6b9ce85780800000000000000
+      internalID: -8693938928385837940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_3
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 916
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13bc726d8ec9f320800000000000000
+      internalID: 2592330167166481182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_4
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 807
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7d11892e1395410800000000000000
+      internalID: 1466258002969483170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_5
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 825
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dac97ba5ee55d70800000000000000
+      internalID: 9031386701156363606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_6
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 836
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a931b3b50bed37a20800000000000000
+      internalID: 3059033420940907418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_7
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 852
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcc42e27a4dede00800000000000000
+      internalID: 1071527575859547356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_8
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 823
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84632bf5da436df30800000000000000
+      internalID: 4599921988645041736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_9
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 772
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7d19213b800c470800000000000000
+      internalID: 8412733669131802566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_10
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 788
+        width: 106
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fcb27fbcfbf6d20800000000000000
+      internalID: 3274046336867749771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_11
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 695
+        width: 305
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e764543c534678020800000000000000
+      internalID: 2343952313141773950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_12
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 666
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4b8a62a44f7a750800000000000000
+      internalID: 6316285601723757752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_13
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 672
+        width: 84
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f78073c97764bf0800000000000000
+      internalID: -340453208997986474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_14
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 632
+        width: 310
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af5969be71c5ecc0800000000000000
+      internalID: -3682324370284781661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_15
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 611
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d18a70e526aee20800000000000000
+      internalID: 3380622626289884488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_16
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 620
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e99807cccc05880800000000000000
+      internalID: -8624168107981038080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_17
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 625
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db93a1b64c543a10800000000000000
+      internalID: 1888235602472836050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuevosPage_18
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 607
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00259341a2ac8e970800000000000000
+      internalID: 8784493355262890496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HuevosPage_0: -8951797678058452185
+      HuevosPage_1: 6433055563970613588
+      HuevosPage_10: 3274046336867749771
+      HuevosPage_11: 2343952313141773950
+      HuevosPage_12: 6316285601723757752
+      HuevosPage_13: -340453208997986474
+      HuevosPage_14: -3682324370284781661
+      HuevosPage_15: 3380622626289884488
+      HuevosPage_16: -8624168107981038080
+      HuevosPage_17: 1888235602472836050
+      HuevosPage_18: 8784493355262890496
+      HuevosPage_2: -8693938928385837940
+      HuevosPage_3: 2592330167166481182
+      HuevosPage_4: 1466258002969483170
+      HuevosPage_5: 9031386701156363606
+      HuevosPage_6: 3059033420940907418
+      HuevosPage_7: 1071527575859547356
+      HuevosPage_8: 4599921988645041736
+      HuevosPage_9: 8412733669131802566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

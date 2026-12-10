@@ -30,6 +30,8 @@ MonoBehaviour:
   preferences:
   - {fileID: 11400000, guid: 12694f4af66830349bd2c8b1c287bb88, type: 2}
   - {fileID: 11400000, guid: 72e99b5215c3b0d42a33f7d8dd83025f, type: 2}
+  - {fileID: 11400000, guid: 21f540f344c0d3a45b97d6bf830f77d3, type: 2}
+  - {fileID: 11400000, guid: 8bd30f3c916164943917f04f6d03fa82, type: 2}
   assignedFlower: {fileID: 11400000, guid: db77ceb90467f614790a20ff0e4b3706, type: 2}
   enterLines:
   - Hola chat!

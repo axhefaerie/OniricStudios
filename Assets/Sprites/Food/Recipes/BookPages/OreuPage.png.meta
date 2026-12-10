@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: bf3825c8a5934cc468b4a28a012553a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7739683174118723558
+    second: OreuPage_0
+  - first:
+      213: -3762252517237558747
+    second: OreuPage_1
+  - first:
+      213: -5350613776591521297
+    second: OreuPage_2
+  - first:
+      213: -4651645581989400477
+    second: OreuPage_3
+  - first:
+      213: 693032174718799534
+    second: OreuPage_4
+  - first:
+      213: -431654327095127334
+    second: OreuPage_5
+  - first:
+      213: 8139196355193861723
+    second: OreuPage_6
+  - first:
+      213: 3102980996975716656
+    second: OreuPage_7
+  - first:
+      213: 881001033528846497
+    second: OreuPage_8
+  - first:
+      213: -7454532379515851329
+    second: OreuPage_9
+  - first:
+      213: -4990526026325141244
+    second: OreuPage_10
+  - first:
+      213: 1618392251634475633
+    second: OreuPage_11
+  - first:
+      213: -5605710223490060357
+    second: OreuPage_12
+  - first:
+      213: 2658853867351805072
+    second: OreuPage_13
+  - first:
+      213: 2688162321734401066
+    second: OreuPage_14
+  - first:
+      213: 7187772109249222530
+    second: OreuPage_15
+  - first:
+      213: -261837440437123690
+    second: OreuPage_16
+  - first:
+      213: 1294686130213774479
+    second: OreuPage_17
+  - first:
+      213: -6936838965152013418
+    second: OreuPage_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OreuPage_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10f594e82f179490800000000000000
+      internalID: -7739683174118723558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_1
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 808
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5227cb2d44bc9cbc0800000000000000
+      internalID: -3762252517237558747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_2
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 820
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe973f37e1dceb5b0800000000000000
+      internalID: -5350613776591521297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_3
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 850
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360b1881df8027fb0800000000000000
+      internalID: -4651645581989400477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_4
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 871
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaec70057152e9900800000000000000
+      internalID: 693032174718799534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_5
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 723
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad21cbf2da4720af0800000000000000
+      internalID: -431654327095127334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_6
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 751
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56fb7436fb34f070800000000000000
+      internalID: 8139196355193861723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_7
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 738
+        width: 226
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0396685c6c0001b20800000000000000
+      internalID: 3102980996975716656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_8
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 675
+        width: 241
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a82d32b5c1f93c00800000000000000
+      internalID: 881001033528846497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_9
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 734
+        width: 80
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd6f40fb4e2c8890800000000000000
+      internalID: -7454532379515851329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_10
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 710
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4095c8e15071ebab0800000000000000
+      internalID: -4990526026325141244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_11
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 718
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172eae1ad2fa57610800000000000000
+      internalID: 1618392251634475633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_12
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 686
+        width: 77
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf691780448432b0800000000000000
+      internalID: -5605710223490060357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_13
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 650
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c8d21518526e420800000000000000
+      internalID: 2658853867351805072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_14
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 654
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c719d93654e4520800000000000000
+      internalID: 2688162321734401066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_15
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 663
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2879242a6a810c360800000000000000
+      internalID: 7187772109249222530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_16
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 620
+        width: 225
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69509d53c34cd5cf0800000000000000
+      internalID: -261837440437123690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_17
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 595
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8464070d26a7f110800000000000000
+      internalID: 1294686130213774479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreuPage_18
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 593
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693a602d6b56bbf90800000000000000
+      internalID: -6936838965152013418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OreuPage_0: -7739683174118723558
+      OreuPage_1: -3762252517237558747
+      OreuPage_10: -4990526026325141244
+      OreuPage_11: 1618392251634475633
+      OreuPage_12: -5605710223490060357
+      OreuPage_13: 2658853867351805072
+      OreuPage_14: 2688162321734401066
+      OreuPage_15: 7187772109249222530
+      OreuPage_16: -261837440437123690
+      OreuPage_17: 1294686130213774479
+      OreuPage_18: -6936838965152013418
+      OreuPage_2: -5350613776591521297
+      OreuPage_3: -4651645581989400477
+      OreuPage_4: 693032174718799534
+      OreuPage_5: -431654327095127334
+      OreuPage_6: 8139196355193861723
+      OreuPage_7: 3102980996975716656
+      OreuPage_8: 881001033528846497
+      OreuPage_9: -7454532379515851329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

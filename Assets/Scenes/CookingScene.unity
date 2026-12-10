@@ -269,6 +269,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LibroRecetas
       objectReference: {fileID: 0}
+    - target: {fileID: 455203115457580351, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4592131406417531643, guid: f70185b12bbac6d408264dfc1e17b505, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -548,6 +552,8 @@ MonoBehaviour:
   susSprite: {fileID: 4661708030252558712, guid: f744b674cd0ef5f48a4ee6867b77767d, type: 3}
   burntSprite: {fileID: -4874306897608974326, guid: b0938466a5bc9534b8254acc020bc1bf, type: 3}
   ingredients: []
+  baseSortingOrder: 7
+  ingredientOffset: 2
 --- !u!212 &101832446
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3129,7 +3135,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1492711567
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3349,7 +3355,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1553060580
 RectTransform:
   m_ObjectHideFlags: 0
