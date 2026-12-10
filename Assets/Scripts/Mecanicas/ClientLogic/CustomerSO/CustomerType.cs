@@ -6,27 +6,34 @@ public class CustomerType : ScriptableObject
 {
     public string customerName;
 
-    // Sprites
+    [Header("Sprites")]
     public Sprite sprite;       // aspecto normal
     public Sprite blinkSprite; // sprite de cliente con ojos cerados
     public Sprite eatSprite; // sprite de cliente comiendo
-
-    public Sprite iconMobileSprite;     // icono del movil
     public Sprite happySprite;           // si se entrega bien
     public Sprite angrySprite;   // si se entrega mal
 
-    public bool isSpecial;  // true si es especial
+    [Header("Ficha de contacto")]
+    public Sprite iconMobileSprite;     // icono del movil
+    public string age;
+    public string height;             // altura del personaje
+    [TextArea(2, 5)]
+    public string description;     // descripción del personaje
+    public RecipeComponent favoriteRecipe;
+    public bool isSpecial;  // true si es especia
 
-    //variables de la propina segun el cliente
+    [Header("Propinas")]
     [Range(0f, 1f)]
     public float probabilityNoTip = 0f;
     public bool stealsAllMoney = false;//silard roba la propina
     public Vector3 spawnPosition;
 
     // PEDIDOS: junta lo que pide el cliente con la receta (así se puede seleccionar lo que dicen los especiales al pedir)
+    [Header("Pedidos")]
     public List<Preference> preferences;
     public IngredientComponent assignedFlower;      // La flor que pide
 
+    [Header("Diálogo")]
     // Diálogos que puede decir cada personaje al hacer varias acciones
     public List<string> enterLines;      // al aparecer
     public List<string> correctLines;    // plato correcto

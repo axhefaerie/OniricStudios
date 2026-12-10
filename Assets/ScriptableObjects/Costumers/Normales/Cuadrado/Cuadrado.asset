@@ -16,9 +16,13 @@ MonoBehaviour:
   sprite: {fileID: 3981487691237994998, guid: 8698dc0982422314d8ba1fbd135fe42d, type: 3}
   blinkSprite: {fileID: 3404277077379803046, guid: bc389a132ef7cea4aaeffa08995a302d, type: 3}
   eatSprite: {fileID: 7670283166307282416, guid: d6627f10d63e24449908d8387c0a300d, type: 3}
-  iconMobileSprite: {fileID: 8428592140298917714, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: -3750504197325589489, guid: 8662afca9976c68458e3b64093995d4f, type: 3}
   angrySprite: {fileID: 3669462889890736412, guid: 104931e93f0125c4a8d4c9617fb67f26, type: 3}
+  iconMobileSprite: {fileID: 8428592140298917714, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  age: 40
+  height: 1.22m
+  description: "Bicho un poco tonto... \xBFTiene dos bocas..?"
+  favoriteRecipe: {fileID: 11400000, guid: 615f868e184004642bfa8a685eef4768, type: 2}
   isSpecial: 0
   probabilityNoTip: 0
   stealsAllMoney: 0

@@ -16,9 +16,14 @@ MonoBehaviour:
   sprite: {fileID: 2829232388215122354, guid: 235f4601996b9904298b96f797e14469, type: 3}
   blinkSprite: {fileID: -3523221381984978613, guid: 7e175f781c9ba8f44b4c6dc31e9222e9, type: 3}
   eatSprite: {fileID: -655945282899740723, guid: 28ad9fbd60ca4ee4fb5dba82b4232bc6, type: 3}
-  iconMobileSprite: {fileID: 5461366136099871996, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: 9122471509337728743, guid: 0958d1061d4208d48af8fe95eadc395c, type: 3}
   angrySprite: {fileID: -1361853765794713269, guid: 58868a1fc6aa83b4e9851aec1a90e3ee, type: 3}
+  iconMobileSprite: {fileID: 5461366136099871996, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  age: ??
+  height: 1.41m
+  description: Puede cambiar de forma y disfrazarse, pero no sabe como es su aspecto
+    original. Odia el chocolate.
+  favoriteRecipe: {fileID: 11400000, guid: 5578184d913b5674481019798e99a5f9, type: 2}
   isSpecial: 1
   probabilityNoTip: 0
   stealsAllMoney: 0

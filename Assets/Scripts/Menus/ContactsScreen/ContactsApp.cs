@@ -5,23 +5,33 @@ using TMPro;
 
 public class ContactsApp : MonoBehaviour
 {
-    public CustomerDatabase database;
+    public CustomerDatabase database;       // Base de datos de los clientes
 
-    public GameObject listScreen;
-    public RectTransform content;
-    public GameObject rowPrefab;
+    // Pantalla de la lista con los personajes
+    public GameObject listScreen;       // referencia a la pantalla
+    public RectTransform content;       // Lo que ocupa el contenido
+    public GameObject rowPrefab;        // El prefab de cada casilla (1 casilla por personaje)
 
-    public GameObject detailScreen;
-    public Image detailPhoto;
-    public TextMeshProUGUI detailName;
-    public GameObject detailCrown;
+    // Pantalla de detalles (de cad personaje) 
+    public GameObject detailScreen;     // referencia a la pantalla
+    // Son referencias de donde iría cada cosa en la pantalla
+    public Image detailPhoto;           // Sprite del personaje
+    public TextMeshProUGUI detailName;      // Nombre del personaje
+    public GameObject detailCrown;          // Icono de si es especial (sale unos brillitos/corona si es especual)
+    public TextMeshProUGUI detailAge;      // Edad personaje
+    public TextMeshProUGUI detailHeight;        // Altura del personaje
+    public TextMeshProUGUI detailDescription;       // Descripción breve del personaje
+    public Image detailRecipeImage;                 // Imagen de su receta fav
+   // public TextMeshProUGUI detailRecipeName;        // Nombre de receta fav
+    public Image detailFlowerImage;                 // Imagen de su flor fav
+  //  public TextMeshProUGUI detailFlowerName;        // nombre de su flor fab
 
     private void OnEnable()
     {
         ShowList();
     }
 
-    // Pantalla con la lista
+    // PANTALLA LISTA
     public void ShowList()
     {
         listScreen.SetActive(true);
@@ -59,15 +69,42 @@ public class ContactsApp : MonoBehaviour
         }
     }
 
-    // ---------- Pantalla 2 ----------
+    // PANTALLA DE DETALLES
     public void OpenDetail(CustomerType c)
     {
+        // Se desactiva la pantalla de lista y se activa la de detalles
         listScreen.SetActive(false);
         detailScreen.SetActive(true);
 
+        // Datos del personaje (sprite, nombre y si es especial)
         detailPhoto.sprite = c.sprite;
         detailName.text = c.customerName;
         detailCrown.SetActive(c.isSpecial);
+
+        // Datos de texto
+        detailAge.text = string.IsNullOrEmpty(c.age) ? "—" : c.age;
+        detailHeight.text = string.IsNullOrEmpty(c.height) ? "—" : c.height;
+        detailDescription.text = string.IsNullOrEmpty(c.description) ? "" : c.description;
+
+        // Receta favorita
+        bool hasRecipe = c.favoriteRecipe != null;
+        detailRecipeImage.gameObject.SetActive(hasRecipe);
+      //  detailRecipeName.gameObject.SetActive(hasRecipe);
+        if (hasRecipe)
+        {
+            detailRecipeImage.sprite = c.favoriteRecipe.recipeSprite;
+            //detailRecipeName.text = c.favoriteRecipe.name;
+        }
+
+        // Flor favorita
+        bool hasFlower = c.assignedFlower != null;
+        detailFlowerImage.gameObject.SetActive(hasFlower);
+     //   detailFlowerName.gameObject.SetActive(hasFlower);
+        if (hasFlower)
+        {
+            detailFlowerImage.sprite = c.assignedFlower.sprite;
+          //  detailFlowerName.text = c.assignedFlower.name; // o el campo de nombre que tengas
+        }
     }
 
     // Botón atrás de la ficha

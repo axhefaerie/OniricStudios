@@ -28,6 +28,7 @@ public class VaseComponent : MonoBehaviour
             flower = GameManager.Instance.vaseFlower;
             Rebuild();
         }
+        if (tray != null) tray.RefreshSortingOrder();
     }
 
     // Añade la flor al jarrón si no hay previamente una puesta, devuelve si se ha podido añadir o no
@@ -58,7 +59,7 @@ public class VaseComponent : MonoBehaviour
         go.transform.SetParent(flowerParent, false);
         var sr = go.AddComponent<SpriteRenderer>();
         sr.sprite = flower.sprite;
-        sr.sortingOrder = 3;
+      //  sr.sortingOrder = 3;
 
         float parentScale = flowerParent.lossyScale.x;
         float worldScale = flowerScale / Mathf.Max(parentScale, 0.0001f);

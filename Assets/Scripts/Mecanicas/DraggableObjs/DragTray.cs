@@ -17,7 +17,11 @@ public class DragTray : Draggable
             ClientComponent client = hit.GetComponentInParent<ClientComponent>();
             if (client != null)
             {
-                if (tray != null && !tray.Delivery(client)) ReturnToOrigin();
+                if (tray != null && !tray.Delivery(client)) 
+                {
+                    ReturnToOrigin();
+                    tray.RestoreSortingOrder();
+                }
                 return;
             }
 
@@ -27,6 +31,7 @@ public class DragTray : Draggable
                 trash.PlaySfxSound();
                 if (tray != null) tray.ThrowAway();   // tira plato Y flor
                 ReturnToOrigin();
+                if (tray != null) tray.RestoreSortingOrder();
                 return;
             }
 
@@ -37,12 +42,14 @@ public class DragTray : Draggable
                 {
                     ReturnToOrigin();
                     oven.BakePlate(tray.plate);   // al horno va solo el plato
+                    tray.RestoreSortingOrder();
                 }
                 return;
             }
         }
 
         ReturnToOrigin();
+        if (tray != null) tray.RestoreSortingOrder();
     }
 
     protected override void OnMouseDown()

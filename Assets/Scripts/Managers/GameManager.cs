@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance;
 
     [Header("CONDICION VICTORIA")]
-    public int minimumMoneyToWin = 500;
+    public int minimumMoneyToWin = 100;
 
     [Header("PROGRESO")]
     public int highestUnlockedDay = 1;
@@ -116,6 +116,7 @@ public class GameManager : MonoBehaviour
     //para que el temporizador funcione aunque se cambie de escena
     private void Update()
     {
+        // Timer del cliente
         if (!timerRunning) return;
         if (remainingTime <= 0f) return;
 
@@ -134,11 +135,10 @@ public class GameManager : MonoBehaviour
         {
             remainingDayTime -= Time.deltaTime;
 
+            // Se para el tiempo del día para acabarlo pero no se para el tiempo del cliente (el cliente sigue)
             if (remainingDayTime <= 0f)
             {
                 remainingDayTime = 0f;
-                dayTimerRunning = false;
-                timerRunning = false;
                 customerTimedOut = false;
                 dayCompleted = true;
             }
@@ -327,8 +327,8 @@ public class GameManager : MonoBehaviour
     // Temporizador tiempo del dia
     public void StartDayTimer()
     {
-        if (dayCompleted || dayTimerRunning || isInfiniteMode && remainingDayTime <= 0f)
-            return;
+        if (dayCompleted || dayTimerRunning) return;
+        if (isInfiniteMode && remainingDayTime <= 0f) return;
 
         if (remainingDayTime <= 0f)
             remainingDayTime = dayDuration;

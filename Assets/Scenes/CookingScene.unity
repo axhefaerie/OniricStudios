@@ -1682,8 +1682,8 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 670363687}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.00008, y: 1.00008, z: 1.00008}
+  m_LocalPosition: {x: 0, y: 0, z: -773.67}
+  m_LocalScale: {x: 0.84096724, y: 0.84096724, z: 0.84096724}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1518615758}
@@ -1695,7 +1695,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 390, y: 420}
+  m_AnchoredPosition: {x: 369, y: 422.86}
   m_SizeDelta: {x: 547.73, y: 132.16}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &756627217
@@ -1853,14 +1853,14 @@ RectTransform:
   m_GameObject: {fileID: 798343642}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.9695313, y: 0.8375, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1478903171}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 5.6016, y: 5.3690014}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &798343644
@@ -2980,6 +2980,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   phone: {fileID: 0}
   panelLibroRecetas: {fileID: 26874014}
+  menuOpciones: {fileID: 0}
   panelLibroPlantas: {fileID: 0}
   panelCreditos: {fileID: 0}
   confirmExitPanel: {fileID: 241997392}

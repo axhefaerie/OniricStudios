@@ -22,6 +22,9 @@ public class PlateComponent : MonoBehaviour
     private RecipeComponent currentRecipe;          // Receta actual
     private ClientComponent client;                // Cliente al que se le va a entregar el plato
 
+    public int baseSortingOrder = 7;    // orden del plato en reposo
+    public int ingredientOffset = 2;        // ingredientes por encima del plaot
+
     private bool hasBeenBaked = false;//para saber si un plato ha sido cocinado ya
 
     private bool isBeingDelivered = false;
@@ -62,6 +65,7 @@ public class PlateComponent : MonoBehaviour
                 hasBeenBaked = false;
                 RebuildPlate();   // mostrar ingredientes apilados
             }
+            if (tray != null) tray.RefreshSortingOrder();
         }
     }
 
@@ -115,6 +119,9 @@ public class PlateComponent : MonoBehaviour
 
             ShowSprite(spriteToShow); // Se llama al método para que los renderice
         }
+        // Se pone los ingredientes por encima (para la pantalla del horno
+        ApplySortingOrder();
+        if (tray != null) tray.RefreshSortingOrder();   // Si hay bandeja, ella manda en el horno /(como no hay bandeja en el horno pues hay que separar)
     }
 
     // Este método se llama al hornear el plato para cambiar el sprite y que salga la recepta que se haya seguido
@@ -166,7 +173,7 @@ public class PlateComponent : MonoBehaviour
 
         // El último añadido se dibuja por delante de todos
         int index = ingredientParent.childCount - 1; // Para que aparezca siempre por encima del sprite del plato
-        sr.sortingOrder = 10 + index;
+        sr.sortingOrder = baseSortingOrder + ingredientOffset + index;
 
         // Segundo, lo ajustar visualmente
         go.transform.localPosition = new Vector3(0, 0.2f, -ingredients.Count * 0.1f);       // Lo ajusta un poco hacia arriba del plato
@@ -175,10 +182,26 @@ public class PlateComponent : MonoBehaviour
         float worldScale = scale / Mathf.Max(parentScale, 0.0001f);
         go.transform.localScale = new Vector3(worldScale, worldScale, worldScale);
     }
+
     public RecipeComponent ResolveRecipe()
     {
         currentRecipe = recipeBook.FindRecipe(ingredients);
         return currentRecipe;
+    }
+
+    // Pone losi ngredientes por encima del plato
+    private void ApplySortingOrder()
+    {
+        var plateSr = GetComponent<SpriteRenderer>();
+        if (plateSr != null) plateSr.sortingOrder = baseSortingOrder;
+
+        if (ingredientParent == null) return;
+
+        for (int i = 0; i < ingredientParent.childCount; i++)
+        {
+            var sr = ingredientParent.GetChild(i).GetComponent<SpriteRenderer>();
+            if (sr != null) sr.sortingOrder = baseSortingOrder + ingredientOffset + i;
+        }
     }
 
     // Método que descarta el plato al tirarlo a la basura 

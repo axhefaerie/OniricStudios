@@ -16,9 +16,14 @@ MonoBehaviour:
   sprite: {fileID: 8016668535398612185, guid: 957fd503068d1df4b984f7c7c48c6875, type: 3}
   blinkSprite: {fileID: 1741536087760667835, guid: a492892511c4c2043a13834fb8d25fcd, type: 3}
   eatSprite: {fileID: 7241322858954357575, guid: 3727fc36921e82d48a195cfe76913a44, type: 3}
-  iconMobileSprite: {fileID: -4774336441641080861, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: -8779011556143096675, guid: d803c8b5aded71743bf5c8f275d1eb1f, type: 3}
   angrySprite: {fileID: -1751700062253303309, guid: 39e7b1f4c655dfe4aab0e21cdfaa20bf, type: 3}
+  iconMobileSprite: {fileID: -4774336441641080861, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  age: 15
+  height: 0.47m
+  description: "Ha servido su prop\xF3sito como peluche, ahora quiere descansar un
+    poco."
+  favoriteRecipe: {fileID: 11400000, guid: 7a09a8b840d0bc34d92b27cf7b1e68b2, type: 2}
   isSpecial: 0
   probabilityNoTip: 0
   stealsAllMoney: 1

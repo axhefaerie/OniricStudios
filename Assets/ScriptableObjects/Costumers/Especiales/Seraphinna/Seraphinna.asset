@@ -16,9 +16,13 @@ MonoBehaviour:
   sprite: {fileID: 6591762228666972264, guid: c20d5baeac1f03a4d86418b6df7eab85, type: 3}
   blinkSprite: {fileID: 2944672861883478934, guid: 54586e9afbf35d94c8dfa077f66aea34, type: 3}
   eatSprite: {fileID: -6725791132549251962, guid: 1de35b4ae1fb7e14d803006100aa07d5, type: 3}
-  iconMobileSprite: {fileID: -3374003944409363299, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: -2235987376037591903, guid: 8eab15a2774985e4c9f0ace5a3f30eaf, type: 3}
   angrySprite: {fileID: -2079989504371495998, guid: 939e3d92f1373eb4ca264160a5953962, type: 3}
+  iconMobileSprite: {fileID: -3374003944409363299, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  age: 309
+  height: 1.60m
+  description: Le gusta observar, analizar a la gente y las flores.
+  favoriteRecipe: {fileID: 11400000, guid: e69065d21f0775d47958d9614e79b64a, type: 2}
   isSpecial: 1
   probabilityNoTip: 0
   stealsAllMoney: 0

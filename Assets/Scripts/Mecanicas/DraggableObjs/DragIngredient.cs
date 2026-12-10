@@ -36,19 +36,20 @@ public class DragIngredient : Draggable
         Vector3 p = GetMouseWorldPosAtZ(-0.1f);
         Collider2D[] hits = Physics2D.OverlapPointAll(p, Physics2D.AllLayers);
 
+        bool placed = false;
+
         foreach (var h in hits)
         {
             if (ingredientData.type == IngredientComponent.IngredientType.Flower)
             {
                 var vase = h.GetComponentInParent<VaseComponent>();
-
                 if (vase != null && vase.AddFlower(ingredientData))
                 {
                     if (sfx != null)
                         sfx.PlaySfxSound();
 
-                    ReturnToOrigin();
-                    return;
+                    placed = true;
+                    break;
                 }
             }
             else
@@ -60,12 +61,26 @@ public class DragIngredient : Draggable
                     if (sfx != null)
                         sfx.PlaySfxSound();
 
-                    ReturnToOrigin();
-                    return; 
+                    placed = true;
+                    break;
                 }
             }
         }
 
         ReturnToOrigin();
+
+        // Restaura la bandeja en cualquier caso
+        var tray = FindTrayFromHits(hits);
+        if (tray != null) tray.RefreshSortingOrder();
+    }
+
+    private TrayComponent FindTrayFromHits(Collider2D[] hits)
+    {
+        foreach (var h in hits)
+        {
+            var tray = h.GetComponentInParent<TrayComponent>();
+            if (tray != null) return tray;
+        }
+        return null;
     }
 }

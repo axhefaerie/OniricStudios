@@ -918,7 +918,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1995367218}
         m_TargetAssemblyTypeName: GameButtons, Assembly-CSharp
-        m_MethodName: titleScreen_Btn
+        m_MethodName: GoToTitleScreenCredits
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -978,15 +978,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca59d7814c8a9094ea3fc4af9203d483, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  menuPausa: {fileID: 0}
-  menuContactos: {fileID: 0}
-  menuAjustes: {fileID: 0}
+  phone: {fileID: 0}
   panelLibroRecetas: {fileID: 0}
+  menuOpciones: {fileID: 0}
+  panelLibroPlantas: {fileID: 0}
   panelCreditos: {fileID: 0}
+  confirmExitPanel: {fileID: 0}
   cookingScene: CookingScene
   gameScene: Game
+  tutorialScene: Tutorial
+  daySelectionScene: DaySelection
   recipeBook: {fileID: 0}
-  isPaused: 0
 --- !u!1 &1996042416
 GameObject:
   m_ObjectHideFlags: 0

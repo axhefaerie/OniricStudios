@@ -262,6 +262,20 @@ public class CustomerSpawner : MonoBehaviour
             GameManager.Instance.customerTimedOut = false;
             OnCustomerTimeOut();
         }
+
+        // Si mientras se va un cliente y entra otro se termina el día, se pasa igalmente al siguiente (no se queda colgado por si acaso)
+        if (GameManager.Instance.dayCompleted && !changingCustomer && currentCustomer == null)
+        {
+            GameManager.Instance.timerRunning = false;
+            GameManager.Instance.dayTimerRunning = false;
+
+            if (GameManager.Instance.IsLastDay())
+                EndGame();
+            else
+                SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
+
+            return;
+        }
     }
 
 

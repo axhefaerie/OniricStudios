@@ -51,19 +51,26 @@ public class GameButtons : MonoBehaviour
          confirmExitPanel.AskExitToTitle();
     }
 
-   /* public void ResumeGame()
+
+    public void GoToTitleScreenCredits()
     {
-        menuPausa.SetActive(false);
-        Time.timeScale = 1;
-        isPaused = false;
+        SceneManager.LoadScene("TitleScreen");
     }
 
-    public void PauseGame()
-    {
-        menuPausa.SetActive(true);
-        Time.timeScale = 0; //Esto pausaria luego el juego (tipo, el tiempo) cuando tengamos algo xd osea pone la velocidad al 0
-        isPaused = true;
-    }*/
+
+    /* public void ResumeGame()
+     {
+         menuPausa.SetActive(false);
+         Time.timeScale = 1;
+         isPaused = false;
+     }
+
+     public void PauseGame()
+     {
+         menuPausa.SetActive(true);
+         Time.timeScale = 0; //Esto pausaria luego el juego (tipo, el tiempo) cuando tengamos algo xd osea pone la velocidad al 0
+         isPaused = true;
+     }*/
 
     public void AbrirCreditos()
     {

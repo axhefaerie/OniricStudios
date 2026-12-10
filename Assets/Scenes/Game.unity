@@ -1644,7 +1644,8 @@ MonoBehaviour:
   counterPoint: {fileID: 2126555185}
   counterScale: 0.65
   eatingDuration: 2
-  raisedSortingOrder: 9
+  baseSortingOrder: 5
+  raisedSortingOrder: 15
 --- !u!212 &364923474
 SpriteRenderer:
   m_ObjectHideFlags: 0

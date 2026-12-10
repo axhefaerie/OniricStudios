@@ -20,24 +20,21 @@ public class TrayComponent : MonoBehaviour
 
     // Variables para cambiar orden del sprite y qeu se vea por encima
     private SpriteRenderer[] trayRenderers;
-    private int[] originalOrders;
+    private Dictionary<SpriteRenderer, int> originalOrders = new Dictionary<SpriteRenderer, int>();
     private bool ordersRaised = false;
-    public int raisedSortingOrder = 9;
+    public int baseSortingOrder = 5;
+    public int raisedSortingOrder = 15;
 
     // Bool de si se ha entregado
     private bool isBeingDelivered = false;
     // Propiedad de lectura
     public bool IsBeingDelivered => isBeingDelivered;
+    public bool IsRaised => ordersRaised;
 
     private void Awake()
     {
         dragTray = GetComponent<DragTray>();
-
-        // Todos los SpriteRenderer de la bandeja y sus hijos (plato, jarrón, ingredientes)
-        trayRenderers = GetComponentsInChildren<SpriteRenderer>(true);
-        originalOrders = new int[trayRenderers.Length];
-        for (int i = 0; i < trayRenderers.Length; i++)
-            originalOrders[i] = trayRenderers[i].sortingOrder;
+        ApplySortingOrder(baseSortingOrder);
     }
 
     private void Start()
@@ -150,36 +147,68 @@ public class TrayComponent : MonoBehaviour
         if (col != null) col.enabled = true;
 
         isBeingDelivered = false;
+        ordersRaised = false;
+        ApplySortingOrder(baseSortingOrder);
+    }
+
+    // LÓGICA PARA CAMBIAR EL SORTING ORDER DEL TRAY AL ENTREGAR PARA QUE SE VEA TODO BIEN VISUALMENTE
+    // Los ingredientes de por si tienen mayor sorting order para que pasen por encima de la bandeja al colocarlos
+    // Cuando el jugador pilla la bandeja para entregar, esta pasa a mayor sorting order para que no se vean los ingredientes de la encimera por encima
+    // Guarda los órdenes reales al inicio
+    public void ApplySortingOrder(int trayOrder)
+    {
+        // Bandeja
+        var traySr = GetComponent<SpriteRenderer>();
+        if (traySr != null) traySr.sortingOrder = trayOrder;
+
+        // Plato
+        var plateSr = plate != null ? plate.GetComponent<SpriteRenderer>() : null;
+        if (plateSr != null) plateSr.sortingOrder = trayOrder + 1;
+
+        // Ingredientes del plato
+        if (plate != null && plate.ingredientParent != null)
+        {
+            for (int i = 0; i < plate.ingredientParent.childCount; i++)
+            {
+                var sr = plate.ingredientParent.GetChild(i).GetComponent<SpriteRenderer>();
+                if (sr != null) sr.sortingOrder = trayOrder + 2 + i;
+            }
+        }
+
+        // Jarrón
+        var vaseSr = vase != null ? vase.GetComponent<SpriteRenderer>() : null;
+        if (vaseSr != null) vaseSr.sortingOrder = trayOrder + 1;
+
+        // Flor
+        if (vase != null && vase.flowerParent != null)
+        {
+            for (int i = 0; i < vase.flowerParent.childCount; i++)
+            {
+                var sr = vase.flowerParent.GetChild(i).GetComponent<SpriteRenderer>();
+                if (sr != null) sr.sortingOrder = trayOrder + 2 + i;
+            }
+        }
     }
 
     // Pone la bandeja y su contenido mas alto en el sorting order para que se vea bien
     public void RaiseSortingOrder()
     {
-        if (ordersRaised) return;
         ordersRaised = true;
-
-        // Recalcular por si se han añadido hijos nuevos (ingredientes)
-        trayRenderers = GetComponentsInChildren<SpriteRenderer>(true);
-        originalOrders = new int[trayRenderers.Length];
-
-        for (int i = 0; i < trayRenderers.Length; i++)
-        {
-            originalOrders[i] = trayRenderers[i].sortingOrder;
-            trayRenderers[i].sortingOrder = raisedSortingOrder + i;
-        }
+        ApplySortingOrder(raisedSortingOrder);
     }
 
     // Devuelve su sorting order a su original
     public void RestoreSortingOrder()
     {
+        if (isBeingDelivered) return;
         if (!ordersRaised) return;
         ordersRaised = false;
+        ApplySortingOrder(baseSortingOrder);
+    }
 
-        for (int i = 0; i < trayRenderers.Length; i++)
-        {
-            if (trayRenderers[i] != null)
-                trayRenderers[i].sortingOrder = originalOrders[i];
-        }
+    public void RefreshSortingOrder()
+    {
+        ApplySortingOrder(ordersRaised ? raisedSortingOrder : baseSortingOrder);
     }
 
     // Llamado cuando el plato o el jarrón reciben el click

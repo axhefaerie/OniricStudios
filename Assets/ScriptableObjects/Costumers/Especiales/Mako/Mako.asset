@@ -16,9 +16,14 @@ MonoBehaviour:
   sprite: {fileID: 8077159152861155556, guid: c0d43faf8b82f724db72499bca142ec4, type: 3}
   blinkSprite: {fileID: -5217258148675086445, guid: d362a7428a3ca8d408eef5d3ef88bcba, type: 3}
   eatSprite: {fileID: 3851296972060719447, guid: 717a8d7921028ba4ca252f385aeb14cd, type: 3}
-  iconMobileSprite: {fileID: 9199548851412570072, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   happySprite: {fileID: -912811360812713372, guid: 66094f835f7926e479aea086b39c1c07, type: 3}
   angrySprite: {fileID: -912811360812713372, guid: 66094f835f7926e479aea086b39c1c07, type: 3}
+  iconMobileSprite: {fileID: 9199548851412570072, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
+  age: 67
+  height: 1.67m
+  description: Reptil alegre y bastante despistado. Muchas veces no se entera de
+    las cosas al estar en su mundo.
+  favoriteRecipe: {fileID: 11400000, guid: 80e45b47a6b622e4b9b72ecf8f0c0c35, type: 2}
   isSpecial: 1
   probabilityNoTip: 1
   stealsAllMoney: 0

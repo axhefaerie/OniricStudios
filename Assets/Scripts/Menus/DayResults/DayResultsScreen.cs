@@ -17,6 +17,7 @@ public class DayResultsScreen : MonoBehaviour
     public GameObject panelDesbloqueos;
 
     public string gameplaySceneName = "Game";
+    private bool hasUnlocks;
 
     private void Start()
     {
@@ -36,6 +37,10 @@ public class DayResultsScreen : MonoBehaviour
             FillIcons(ingredientsContainer, nextDayUnlocks.ingredientsToUnlock.ConvertAll(i => i.sprite));
             FillIcons(recipesContainer, nextDayUnlocks.recipesToUnlock.ConvertAll(i => i.recipeSprite));
         }
+
+        // Se comprueba si ese día hay unlocks
+        hasUnlocks = nextDayUnlocks != null && ((nextDayUnlocks.ingredientsToUnlock != null && nextDayUnlocks.ingredientsToUnlock.Count > 0) ||
+              (nextDayUnlocks.recipesToUnlock != null && nextDayUnlocks.recipesToUnlock.Count > 0));
     }
 
     private void FillIcons(Transform container, List<Sprite> sprites)
@@ -61,6 +66,11 @@ public class DayResultsScreen : MonoBehaviour
 
     public void Conituar()
     {
+        if (!hasUnlocks)    // Si no hay desbloqueos ese día, se salta al siguiente sin más 
+        { 
+            ContinueNextDay(); 
+            return; 
+        }
         panelDiario.SetActive(false);
         panelDesbloqueos.SetActive(true);
     }
