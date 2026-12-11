@@ -3647,6 +3647,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2858768615912371037, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2962816638195148338, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3671,6 +3675,22 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5638642289801309873, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852938746001584425, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852938746001584425, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -39.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852938746001584425, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -31.5
+      objectReference: {fileID: 0}
     - target: {fileID: 6352764056386427165, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -3679,9 +3699,21 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7260641201964742280, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7507560995344992457, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7511075201251896523, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8620677640647759455, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: appOpenTime
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 8635502530615741957, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_Name
@@ -3725,6 +3757,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8866025395399464384, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8983763761254026767, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

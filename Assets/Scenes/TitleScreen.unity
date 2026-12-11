@@ -2735,6 +2735,7 @@ MonoBehaviour:
   customerType: {fileID: 0}
   recipeText: 
   wrongDeliveries: 0
+  transformedCustomers: []
   maxTime: 120
   remainingTime: 120
   timerRunning: 0
@@ -2747,6 +2748,10 @@ MonoBehaviour:
   vaseFlower: {fileID: 0}
   normalCount: 0
   nextNormalsTarget: 0
+  normalCustomerBag: []
+  specialCustomerBag: []
+  lastNormalCustomer: {fileID: 0}
+  lastSpecialCustomer: {fileID: 0}
   unlockedCustomers: []
   gameResult: 
   totalMoney: 0
@@ -6151,7 +6156,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 96049497422a37f49bc42dd668c78cb8, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c94907c07abd7ae4498de9c0ad0bfd65, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
