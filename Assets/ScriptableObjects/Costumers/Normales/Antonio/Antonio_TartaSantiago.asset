@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Antonio_TartaSantiago
   m_EditorClassIdentifier: 
   preferenceText: "Ponme lo siguiente, y arreando que no tengo todo el d\xEDa. Quiero
-    una  "
+    una "
   preferenceRecipe: {fileID: 11400000, guid: d392882ee2bb08448949c4b9dc4844f1, type: 2}

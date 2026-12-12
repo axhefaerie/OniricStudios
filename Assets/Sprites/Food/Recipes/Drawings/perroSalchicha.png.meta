@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 914613e91554e284489ab67917a4e504
+guid: 939a65e99062d4546baa8d1858946fbf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4157450200050574392
-    second: strt_0
+      213: -3556882961533791654
+    second: perroSalchicha_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: strt_0
+      name: perroSalchicha_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 380
-        height: 363
+        x: 38
+        y: 40
+        width: 254
+        height: 221
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8cbdb96f115cd46c0800000000000000
-      internalID: -4157450200050574392
+      spriteID: a52932aaac963aec0800000000000000
+      internalID: -3556882961533791654
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      strt_0: -4157450200050574392
+      perroSalchicha_0: -3556882961533791654
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

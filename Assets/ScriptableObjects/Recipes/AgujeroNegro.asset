@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b6e59ab3c07384a4bbc9a6c1945901d6, type: 3}
   m_Name: AgujeroNegro
   m_EditorClassIdentifier: 
-  name: agujero Negro
+  name: agujero negro
   recipeSprite: {fileID: 21300000, guid: df019dc16667c294d8073e9f3f046ee2, type: 3}
   recipeData: {fileID: 21300000, guid: e5692fb2e9eb2964492244497dbc0a7c, type: 3}
   recipeCharacteristics: ...

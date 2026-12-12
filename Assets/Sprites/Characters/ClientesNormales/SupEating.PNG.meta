@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0715234b3a422bf4d86afd0e044956fc
+guid: 8eaf9033b678aba4cbbdfe6ade3b8cc1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7059393366267629080
-    second: 42_0
+      213: 7772175661673972012
+    second: SupEating_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 42_0
+      name: SupEating_0
       rect:
         serializedVersion: 2
-        x: 44
-        y: 126
-        width: 860
-        height: 624
+        x: 595
+        y: 133
+        width: 890
+        height: 1808
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 81e81264dd008f160800000000000000
-      internalID: 7059393366267629080
+      spriteID: c218306e5905cdb60800000000000000
+      internalID: 7772175661673972012
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      42_0: 7059393366267629080
+      SupEating_0: 7772175661673972012
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

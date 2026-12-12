@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d803c8b5aded71743bf5c8f275d1eb1f
+guid: 11d1b66cc4d8c6846b7fe0b23e18e99b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8779011556143096675
-    second: PacoContento_0
+      213: -8567813055083904701
+    second: PacoSad_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PacoContento_0
+      name: PacoSad_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 65
-        width: 386
-        height: 882
+        x: 17
+        y: 437
+        width: 474
+        height: 1064
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d9c9a0db08faa2680800000000000000
-      internalID: -8779011556143096675
+      spriteID: 34105cdab63091980800000000000000
+      internalID: -8567813055083904701
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PacoContento_0: -8779011556143096675
+      PacoSad_0: -8567813055083904701
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 7d500b30dc4876e439a14c187ee5aa8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8722391159235559481
+    second: PerroLibro_0
+  - first:
+      213: -199710539111846756
+    second: PerroLibro_1
+  - first:
+      213: 4666930386675467412
+    second: PerroLibro_2
+  - first:
+      213: 1623041886406199322
+    second: PerroLibro_3
+  - first:
+      213: -2120977146941549274
+    second: PerroLibro_4
+  - first:
+      213: -3167770879668711911
+    second: PerroLibro_5
+  - first:
+      213: 8856125998967901304
+    second: PerroLibro_6
+  - first:
+      213: -5672351652312468130
+    second: PerroLibro_7
+  - first:
+      213: -3286692140537319001
+    second: PerroLibro_8
+  - first:
+      213: -6803336998327388619
+    second: PerroLibro_9
+  - first:
+      213: -4377055230039114659
+    second: PerroLibro_10
+  - first:
+      213: 9136307163314424175
+    second: PerroLibro_11
+  - first:
+      213: -6893100992574310377
+    second: PerroLibro_12
+  - first:
+      213: -8662978710288061657
+    second: PerroLibro_13
+  - first:
+      213: 7228787766661219214
+    second: PerroLibro_14
+  - first:
+      213: 8627995862318238679
+    second: PerroLibro_15
+  - first:
+      213: 8475842772849692640
+    second: PerroLibro_16
+  - first:
+      213: 9028720882709644244
+    second: PerroLibro_17
+  - first:
+      213: -7073142044318638316
+    second: PerroLibro_18
+  - first:
+      213: -53861294003967910
+    second: PerroLibro_19
+  - first:
+      213: -6811614394775710264
+    second: PerroLibro_20
+  - first:
+      213: 3324770579420117040
+    second: PerroLibro_21
+  - first:
+      213: 386765425498551445
+    second: PerroLibro_22
+  - first:
+      213: 5719577685255311744
+    second: PerroLibro_23
+  - first:
+      213: -5237196219339857210
+    second: PerroLibro_24
+  - first:
+      213: -6640992555000124688
+    second: PerroLibro_25
+  - first:
+      213: -4271384323955955395
+    second: PerroLibro_26
+  - first:
+      213: -8720307936653635878
+    second: PerroLibro_27
+  - first:
+      213: -8134803295362990999
+    second: PerroLibro_28
+  - first:
+      213: -1135310344322868259
+    second: PerroLibro_29
+  - first:
+      213: 4811174207832036068
+    second: PerroLibro_30
+  - first:
+      213: -2256239979667211011
+    second: PerroLibro_31
+  - first:
+      213: 4423263259001943119
+    second: PerroLibro_32
+  - first:
+      213: 4049454811728537625
+    second: PerroLibro_33
+  - first:
+      213: -3524611155516040479
+    second: PerroLibro_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PerroLibro_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 513
+        width: 346
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9304e3ecb882c0970800000000000000
+      internalID: 8722391159235559481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_1
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 836
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c2652a25c7a3df0800000000000000
+      internalID: -199710539111846756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_2
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 858
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4948441d57444c040800000000000000
+      internalID: 4666930386675467412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 890
+        width: 98
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1842d61ff3368610800000000000000
+      internalID: 1623041886406199322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_4
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 833
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625d3d3b586c092e0800000000000000
+      internalID: -2120977146941549274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_5
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 822
+        width: 50
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e05832b21d904d0800000000000000
+      internalID: -3167770879668711911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_6
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 787
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c459e9ca747ea70800000000000000
+      internalID: 8856125998967901304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_7
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 785
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55b0d2c932c741b0800000000000000
+      internalID: -5672351652312468130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_8
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 808
+        width: 24
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1743d69e25362d0800000000000000
+      internalID: -3286692140537319001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_9
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 819
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5367c6fab01b591a0800000000000000
+      internalID: -6803336998327388619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_10
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 781
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cb04b75739143c0800000000000000
+      internalID: -4377055230039114659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_11
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 733
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69863475feaace70800000000000000
+      internalID: 9136307163314424175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_12
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 749
+        width: 47
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71837b02b29c650a0800000000000000
+      internalID: -6893100992574310377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_13
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 766
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b228ce2cae6c780800000000000000
+      internalID: -8662978710288061657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_14
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 742
+        width: 146
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83088c8c20d15460800000000000000
+      internalID: 7228787766661219214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_15
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 721
+        width: 63
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbc401168cccb770800000000000000
+      internalID: 8627995862318238679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_16
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 768
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef84cf481e30a570800000000000000
+      internalID: 8475842772849692640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_17
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 715
+        width: 82
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d34f0e7ec57c4d70800000000000000
+      internalID: 9028720882709644244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_18
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 742
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fd18a29c627dd90800000000000000
+      internalID: -7073142044318638316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_19
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 682
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5820cf3075a04ff0800000000000000
+      internalID: -53861294003967910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_20
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 684
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5d4742cc84871a0800000000000000
+      internalID: -6811614394775710264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_21
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 696
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03871020a35f32e20800000000000000
+      internalID: 3324770579420117040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_22
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 654
+        width: 226
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5947e36fa111e5500800000000000000
+      internalID: 386765425498551445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_23
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 649
+        width: 71
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081d4e2e995006f40800000000000000
+      internalID: 5719577685255311744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_24
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 623
+        width: 104
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2aa3f49cdb157b0800000000000000
+      internalID: -5237196219339857210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_25
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 632
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa243be47476d3a0800000000000000
+      internalID: -6640992555000124688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_26
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 634
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39ee6f869ef8b4c0800000000000000
+      internalID: -4271384323955955395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_27
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 653
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade8dbf322e3bf680800000000000000
+      internalID: -8720307936653635878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_28
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 620
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c363eb08f5b1f80800000000000000
+      internalID: -8134803295362990999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_29
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 584
+        width: 71
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb1fc8c1419e30f0800000000000000
+      internalID: -1135310344322868259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_30
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 609
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2995a8379b4c240800000000000000
+      internalID: 4811174207832036068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_31
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 623
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcb6eb41b930b0e0800000000000000
+      internalID: -2256239979667211011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_32
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 562
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44f8d4af76926d30800000000000000
+      internalID: 4423263259001943119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_33
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 575
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918631342bd823830800000000000000
+      internalID: 4049454811728537625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PerroLibro_34
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 559
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea561804d0161fc0800000000000000
+      internalID: -3524611155516040479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PerroLibro_0: 8722391159235559481
+      PerroLibro_1: -199710539111846756
+      PerroLibro_10: -4377055230039114659
+      PerroLibro_11: 9136307163314424175
+      PerroLibro_12: -6893100992574310377
+      PerroLibro_13: -8662978710288061657
+      PerroLibro_14: 7228787766661219214
+      PerroLibro_15: 8627995862318238679
+      PerroLibro_16: 8475842772849692640
+      PerroLibro_17: 9028720882709644244
+      PerroLibro_18: -7073142044318638316
+      PerroLibro_19: -53861294003967910
+      PerroLibro_2: 4666930386675467412
+      PerroLibro_20: -6811614394775710264
+      PerroLibro_21: 3324770579420117040
+      PerroLibro_22: 386765425498551445
+      PerroLibro_23: 5719577685255311744
+      PerroLibro_24: -5237196219339857210
+      PerroLibro_25: -6640992555000124688
+      PerroLibro_26: -4271384323955955395
+      PerroLibro_27: -8720307936653635878
+      PerroLibro_28: -8134803295362990999
+      PerroLibro_29: -1135310344322868259
+      PerroLibro_3: 1623041886406199322
+      PerroLibro_30: 4811174207832036068
+      PerroLibro_31: -2256239979667211011
+      PerroLibro_32: 4423263259001943119
+      PerroLibro_33: 4049454811728537625
+      PerroLibro_34: -3524611155516040479
+      PerroLibro_4: -2120977146941549274
+      PerroLibro_5: -3167770879668711911
+      PerroLibro_6: 8856125998967901304
+      PerroLibro_7: -5672351652312468130
+      PerroLibro_8: -3286692140537319001
+      PerroLibro_9: -6803336998327388619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

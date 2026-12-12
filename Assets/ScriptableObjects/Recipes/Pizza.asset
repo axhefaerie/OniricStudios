@@ -15,7 +15,7 @@ MonoBehaviour:
   name: pizza
   recipeSprite: {fileID: 21300000, guid: 22d9eed987f75324dae7ea0b0472dce5, type: 3}
   recipeData: {fileID: 21300000, guid: 6994c80a2f44ba648a63c9f60d0b6f9d, type: 3}
-  recipeCharacteristics: aa
+  recipeCharacteristics: "Parece un \xE1ngel."
   baseIngredient: {fileID: 11400000, guid: b26c6699952953247b554fc72110de89, type: 2}
   sauceIngredients:
   - {fileID: 11400000, guid: 190d5163515e0f9428fd75b359844384, type: 2}
