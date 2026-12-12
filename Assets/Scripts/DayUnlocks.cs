@@ -5,7 +5,9 @@ using System.Collections.Generic;
 public class DayUnlocks : ScriptableObject
 {
     public int dayNumber;
+    public int tipsRequired = 0;
 
     public List<IngredientComponent> ingredientsToUnlock = new List<IngredientComponent>();
     public List<RecipeComponent> recipesToUnlock = new List<RecipeComponent>();
+
 }

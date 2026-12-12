@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 
 public class DayResultsScreen : MonoBehaviour
 {
@@ -18,6 +19,7 @@ public class DayResultsScreen : MonoBehaviour
 
     public string gameplaySceneName = "Game";
     private bool hasUnlocks;
+    private bool passedDay;
 
     private void Start()
     {
@@ -26,12 +28,14 @@ public class DayResultsScreen : MonoBehaviour
 
         GameManager gm = GameManager.Instance;
 
-        dayText.text = "DÍA " + gm.currentDay + " COMPLETADO";
+        passedDay = gm.DidPassDay();
+
+        dayText.text = "DÍA " + gm.currentDay + (passedDay ? " COMPLETADO" : " FALLIDO");
         clientsText.text = gm.clientsServedToday + "";
         tipsText.text = gm.dailyTips + " €";
         moneyText.text = gm.totalMoney + " €";
 
-        DayUnlocks nextDayUnlocks = gm.GetUnlocksForDay(gm.currentDay + 1);
+        DayUnlocks nextDayUnlocks = passedDay ? gm.GetUnlocksForDay(gm.currentDay + 1) : null;
         if (nextDayUnlocks != null)
         {
             FillIcons(ingredientsContainer, nextDayUnlocks.ingredientsToUnlock.ConvertAll(i => i.sprite));
@@ -41,6 +45,7 @@ public class DayResultsScreen : MonoBehaviour
         // Se comprueba si ese día hay unlocks
         hasUnlocks = nextDayUnlocks != null && ((nextDayUnlocks.ingredientsToUnlock != null && nextDayUnlocks.ingredientsToUnlock.Count > 0) ||
               (nextDayUnlocks.recipesToUnlock != null && nextDayUnlocks.recipesToUnlock.Count > 0));
+ 
     }
 
     private void FillIcons(Transform container, List<Sprite> sprites)
@@ -60,7 +65,9 @@ public class DayResultsScreen : MonoBehaviour
 
     public void ContinueNextDay()
     {
-        GameManager.Instance.AdvanceDay();
+        if (passedDay) GameManager.Instance.AdvanceDay();
+        else SceneManager.LoadScene(gameplaySceneName);
+
         SceneManager.LoadScene(gameplaySceneName);
     }
 

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Day5_CHRISTMAS
   m_EditorClassIdentifier: 
   dayNumber: 5
+  tipsRequired: 30
   ingredientsToUnlock:
   - {fileID: 11400000, guid: dd34e5b83a4b422498cba92deefc33bc, type: 2}
   recipesToUnlock:

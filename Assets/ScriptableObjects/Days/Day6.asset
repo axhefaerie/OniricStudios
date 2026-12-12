@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Day6
   m_EditorClassIdentifier: 
   dayNumber: 6
+  tipsRequired: 30
   ingredientsToUnlock:
   - {fileID: 11400000, guid: d41876e64a749ca41b5e0736a70fae0c, type: 2}
   - {fileID: 11400000, guid: 77baf178677e39d40b70467954e14f22, type: 2}

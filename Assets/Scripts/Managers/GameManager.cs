@@ -329,6 +329,19 @@ public class GameManager : MonoBehaviour
         ApplyUnlocksUpToCurrentDay();
     }
 
+    public bool DidPassDay()
+    {
+        if(isInfiniteMode) return true;
+
+        DayUnlocks day = GetUnlocksForDay(currentDay);
+        return day == null || dailyTips >= day.tipsRequired;
+    }
+
+    public void RetryDay()
+    {
+        ResetCurrentDay();
+    }
+
     // Ultimo dia
     public int GetLastDayNumber()
     {

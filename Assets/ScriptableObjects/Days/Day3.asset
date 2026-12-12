@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Day3
   m_EditorClassIdentifier: 
   dayNumber: 3
-  clientsRequired: 5
+  tipsRequired: 30
   ingredientsToUnlock:
   - {fileID: 11400000, guid: af92022e87c5d6b49be78b50aa35c974, type: 2}
   - {fileID: 11400000, guid: bb210e0dcfac9fc41954cbbe8aa887c5, type: 2}
