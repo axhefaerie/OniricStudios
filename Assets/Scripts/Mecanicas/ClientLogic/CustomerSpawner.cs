@@ -57,6 +57,7 @@ public class CustomerSpawner : MonoBehaviour
 
     [Header("SONIDOS CLIENTE")]
     public string happyClientSound = "happyClientSound";
+    public string angryClientSound = "angryClientSound";
     public string enterSoundBell = "doorbellSound";      // sonido de entrada
     //public string exitSoundBell = "clientExitSound"; // suena al desaparecer del todo
     
@@ -373,6 +374,11 @@ public class CustomerSpawner : MonoBehaviour
     {
         if (changingCustomer) return;
         if (currentCustomer == null) return;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(angryClientSound);
+        }
 
         /*
         CustomerType type = currentCustomer.GetComponent<RecipeRandomizer>().customerType;

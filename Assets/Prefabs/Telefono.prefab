@@ -4859,6 +4859,7 @@ GameObject:
   - component: {fileID: 4838742142974912872}
   - component: {fileID: 5939354991922315455}
   - component: {fileID: 6844191555265208683}
+  - component: {fileID: 615400893678161120}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -4923,6 +4924,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &615400893678161120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5638642289801309873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &5741054427636151514
 GameObject:
   m_ObjectHideFlags: 0
@@ -7097,6 +7112,7 @@ GameObject:
   - component: {fileID: 7612831997159052172}
   - component: {fileID: 6975320744599143076}
   - component: {fileID: 8138599503004637249}
+  - component: {fileID: 8856354054578648344}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -7161,6 +7177,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8856354054578648344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7511075201251896523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &7515969109125155889
 GameObject:
   m_ObjectHideFlags: 0
@@ -8084,6 +8114,7 @@ GameObject:
   - component: {fileID: 122115602168864948}
   - component: {fileID: 7039172364464678882}
   - component: {fileID: 7470565433386483887}
+  - component: {fileID: 7500409013916446415}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -8148,6 +8179,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7500409013916446415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8028166386751054590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &8068222263936827422
 GameObject:
   m_ObjectHideFlags: 0

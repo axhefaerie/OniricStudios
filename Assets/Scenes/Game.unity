@@ -119,6 +119,20 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &337778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &5725528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1091,6 +1105,126 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &213007066 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6556073686734771059, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007067 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4018985017297540824, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007068 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2039565514101936503, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007069 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3382692505570450322, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007070 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6961373721741084620, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007071 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8579317699477408463, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007072 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7979225769189201089, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007073 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5071158889389323588, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007074 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3376234429992827990, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &213007075 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5953564347159101932, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &213007076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
+--- !u!114 &213007077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
+--- !u!114 &213007078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
+--- !u!114 &213007079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007074}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
+--- !u!114 &213007080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &248047248
 GameObject:
   m_ObjectHideFlags: 0
@@ -3719,6 +3853,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Telefono
       objectReference: {fileID: 0}
+    - target: {fileID: 8856354054578648344, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: sfxSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8856354054578648344, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      propertyPath: playOnClick
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8866025395399464384, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3763,10 +3905,46 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 8856354054578648344, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+    - {fileID: 7500409013916446415, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+    - {fileID: 615400893678161120, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2039565514101936503, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1409410612}
+    - targetCorrespondingSourceObject: {fileID: 5071158889389323588, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 213007078}
+    - targetCorrespondingSourceObject: {fileID: 7979225769189201089, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 213007077}
+    - targetCorrespondingSourceObject: {fileID: 8579317699477408463, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: 4
+      addedObject: {fileID: 213007076}
+    - targetCorrespondingSourceObject: {fileID: 6961373721741084620, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: 4
+      addedObject: {fileID: 1626333806}
+    - targetCorrespondingSourceObject: {fileID: 3382692505570450322, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1232630404}
+    - targetCorrespondingSourceObject: {fileID: 5953564347159101932, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 213007080}
+    - targetCorrespondingSourceObject: {fileID: 3376234429992827990, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 213007079}
+    - targetCorrespondingSourceObject: {fileID: 3954648080635490867, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 740614060}
+    - targetCorrespondingSourceObject: {fileID: 4018985017297540824, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 843092526}
+    - targetCorrespondingSourceObject: {fileID: 6556073686734771059, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 337778}
   m_SourcePrefab: {fileID: 100100000, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
 --- !u!114 &740614055 stripped
 MonoBehaviour:
@@ -3812,6 +3990,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &740614059 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3954648080635490867, guid: 2c176d7a71cfe134ea57195ff5efbac9, type: 3}
+  m_PrefabInstance: {fileID: 740614054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &740614060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 740614059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &748007797
 GameObject:
   m_ObjectHideFlags: 0
@@ -4713,6 +4910,7 @@ MonoBehaviour:
   exitSilhouetteFadeOut: 0.8
   nextCustomerDelay: 0.6
   happyClientSound: happyClientSound
+  angryClientSound: angryClientSound
   enterSoundBell: doorbellSound
   probabilityNoTip: 0
   tipPopup: {fileID: 1680314698}
@@ -4852,6 +5050,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 842726167}
   m_CullTransparentMesh: 1
+--- !u!114 &843092526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &845614049
 GameObject:
   m_ObjectHideFlags: 0
@@ -7594,6 +7806,20 @@ Transform:
   - {fileID: 631625608}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1232630404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &1301253171
 GameObject:
   m_ObjectHideFlags: 0
@@ -8897,6 +9123,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1409410612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &1414796534
 GameObject:
   m_ObjectHideFlags: 0
@@ -10287,6 +10527,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1626333806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213007070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: phoneSound
+  playOnClick: 1
 --- !u!1 &1638612542
 GameObject:
   m_ObjectHideFlags: 0
