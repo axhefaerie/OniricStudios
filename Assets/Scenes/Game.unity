@@ -3173,6 +3173,7 @@ GameObject:
   - component: {fileID: 582087436}
   - component: {fileID: 582087435}
   - component: {fileID: 582087434}
+  - component: {fileID: 582087437}
   m_Layer: 0
   m_Name: PorcionGusanos
   m_TagString: Untagged
@@ -3311,6 +3312,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &582087437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 582087432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: dirtSound
+  playOnClick: 0
 --- !u!1 &582160392
 GameObject:
   m_ObjectHideFlags: 0
@@ -4532,6 +4547,7 @@ GameObject:
   - component: {fileID: 796730826}
   - component: {fileID: 796730829}
   - component: {fileID: 796730828}
+  - component: {fileID: 796730830}
   - component: {fileID: 796730827}
   m_Layer: 0
   m_Name: PorcionMaria
@@ -4671,6 +4687,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &796730830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 796730825}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: genericPopSound
+  playOnClick: 0
 --- !u!1 &819786571
 GameObject:
   m_ObjectHideFlags: 0
@@ -6186,6 +6216,7 @@ GameObject:
   - component: {fileID: 1075397692}
   - component: {fileID: 1075397691}
   - component: {fileID: 1075397690}
+  - component: {fileID: 1075397693}
   m_Layer: 0
   m_Name: BaseNegra
   m_TagString: Untagged
@@ -6324,6 +6355,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1075397693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1075397688}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: base3Sound
+  playOnClick: 0
 --- !u!1 &1076646919
 GameObject:
   m_ObjectHideFlags: 0
@@ -7983,7 +8028,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sfxSound: boopSound
+  sfxSound: genericPopSound
   playOnClick: 0
 --- !u!1 &1304043690
 GameObject:
@@ -8148,7 +8193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sfxSound: santiagoSound
+  sfxSound: headSound
   playOnClick: 0
 --- !u!1 &1318905019
 GameObject:
@@ -8161,6 +8206,7 @@ GameObject:
   - component: {fileID: 1318905020}
   - component: {fileID: 1318905023}
   - component: {fileID: 1318905022}
+  - component: {fileID: 1318905024}
   - component: {fileID: 1318905021}
   m_Layer: 0
   m_Name: PorcionAlmendras
@@ -8300,6 +8346,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1318905024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1318905019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: genericPopSound
+  playOnClick: 0
 --- !u!1 &1323500842
 GameObject:
   m_ObjectHideFlags: 0
@@ -8747,6 +8807,7 @@ GameObject:
   - component: {fileID: 1367949311}
   - component: {fileID: 1367949314}
   - component: {fileID: 1367949313}
+  - component: {fileID: 1367949315}
   - component: {fileID: 1367949312}
   m_Layer: 0
   m_Name: PorcionMorcilla
@@ -8886,6 +8947,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1367949315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367949310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: genericPopSound
+  playOnClick: 0
 --- !u!1 &1376451926
 GameObject:
   m_ObjectHideFlags: 0
@@ -8985,6 +9060,7 @@ GameObject:
   - component: {fileID: 1380860141}
   - component: {fileID: 1380860140}
   - component: {fileID: 1380860139}
+  - component: {fileID: 1380860142}
   m_Layer: 0
   m_Name: PorcionCristales
   m_TagString: Untagged
@@ -9123,6 +9199,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1380860142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1380860137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: glassSound
+  playOnClick: 0
 --- !u!114 &1409410612
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9948,6 +10038,7 @@ GameObject:
   - component: {fileID: 1590011445}
   - component: {fileID: 1590011444}
   - component: {fileID: 1590011443}
+  - component: {fileID: 1590011446}
   m_Layer: 0
   m_Name: BaseNormal
   m_TagString: Untagged
@@ -10086,6 +10177,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1590011446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1590011441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: base1Sound
+  playOnClick: 0
 --- !u!1 &1591886552
 GameObject:
   m_ObjectHideFlags: 0
@@ -11340,6 +11445,7 @@ GameObject:
   - component: {fileID: 1764656977}
   - component: {fileID: 1764656976}
   - component: {fileID: 1764656975}
+  - component: {fileID: 1764656978}
   m_Layer: 0
   m_Name: PorcionNubes
   m_TagString: Untagged
@@ -11478,6 +11584,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1764656978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764656973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: cloudSound
+  playOnClick: 0
 --- !u!1 &1834364862
 GameObject:
   m_ObjectHideFlags: 0
@@ -12336,7 +12456,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sfxSound: boopSound
+  sfxSound: genericPopSound
   playOnClick: 0
 --- !u!1 &1923071117
 GameObject:
@@ -12512,6 +12632,7 @@ GameObject:
   - component: {fileID: 2015376010}
   - component: {fileID: 2015376009}
   - component: {fileID: 2015376008}
+  - component: {fileID: 2015376011}
   m_Layer: 0
   m_Name: Carne
   m_TagString: Untagged
@@ -12650,6 +12771,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &2015376011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2015376006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa57571c64fd45142b226dfbef6161a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSound: base2Sound
+  playOnClick: 0
 --- !u!1 &2016507764
 GameObject:
   m_ObjectHideFlags: 0
