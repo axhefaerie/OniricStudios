@@ -1014,6 +1014,7 @@ Transform:
   - {fileID: 1360485638}
   - {fileID: 763163712}
   - {fileID: 65154115}
+  - {fileID: 593586553}
   - {fileID: 857091235}
   - {fileID: 1472521783}
   m_Father: {fileID: 5725529}
@@ -3428,6 +3429,156 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &593586552
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 593586553}
+  - component: {fileID: 593586556}
+  - component: {fileID: 593586555}
+  - component: {fileID: 593586554}
+  m_Layer: 0
+  m_Name: Rosa
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &593586553
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593586552}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.22, y: 4.59, z: -0.75}
+  m_LocalScale: {x: 0.29492632, y: 0.2985602, z: 0.003379965}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 184250128}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &593586554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593586552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1f757a57fc01fe43b1d2d0d21630f73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ingredientData: {fileID: 11400000, guid: bc275eeb24addb24891193c6253589c2, type: 2}
+  lockedCover: {fileID: 0}
+  lockedContainer: {fileID: 0}
+--- !u!61 &593586555
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593586552}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.026669264, y: 0.36175072}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 3.27, y: 3.29}
+    newSize: {x: 6, y: 6}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.9652495, y: 2.2075322}
+  m_EdgeRadius: 0
+--- !u!212 &593586556
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593586552}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 7
+  m_Sprite: {fileID: -7259850664748016817, guid: 812636378cec2df49bc274854ce77ffe, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 6, y: 6}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &631625605
 GameObject:
   m_ObjectHideFlags: 0
@@ -4918,18 +5069,21 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 334532a5ff2e15c45abe098218c10e08, type: 2}
   - {fileID: 11400000, guid: 8cde3d836ff09994485dba2b608a942c, type: 2}
   - {fileID: 11400000, guid: 2411d807aaa549f449cbb5f75b2c50d3, type: 2}
+  - {fileID: 11400000, guid: 418d391fae8b95247977441c65aa4e0f, type: 2}
   specialCustomers:
   - {fileID: 11400000, guid: ac37c8665542ed047bb006958c72297d, type: 2}
   - {fileID: 11400000, guid: 2a9b50e8b6e6fc043ba7d35fec8c8244, type: 2}
   - {fileID: 11400000, guid: b4fcb054644b0474582ed8f54333f4fd, type: 2}
   - {fileID: 11400000, guid: 1953daf1d665ebf40b7d148e93826d41, type: 2}
   - {fileID: 11400000, guid: b04a6498ad395b144b095f05c9496b95, type: 2}
+  missionManager: {fileID: 0}
   minNormals: 1
   maxNormals: 3
   timerBar: {fileID: 1145942397}
   maxTime: 30
   spawnDelay: 0.5
   recipeText: {fileID: 54994883}
+  introDialogueDuration: 2.5
   maxWrongDeliveries: 3
   eatingDuration: 2
   silhouetteFadeIn: 0.8
@@ -9213,6 +9367,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sfxSound: glassSound
   playOnClick: 0
+--- !u!1 &1401222974
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1401222975}
+  m_Layer: 0
+  m_Name: SantiContactPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1401222975
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1401222974}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.19, y: -1.64, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1409410612
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12128,6 +12313,66 @@ Transform:
   - {fileID: 1834629010}
   m_Father: {fileID: 968461716}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1891610307
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1891610309}
+  - component: {fileID: 1891610308}
+  m_Layer: 0
+  m_Name: MisionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1891610308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1891610307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9d9757e8a36bee4691c0b90bbcda524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  firstMissionCustomer: {fileID: 11400000, guid: e5bb889548d848f40b353bdd7ea5c14c, type: 2}
+  secondMissionCustomer: {fileID: 11400000, guid: ced9af62eaa90584e8b9af67c6e76c98, type: 2}
+  joinedMissionCustomer: {fileID: 11400000, guid: 418d391fae8b95247977441c65aa4e0f, type: 2}
+  headIngredient: {fileID: 11400000, guid: 77baf178677e39d40b70467954e14f22, type: 2}
+  cardPrefab: {fileID: 123425596495676849, guid: d55b620ce0ef6ee45b3196fe7ca4aedd, type: 3}
+  cardPosition: {fileID: 1401222975}
+  santiDialogues:
+  - ...Puedo hablar...
+  - "...T\xFA quien eres?"
+  - Me has salvado! Estoy empezando a recordar...
+  - "Toma mi contacto, ayudame a averiguar que me pas\xF3..."
+  antonioDialogues:
+  - Que es esto?? No es lo que he pedido...
+  - Espera...MI SANTI?! SIGUE VIVO?!
+  - GRACIAS!
+  dialogueDuration: 2.5
+--- !u!4 &1891610309
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1891610307}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.26557857, y: -0.009507982, z: 7.8381414}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1901317606
 GameObject:
   m_ObjectHideFlags: 0
@@ -13889,6 +14134,7 @@ SceneRoots:
   - {fileID: 7786513058620463653}
   - {fileID: 740614054}
   - {fileID: 1591886556}
+  - {fileID: 1401222975}
   - {fileID: 1346210860}
   - {fileID: 1834585200}
   - {fileID: 1111622249}
@@ -13898,3 +14144,4 @@ SceneRoots:
   - {fileID: 270269605}
   - {fileID: 450124827}
   - {fileID: 1218065456}
+  - {fileID: 1891610309}

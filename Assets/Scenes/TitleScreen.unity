@@ -1109,8 +1109,8 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_HighlightedColor: {r: 0.5764706, g: 0.47843137, b: 0.47843137, a: 1}
+    m_PressedColor: {r: 0.41509432, g: 0.25649697, b: 0.25649697, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -1942,8 +1942,8 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_HighlightedColor: {r: 0.5764706, g: 0.47843137, b: 0.47843137, a: 1}
+    m_PressedColor: {r: 0.41509432, g: 0.25649697, b: 0.25649697, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -2669,7 +2669,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83a47bf8e033ed049bc0eba49767a7a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minimumMoneyToWin: 500
+  minimumMoneyToWin: 0
   highestUnlockedDay: 1
   requestedRecipe: {fileID: 0}
   requestedFlower: {fileID: 0}
@@ -2696,6 +2696,9 @@ MonoBehaviour:
   specialCustomerBag: []
   lastNormalCustomer: {fileID: 0}
   lastSpecialCustomer: {fileID: 0}
+  headDelivered: 0
+  missionCardAvailable: 0
+  characterMissionCompleted: 0
   unlockedCustomers: []
   gameResult: 
   totalMoney: 0
@@ -6828,8 +6831,8 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_HighlightedColor: {r: 0.5754717, g: 0.4750356, b: 0.4750356, a: 1}
+    m_PressedColor: {r: 0.41509432, g: 0.25649697, b: 0.25649697, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -6960,8 +6963,8 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_HighlightedColor: {r: 0.5764706, g: 0.47843137, b: 0.47843137, a: 1}
+    m_PressedColor: {r: 0.41509432, g: 0.25649697, b: 0.25649697, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1

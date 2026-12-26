@@ -18,6 +18,17 @@ public class DragIngredient : Draggable
         // Obtenemos el componente de sonido del ingrediente
         sfx = GetComponent<SFXComponent>();
 
+        if (GameManager.Instance != null && GameManager.Instance.headDelivered)
+        {
+            MissionManager mission = FindObjectOfType<MissionManager>();
+
+            if (mission != null && ingredientData == mission.headIngredient)
+            {
+                gameObject.SetActive(false);
+                return;
+            }
+        }
+
         bool unlocked = GameManager.Instance == null || GameManager.Instance.IsIngredientUnlocked(ingredientData);
 
         GetComponent<SpriteRenderer>().enabled = unlocked;
@@ -46,6 +57,16 @@ public class DragIngredient : Draggable
             {
                 if (sfx != null)
                     sfx.PlaySfxSound();
+
+                MissionManager mission = FindObjectOfType<MissionManager>();
+
+                if (mission != null && ingredientData == mission.headIngredient && client.CustomerType == mission.firstMissionCustomer)
+                {
+                    mission.OnHeadDelivered();
+                    Destroy(gameObject);
+                    placed = true;
+                    break;
+                }
 
                 placed = true;
                 break;

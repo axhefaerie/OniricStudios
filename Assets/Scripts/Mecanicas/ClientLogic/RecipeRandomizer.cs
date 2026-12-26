@@ -172,7 +172,7 @@ public class RecipeRandomizer : MonoBehaviour
         return text;
     }
 
-    private void DisplayOrder()
+    public void DisplayOrder()
     {
         if (recipeText != null) {recipeText.text = orderText; }
       //  if (balloon != null) {balloon.SetActive(true); }

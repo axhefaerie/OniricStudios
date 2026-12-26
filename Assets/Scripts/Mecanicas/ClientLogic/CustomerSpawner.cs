@@ -16,6 +16,12 @@ public class CustomerSpawner : MonoBehaviour
     public List<CustomerType> normalCustomers;     // los normales disponibles
     public List<CustomerType> specialCustomers;    // los especiales disponibles
 
+    [Header("EASTER EGG PAREJITA")]
+    public MissionManager missionManager;
+    //public CustomerType firstMissionCustomer; // Santi
+    //public CustomerType secondMissionCustomer; // Antonio
+    //public CustomerType joinedMissionCustomer; // Parejita
+
     [Header("CONFIGURACION CLIENTES")]
     // Clientes normales min y max para cliente especial
     public int minNormals = 2;    // mínimo de normales antes de un especial
@@ -33,6 +39,9 @@ public class CustomerSpawner : MonoBehaviour
     [Header("CONFIGURACION DIALOGOS")]
     public float spawnDelay = 0.5f;
     public TextMeshProUGUI recipeText; //configurar dialogos y esas cosas(?
+
+    [Header("DIÁLOGOS DE PRESENTACIÓN")]
+    public float introDialogueDuration = 2.5f;
 
     [Header("GESTION DE ERRORES")]
     public int maxWrongDeliveries = 3;   // intentos máximos fallidos
@@ -215,20 +224,53 @@ public class CustomerSpawner : MonoBehaviour
 
         var gm = GameManager.Instance;
 
+        if (missionManager == null)
+            missionManager = FindObjectOfType<MissionManager>();
+
         foreach (CustomerType customer in normalCustomers)
         {
+            if (missionManager != null)
+            {
+                // La pareja no puede aparecer hasta completar la misión
+                if (!gm.characterMissionCompleted &&
+                    customer == missionManager.joinedMissionCustomer)
+                    continue;
+
+                // Los dos personajes individuales desaparecen al completar la misión
+                if (gm.characterMissionCompleted &&
+                    (customer == missionManager.firstMissionCustomer ||
+                     customer == missionManager.secondMissionCustomer))
+                    continue;
+            }
+
             if (HasUnlockedPreference(customer))
                 availableNormals.Add(customer);
+
+            //if (HasUnlockedPreference(customer))
+            //  availableNormals.Add(customer);
+        }
+
+        if (gm.characterMissionCompleted && missionManager != null &&
+            missionManager.joinedMissionCustomer != null &&
+            !availableNormals.Contains(missionManager.joinedMissionCustomer) &&
+            HasUnlockedPreference(missionManager.joinedMissionCustomer))
+        {
+            availableNormals.Add(missionManager.joinedMissionCustomer);
         }
 
         foreach (CustomerType customer in specialCustomers)
         {
+            if (gm.characterMissionCompleted && missionManager != null &&
+            (customer == missionManager.firstMissionCustomer ||
+             customer == missionManager.secondMissionCustomer))
+                continue;
+
             if (HasUnlockedPreference(customer))
                 availableSpecials.Add(customer);
         }
 
-        bool canSpecial = availableNormals.Count > 0; //specialCustomers != null && specialCustomers.Count > 0;
-        bool canNormal = availableSpecials.Count > 0;  //normalCustomers != null && normalCustomers.Count > 0;
+        bool canNormal = availableNormals.Count > 0; //specialCustomers != null && specialCustomers.Count > 0;
+        bool canSpecial = availableSpecials.Count > 0;  //normalCustomers != null && normalCustomers.Count > 0;
 
         if (!canNormal && !canSpecial) 
             return null;
@@ -326,6 +368,92 @@ public class CustomerSpawner : MonoBehaviour
         }
     }
 
+    //
+    public void OnMissionInteraction(string dialogue)
+    {
+        if (changingCustomer || currentCustomer == null)
+            return;
+
+        changingCustomer = true;
+
+        GameManager.Instance.timerRunning = false;
+        GameManager.Instance.hasCustomer = false;
+
+        var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
+
+        if (randomizer != null)
+        {
+            randomizer.CancelRestore();
+
+            if (randomizer.balloon != null)
+                randomizer.balloon.SetActive(true);
+
+            if (randomizer.recipeText != null)
+            {
+                randomizer.recipeText.gameObject.SetActive(true);
+                randomizer.recipeText.text = dialogue;
+            }
+        }
+
+        if (recipeText != null)
+        {
+            recipeText.gameObject.SetActive(true);
+            recipeText.text = dialogue;
+        }
+
+        StartCoroutine(CustomerLeavesAfterDelay());
+    }
+
+    // Secuencia de dialogos
+    public void OnMissionDialogueSequence(List<string> dialogues, float duration)
+    {
+        if (changingCustomer || currentCustomer == null)
+            return;
+
+        changingCustomer = true;
+
+        GameManager.Instance.timerRunning = false;
+        GameManager.Instance.hasCustomer = false;
+
+        GameObject customer = currentCustomer;
+        var randomizer = customer.GetComponent<RecipeRandomizer>();
+
+        if (randomizer != null)
+        {
+            randomizer.CancelRestore();
+
+            if (randomizer.balloon != null)
+                randomizer.balloon.SetActive(true);
+        }
+
+        StartCoroutine(ShowMissionDialogues(customer, randomizer, dialogues, duration));
+    }
+
+    private IEnumerator ShowMissionDialogues(GameObject customer,RecipeRandomizer randomizer,List<string> dialogues, float duration)
+    {
+        foreach (string dialogue in dialogues)
+        {
+            if (customer == null)
+                yield break;
+
+            if (randomizer != null && randomizer.recipeText != null)
+                randomizer.recipeText.text = dialogue;
+
+            if (recipeText != null)
+            {
+                recipeText.gameObject.SetActive(true);
+                recipeText.text = dialogue;
+            }
+
+            yield return new WaitForSeconds(duration);
+        }
+
+        if (customer == null)
+            yield break;
+
+        SpriteRenderer sr = customer.GetComponent<SpriteRenderer>();
+        yield return StartCoroutine(DespawnAnimation(customer, sr));
+    }
 
     // Se llama cuando el cliente recibe su pedido
     public void OnCustomerServed()
@@ -691,13 +819,55 @@ public class CustomerSpawner : MonoBehaviour
             blink.SetPaused(false); 
             blink.ForceOpen(); 
         }
-        if (randomizer != null && randomizer.balloon != null) 
-        { 
-            randomizer.balloon.SetActive(true); 
+
+        // Diálogo de presentación
+        string introDialogue = "";
+
+        if (GameManager.Instance != null && randomizer != null)
+        {
+            introDialogue = GameManager.Instance.GetNextIntroDialogue(randomizer.customerType);
         }
-        if (recipeText != null) 
-        { 
-            recipeText.gameObject.SetActive(true); 
+
+        if (!string.IsNullOrEmpty(introDialogue))
+        {
+            if (randomizer != null && randomizer.balloon != null)
+            {
+                randomizer.balloon.SetActive(true);
+            }
+
+            if (randomizer != null && randomizer.recipeText != null)
+            {
+                randomizer.recipeText.gameObject.SetActive(true);
+                randomizer.recipeText.text = introDialogue;
+            }
+
+            if (recipeText != null)
+            {
+                recipeText.gameObject.SetActive(true);
+                recipeText.text = introDialogue;
+            }
+
+            yield return new WaitForSeconds(introDialogueDuration);
+            
+            if (customer == null)
+                yield break;
+
+            // Mostrar el pedido después del diálogo de presentación
+            if (randomizer != null)
+            {
+                randomizer.DisplayOrder();
+
+                if (randomizer.balloon != null)
+                    randomizer.balloon.SetActive(true);
+            }
+
+            if (recipeText != null)
+            {
+                recipeText.gameObject.SetActive(true);
+
+                if (randomizer != null)
+                    recipeText.text = randomizer.orderText;
+            }
         }
     }
 

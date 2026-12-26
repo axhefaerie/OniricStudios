@@ -65,8 +65,16 @@ public class DayResultsScreen : MonoBehaviour
 
     public void ContinueNextDay()
     {
-        if (passedDay) GameManager.Instance.AdvanceDay();
-        else SceneManager.LoadScene(gameplaySceneName);
+        GameManager gm = GameManager.Instance;
+
+        if (passedDay)
+        {
+            gm.AdvanceDay();
+        }
+        else
+        {
+            gm.ResetCurrentDay();
+        }
 
         SceneManager.LoadScene(gameplaySceneName);
     }

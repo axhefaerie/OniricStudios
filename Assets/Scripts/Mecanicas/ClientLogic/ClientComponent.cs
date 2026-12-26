@@ -17,6 +17,8 @@ public class ClientComponent : MonoBehaviour
     private CustomerType Type =>
         recipeRandomizer != null ? recipeRandomizer.customerType : null;
 
+    public CustomerType CustomerType => Type;
+
     private bool IsTransformed =>
         Type != null &&
         GameManager.Instance != null &&

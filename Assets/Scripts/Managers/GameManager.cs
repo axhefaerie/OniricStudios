@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance;
 
     [Header("CONDICION VICTORIA")]
-    public int minimumMoneyToWin = 100;
+    public int minimumMoneyToWin = 0;
 
     [Header("PROGRESO")]
     public int highestUnlockedDay = 1;
@@ -56,6 +56,11 @@ public class GameManager : MonoBehaviour
     public CustomerType lastNormalCustomer;
     public CustomerType lastSpecialCustomer;
 
+    [Header("EASTER EGG PAREJITA")]
+    public bool headDelivered = false;
+    public bool missionCardAvailable = false;
+    public bool characterMissionCompleted = false;
+
     // BOLSA ALEATORIA:
     // se mezclan todos los clientes disponibles y se van sacando uno a uno.
     // Cuando se han utilizado todos, se vuelve a mezclar la lista.
@@ -64,12 +69,6 @@ public class GameManager : MonoBehaviour
     [Header("DESBLOQUEO CLIENTES MOVIL")]
     public List<string> unlockedCustomers = new List<string>(); // Lista que guarda los clientes que se van desbloqueando
     private const string UnlockedKey = "unlocked_customers";
-
-    //[Header("CONTADOR ESTRELLAS")]
-    // public int totalStarsEarned = 0;   // estrellas conseguidas
-    // public int totalStarsPossible = 0; // estrellas máximas posibles de la partida (cada cliente atendido suma 3)
-    //public int specialCustomersServed = 0;   // especiales ya atendidos
-    //public int totalSpecialCustomers = 0;    // total de especiales en la partida
 
     [Header("PANTALLA FINAL")]
     public string gameResult;   // "victory" o "defeat"
@@ -107,6 +106,9 @@ public class GameManager : MonoBehaviour
     [Header("MODO INFINITO")]
     public bool infiniteModeUnlocked = false;
     public bool isInfiniteMode = false;
+
+    private Dictionary<CustomerType, int> introDialogueIndexes = new Dictionary<CustomerType, int>();
+
 
     private void Awake()
     {
@@ -169,6 +171,27 @@ public class GameManager : MonoBehaviour
         // bakedSprite = finalSprite;
     }
 
+    // Va guardando cuantas frases ha dicho cada personaje
+    public string GetNextIntroDialogue(CustomerType customer)
+    {
+        if (customer == null || customer.enterLines == null)
+            return "";
+
+        if (!introDialogueIndexes.ContainsKey(customer))
+            introDialogueIndexes[customer] = 0;
+
+        int index = introDialogueIndexes[customer];
+
+        if (index >= customer.enterLines.Count)
+            return "";
+
+        string dialogue = customer.enterLines[index];
+
+        introDialogueIndexes[customer]++;
+
+        return dialogue;
+    }
+
     public void UnlockCustomer(string customerName)
     {
         if (unlockedCustomers.Contains(customerName)) return;
@@ -223,6 +246,11 @@ public class GameManager : MonoBehaviour
 
         transformedCustomers.Clear();
 
+        // Easter egg parejita
+        headDelivered = false;
+        missionCardAvailable = false;
+        characterMissionCompleted = false;
+
         // BOLSA ALEATORIA
         normalCustomerBag.Clear();
         specialCustomerBag.Clear();
@@ -261,6 +289,8 @@ public class GameManager : MonoBehaviour
         //propinas
         totalMoney = 0;
         currentTip = 0;
+
+        introDialogueIndexes.Clear();
     }
 
     // Metodos de desbloqueo de dias

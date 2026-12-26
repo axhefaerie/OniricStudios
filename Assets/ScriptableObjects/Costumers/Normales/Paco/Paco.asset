@@ -43,6 +43,7 @@ MonoBehaviour:
   assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
   enterLines:
   - Holi!
+  - "Hola otra vez! Hoy he so\xF1ado que nadaba en una piscina de miel..."
   correctLines:
   - "\xD1am! Me encanta la miel!"
   wrongLines:

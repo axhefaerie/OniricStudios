@@ -24,6 +24,14 @@ MonoBehaviour:
   description: Streamer con gustos raros
   favoriteRecipe: {fileID: 11400000, guid: 0b2be1419c7f13d4e93193c1e7943368, type: 2}
   isSpecial: 0
+  recipesThatAnger: []
+  angryRecipeLines: []
+  reactionIngredient: {fileID: 0}
+  reactionSprite: {fileID: 0}
+  reactionBlinkSprite: {fileID: 0}
+  reactionEatSprite: {fileID: 0}
+  reactionHappySprite: {fileID: 0}
+  reactionAngrySprite: {fileID: 0}
   probabilityNoTip: 0
   stealsAllMoney: 0
   spawnPosition: {x: -0.5, y: -0.2, z: 0}
@@ -32,6 +40,7 @@ MonoBehaviour:
   assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}
   enterLines:
   - Esto son...50 formas de pedir tu comida!
+  - "Pero no te lo tomes as\xED...t\xF3matelo... a sorbos!"
   correctLines:
   - Muy bien.
   wrongLines:

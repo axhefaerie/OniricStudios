@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
+  m_Name: Parejita
+  m_EditorClassIdentifier: 
+  customerName: Antonio y Santi
+  sprite: {fileID: 4693010858944454755, guid: 8110566ba6761c548975dd324e4634ac, type: 3}
+  blinkSprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
+  eatSprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
+  happySprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
+  angrySprite: {fileID: -5249483855372094381, guid: 99d289b9ab2891e4ab0080ee58539786, type: 3}
+  iconMobileSprite: {fileID: 0}
+  age: 
+  height: 
+  description: 
+  favoriteRecipe: {fileID: 11400000, guid: 09a74e59e8dca704fab996160b2deb49, type: 2}
+  isSpecial: 0
+  recipesThatAnger: []
+  angryRecipeLines: []
+  reactionIngredient: {fileID: 0}
+  reactionSprite: {fileID: 0}
+  reactionBlinkSprite: {fileID: 0}
+  reactionEatSprite: {fileID: 0}
+  reactionHappySprite: {fileID: 0}
+  reactionAngrySprite: {fileID: 0}
+  probabilityNoTip: 0
+  stealsAllMoney: 0
+  spawnPosition: {x: -0.8, y: -0.2, z: 0}
+  preferences:
+  - {fileID: 11400000, guid: e53aea8954c3d2d48897b73eea811924, type: 2}
+  assignedFlower: {fileID: 11400000, guid: bc275eeb24addb24891193c6253589c2, type: 2}
+  enterLines:
+  - ... ...
+  correctLines:
+  - Mwak!
+  wrongLines:
+  - Por que nos odias?
+  timeoutLines:
+  - Supongo que no apoyas lo nuestro...
+  wrongDeliveryLines:
+  - "Iremos a un sitio donde s\xED nos entiendan :("

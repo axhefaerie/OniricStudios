@@ -28,7 +28,7 @@ public class CustomerType : ScriptableObject
     [Header("Diálogos por receta que le enfada")]
     public List<string> angryRecipeLines;
 
-    [Header("Reacción a ingredientes")]
+    [Header("Reacción a ingredientes")] // Pa la cabeza
     public IngredientComponent reactionIngredient;
     public Sprite reactionSprite;
 
