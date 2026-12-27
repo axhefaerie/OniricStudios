@@ -80,6 +80,7 @@ public class CustomerSpawner : MonoBehaviour
     public float probabilityNoTip = 0.00f;
     public TipPopup tipPopup;
 
+    private bool missionDialogueActive = false;
 
     private void Start()
     {
@@ -410,6 +411,7 @@ public class CustomerSpawner : MonoBehaviour
         if (changingCustomer || currentCustomer == null)
             return;
 
+        missionDialogueActive = true;
         changingCustomer = true;
 
         GameManager.Instance.timerRunning = false;
@@ -763,6 +765,7 @@ public class CustomerSpawner : MonoBehaviour
         // Estado inicial forzado en el mismo frame
         sr.sprite = finalSprite;
         sr.color = new Color(0f, 0f, 0f, 0f);
+
         // El globo fuera desde el primer frame
         if (randomizer != null && randomizer.balloon != null) { randomizer.balloon.SetActive(false); }
         if (recipeText != null) { recipeText.gameObject.SetActive(false); }
@@ -850,6 +853,9 @@ public class CustomerSpawner : MonoBehaviour
             yield return new WaitForSeconds(introDialogueDuration);
             
             if (customer == null)
+                yield break;
+
+            if (missionDialogueActive || changingCustomer)
                 yield break;
 
             // Mostrar el pedido después del diálogo de presentación
@@ -946,6 +952,8 @@ public class CustomerSpawner : MonoBehaviour
         }
 
         //CheckEndGame();
+
+        missionDialogueActive = false;
 
         changingCustomer = false;
         SpawnCustomer();

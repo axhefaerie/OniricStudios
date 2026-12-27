@@ -17,7 +17,7 @@ MonoBehaviour:
   type: 3
   cooked: 0
   bookName: Rosa
-  sprite: {fileID: -7259850664748016817, guid: 812636378cec2df49bc274854ce77ffe, type: 3}
+  sprite: {fileID: 21300000, guid: d7840a3aaac737942852d7ac39cb52bd, type: 3}
   plateSprite: {fileID: 0}
   bookSprite: {fileID: -7259850664748016817, guid: 812636378cec2df49bc274854ce77ffe, type: 3}
   nameSprite: {fileID: 0}

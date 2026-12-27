@@ -1706,8 +1706,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Selecciona un dia
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 044b3f674eaa19044b33fa7921182d79, type: 2}
-  m_sharedMaterial: {fileID: -6579413096928942317, guid: 044b3f674eaa19044b33fa7921182d79, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9d0defef04624814398dfdc0b2744a2e, type: 2}
+  m_sharedMaterial: {fileID: 5597647160990548456, guid: 9d0defef04624814398dfdc0b2744a2e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

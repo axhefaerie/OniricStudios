@@ -23,6 +23,10 @@ public class MissionManager : MonoBehaviour
     [Header("DURACIÓN")]
     public float dialogueDuration = 2.5f;
 
+    [Header("PANEL TARJETA")]
+    public GameObject cardPanel;
+    public float cardPanelDuration = 3f;
+
     private CustomerSpawner spawner;
     private GameObject currentCard;
 
@@ -61,14 +65,14 @@ public class MissionManager : MonoBehaviour
     private IEnumerator SpawnCardAfterDelay(int dialogueCount)
     {
         float waitTime = dialogueCount * dialogueDuration
-        + spawner.exitHoldBefore
-        + spawner.exitFadeDuration
-        + spawner.exitSilhouetteFadeOut
-        + spawner.nextCustomerDelay;
+            + spawner.exitHoldBefore
+            + spawner.exitFadeDuration
+            + spawner.exitSilhouetteFadeOut
+            + spawner.nextCustomerDelay;
 
         yield return new WaitForSeconds(waitTime);
 
-        SpawnCard();
+        yield return StartCoroutine(ShowCardPanel());
     }
 
     public bool TryDeliverCard(ClientComponent client)
@@ -127,5 +131,21 @@ public class MissionManager : MonoBehaviour
             Debug.LogWarning("El prefab de la tarjeta necesita el componente DragCard.");
     }
 
+    private IEnumerator ShowCardPanel()
+    {
+        if (cardPanel != null)
+        {
+            Time.timeScale = 0f;
 
+            cardPanel.SetActive(true);
+
+            yield return new WaitForSecondsRealtime(cardPanelDuration);
+
+            cardPanel.SetActive(false);
+
+            Time.timeScale = 1f;
+        }
+
+        SpawnCard();
+    }
 }
