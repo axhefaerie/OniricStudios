@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2be2d19b981bc6409d3d3184be83f55, type: 3}
   m_Name: Parejita
   m_EditorClassIdentifier: 
-  customerName: Antonio y Santi
+  customerName: Santonio
   sprite: {fileID: 4693010858944454755, guid: 8110566ba6761c548975dd324e4634ac, type: 3}
   blinkSprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
   eatSprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
   happySprite: {fileID: 3096877055378025530, guid: d3b6a8be5ceeb45448afa127f1652dbf, type: 3}
   angrySprite: {fileID: -5249483855372094381, guid: 99d289b9ab2891e4ab0080ee58539786, type: 3}
-  iconMobileSprite: {fileID: 0}
+  iconMobileSprite: {fileID: -7341049697452701570, guid: 3882fce665e421b4da12caca89e486a2, type: 3}
   age: 
   height: 
   description: 
@@ -28,13 +28,18 @@ MonoBehaviour:
   angryRecipeLines: []
   reactionIngredient: {fileID: 0}
   reactionSprite: {fileID: 0}
+  recipeReactions: []
   reactionBlinkSprite: {fileID: 0}
   reactionEatSprite: {fileID: 0}
   reactionHappySprite: {fileID: 0}
   reactionAngrySprite: {fileID: 0}
   probabilityNoTip: 0
-  stealsAllMoney: 0
   spawnPosition: {x: -0.8, y: -0.2, z: 0}
+  givesFixedTip: 0
+  fixedTip: 1
+  stealsAllMoney: 0
+  minSteal: 5
+  maxSteal: 15
   preferences:
   - {fileID: 11400000, guid: e53aea8954c3d2d48897b73eea811924, type: 2}
   assignedFlower: {fileID: 11400000, guid: bc275eeb24addb24891193c6253589c2, type: 2}

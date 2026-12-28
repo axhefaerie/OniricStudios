@@ -103,6 +103,8 @@ public class GameManager : MonoBehaviour
     public List<IngredientComponent> unlockedIngredients = new List<IngredientComponent>();
     public List<RecipeComponent> unlockedRecipes = new List<RecipeComponent>();
 
+    public string dayDefeatSceneName = "DefeatScene";
+
     [Header("MODO INFINITO")]
     public bool infiniteModeUnlocked = false;
     public bool isInfiniteMode = false;
@@ -365,6 +367,13 @@ public class GameManager : MonoBehaviour
 
         DayUnlocks day = GetUnlocksForDay(currentDay);
         return day == null || dailyTips >= day.tipsRequired;
+    }
+
+    public string GetEndOfDayScene()
+    {
+        if (IsLastDay()) return DidPassDay() ? "VictoryDefeat" : dayDefeatSceneName;
+
+        return DidPassDay() ? dayResultsSceneName : dayDefeatSceneName;
     }
 
     public void RetryDay()

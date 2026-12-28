@@ -32,6 +32,9 @@ public class CustomerType : ScriptableObject
     public IngredientComponent reactionIngredient;
     public Sprite reactionSprite;
 
+    [Header("Reacción a recetas")]
+    public List<RecipeReaction> recipeReactions;
+
     [Header("Sprites después de la reacción")]
     public Sprite reactionBlinkSprite;
     public Sprite reactionEatSprite;
@@ -41,8 +44,13 @@ public class CustomerType : ScriptableObject
     [Header("Propinas")]
     [Range(0f, 1f)]
     public float probabilityNoTip = 0f;
-    public bool stealsAllMoney = false;//silard roba la propina
     public Vector3 spawnPosition;
+    public bool givesFixedTip = false;
+    public int fixedTip = 1;        // Propina de Silarid
+
+    public bool stealsAllMoney = false;//silard roba la propina
+    public int minSteal = 5;
+    public int maxSteal = 15;
 
     // PEDIDOS: junta lo que pide el cliente con la receta (así se puede seleccionar lo que dicen los especiales al pedir)
     [Header("Pedidos")]
@@ -61,5 +69,15 @@ public class CustomerType : ScriptableObject
     {
         if (lines == null || lines.Count == 0) return "";
         return lines[Random.Range(0, lines.Count)];
+    }
+
+    public RecipeReaction GetReactionFor(RecipeComponent recipe)
+    {
+        if (recipe == null || recipeReactions == null) return null;
+        foreach (RecipeReaction r in recipeReactions)
+        {
+            if (r != null && r.recipe == recipe) return r;
+        }           
+        return null;
     }
 }

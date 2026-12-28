@@ -19,7 +19,6 @@ public class DayResultsScreen : MonoBehaviour
 
     public string gameplaySceneName = "Game";
     private bool hasUnlocks;
-    private bool passedDay;
 
     private void Start()
     {
@@ -28,14 +27,12 @@ public class DayResultsScreen : MonoBehaviour
 
         GameManager gm = GameManager.Instance;
 
-        passedDay = gm.DidPassDay();
-
-        dayText.text = "DÍA " + gm.currentDay + (passedDay ? " COMPLETADO" : " FALLIDO");
+        dayText.text = "DÍA " + gm.currentDay + " COMPLETADO";
         clientsText.text = gm.clientsServedToday + "";
         tipsText.text = gm.dailyTips + " €";
         moneyText.text = gm.totalMoney + " €";
 
-        DayUnlocks nextDayUnlocks = passedDay ? gm.GetUnlocksForDay(gm.currentDay + 1) : null;
+        DayUnlocks nextDayUnlocks = gm.GetUnlocksForDay(gm.currentDay + 1);
         if (nextDayUnlocks != null)
         {
             FillIcons(ingredientsContainer, nextDayUnlocks.ingredientsToUnlock.ConvertAll(i => i.sprite));
@@ -65,17 +62,7 @@ public class DayResultsScreen : MonoBehaviour
 
     public void ContinueNextDay()
     {
-        GameManager gm = GameManager.Instance;
-
-        if (passedDay)
-        {
-            gm.AdvanceDay();
-        }
-        else
-        {
-            gm.ResetCurrentDay();
-        }
-
+        GameManager.Instance.AdvanceDay();
         SceneManager.LoadScene(gameplaySceneName);
     }
 

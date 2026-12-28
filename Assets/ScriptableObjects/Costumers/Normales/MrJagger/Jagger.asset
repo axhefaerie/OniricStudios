@@ -18,7 +18,7 @@ MonoBehaviour:
   eatSprite: {fileID: 8805444165812455586, guid: fcf3715abe244cd45a33d36e0f9cf38c, type: 3}
   happySprite: {fileID: 4431232309985767681, guid: b0e6943cae0f495428c160c6addab8a6, type: 3}
   angrySprite: {fileID: -9023900026762603215, guid: fda826c03106d2847998df49dd45ced3, type: 3}
-  iconMobileSprite: {fileID: -7426732486150545419, guid: 9c736eebd10bf604aad35e41d638035f, type: 3}
+  iconMobileSprite: {fileID: 8311922810289097291, guid: 7dba3effd3154fb48a5147384fad79e4, type: 3}
   age: 32
   height: 1.87m
   description: Streamer con gustos raros
@@ -28,13 +28,18 @@ MonoBehaviour:
   angryRecipeLines: []
   reactionIngredient: {fileID: 0}
   reactionSprite: {fileID: 0}
+  recipeReactions: []
   reactionBlinkSprite: {fileID: 0}
   reactionEatSprite: {fileID: 0}
   reactionHappySprite: {fileID: 0}
   reactionAngrySprite: {fileID: 0}
   probabilityNoTip: 0
-  stealsAllMoney: 0
   spawnPosition: {x: -0.5, y: -0.2, z: 0}
+  givesFixedTip: 0
+  fixedTip: 1
+  stealsAllMoney: 0
+  minSteal: 5
+  maxSteal: 15
   preferences:
   - {fileID: 11400000, guid: 7f7b2ad0f54ab3e48945551e9d62b52b, type: 2}
   assignedFlower: {fileID: 11400000, guid: 8d26a136a2bf33e44be754c98469b265, type: 2}

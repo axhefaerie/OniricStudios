@@ -6,6 +6,7 @@ public class ClientComponent : MonoBehaviour
     public RecipeRandomizer recipeRandomizer;
     public CustomerSpawner spawner;
     public GameObject specialSparks;
+    private RecipeReaction activeReaction;
 
     public bool WasAngeredByRecipe { get; private set; }
 
@@ -14,8 +15,7 @@ public class ClientComponent : MonoBehaviour
     private ClientBlink blink;
     private SpriteShake shake;
 
-    private CustomerType Type =>
-        recipeRandomizer != null ? recipeRandomizer.customerType : null;
+    private CustomerType Type => recipeRandomizer != null ? recipeRandomizer.customerType : null;
 
     public CustomerType CustomerType => Type;
 
@@ -41,6 +41,10 @@ public class ClientComponent : MonoBehaviour
     private Sprite GetEatSprite()
     {
         if (Type == null) return null;
+        if (activeReaction != null && activeReaction.eatSprite != null)
+        {
+            return activeReaction.eatSprite;
+        }           
         return IsTransformed && Type.reactionEatSprite != null
             ? Type.reactionEatSprite : Type.eatSprite;
     }
@@ -48,6 +52,10 @@ public class ClientComponent : MonoBehaviour
     private Sprite GetHappySprite()
     {
         if (Type == null) return null;
+        if (activeReaction != null && activeReaction.happySprite != null)
+        {
+            return activeReaction.happySprite;
+        } 
         return IsTransformed && Type.reactionHappySprite != null
             ? Type.reactionHappySprite : Type.happySprite;
     }
@@ -55,6 +63,10 @@ public class ClientComponent : MonoBehaviour
     private Sprite GetAngrySprite()
     {
         if (Type == null) return null;
+        if (activeReaction != null && activeReaction.angrySprite != null)
+        {
+            return activeReaction.angrySprite;
+        }
         return IsTransformed && Type.reactionAngrySprite != null
             ? Type.reactionAngrySprite : Type.angrySprite;
     }
@@ -175,6 +187,21 @@ public class ClientComponent : MonoBehaviour
         }
     }
 
+    public void ShowReaction(RecipeReaction reaction)
+    {
+        if (sr == null || Type == null) return;
+
+        activeReaction = reaction;
+
+        Sprite happy = GetHappySprite();
+        if (happy == null) return;
+
+        if (blink != null) blink.SetPaused(true);
+        sr.sprite = happy;
+
+        if (shake != null) shake.Shake();
+    }
+
     // Este método cambia al sprite feliz tras entregar el pedido correcto
     public void ShowHappy()
     {
@@ -212,7 +239,7 @@ public class ClientComponent : MonoBehaviour
     public void RestoreNormalSprite()
     {
         if (sr == null || Type == null) { return; }
-
+        activeReaction = null;
         UpdateBlinkSprites();
 
         //var type = recipeRandomizer != null ? recipeRandomizer.customerType : null;

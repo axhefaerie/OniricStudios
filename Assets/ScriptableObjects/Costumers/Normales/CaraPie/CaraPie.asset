@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 8110757523147962502, guid: b35394d0ae73bda4fb6978182034f1eb, type: 3}
   blinkSprite: {fileID: -7139407361142981149, guid: 24ce345c5a1820d45bd6141f4c53f5c3, type: 3}
   eatSprite: {fileID: -4505109326113108656, guid: 836927e91b89b2847b8dbea65903f3a0, type: 3}
-  happySprite: {fileID: 0}
+  happySprite: {fileID: 2787738852599543332, guid: fd3d1a2df78f98446aaa0564ea6a5a4b, type: 3}
   angrySprite: {fileID: 4684540118041686145, guid: 2b7bc06834679554ca2a3368831f0bda, type: 3}
   iconMobileSprite: {fileID: 1395338226281906750, guid: 532e06e628bd47a4d8d619a40b3c76ae, type: 3}
   age: 31
@@ -24,15 +24,30 @@ MonoBehaviour:
   description: pies pies pies pies pies pies
   favoriteRecipe: {fileID: 11400000, guid: a46ea1ff024ceeb4aa915a8986718ce7, type: 2}
   isSpecial: 0
+  recipesThatAnger: []
+  angryRecipeLines: []
+  reactionIngredient: {fileID: 0}
+  reactionSprite: {fileID: 0}
+  recipeReactions:
+  - recipe: {fileID: 11400000, guid: a46ea1ff024ceeb4aa915a8986718ce7, type: 2}
+    happySprite: {fileID: 3939429240917633147, guid: 577f08cabaf36cd4f8f45773667040a1, type: 3}
+    eatSprite: {fileID: 0}
+    blinkSprite: {fileID: 0}
+    angrySprite: {fileID: 0}
+    line: 
+  reactionBlinkSprite: {fileID: 0}
+  reactionEatSprite: {fileID: 0}
+  reactionHappySprite: {fileID: 0}
+  reactionAngrySprite: {fileID: 0}
   probabilityNoTip: 0
   stealsAllMoney: 0
   spawnPosition: {x: -1, y: 0.1, z: 0}
   preferences:
   - {fileID: 11400000, guid: 3baf5c856f417c64088ebefa991ace82, type: 2}
-  - {fileID: 11400000, guid: 6385981166f03714584355ab65e8c079, type: 2}
-  - {fileID: 11400000, guid: 7b0daaecb3288ef48b669a43ab7e8608, type: 2}
   - {fileID: 11400000, guid: 2b532a01404848a44bc7759af810ff09, type: 2}
+  - {fileID: 11400000, guid: 7b0daaecb3288ef48b669a43ab7e8608, type: 2}
   - {fileID: 11400000, guid: 40653adb0ccb1c141a6e5abc61c4e4e4, type: 2}
+  - {fileID: 11400000, guid: 6385981166f03714584355ab65e8c079, type: 2}
   assignedFlower: {fileID: 11400000, guid: 159d743d2a361cb419256297df369ac6, type: 2}
   enterLines:
   - 'Snifff '

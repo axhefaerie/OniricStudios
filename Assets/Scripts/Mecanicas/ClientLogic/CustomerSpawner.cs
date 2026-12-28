@@ -357,14 +357,7 @@ public class CustomerSpawner : MonoBehaviour
         // Si mientras se va un cliente y entra otro se termina el día, se pasa igalmente al siguiente (no se queda colgado por si acaso)
         if (GameManager.Instance.dayCompleted && !changingCustomer && currentCustomer == null)
         {
-            GameManager.Instance.timerRunning = false;
-            GameManager.Instance.dayTimerRunning = false;
-
-            if (GameManager.Instance.IsLastDay())
-                EndGame();
-            else
-                SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
-
+            GoToEndOfDayScene();
             return;
         }
     }
@@ -496,7 +489,10 @@ public class CustomerSpawner : MonoBehaviour
         var randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
         GameManager.Instance.UnlockCustomer(randomizer.customerType.customerName);
 
-        StartCoroutine(ChangeCustomerAfterDelay(randomizer));
+        RecipeComponent delivered = GameManager.Instance.bakedRecipe; // o el que uses para saber qué se entregó
+        RecipeReaction reaction = randomizer.customerType.GetReactionFor(delivered);
+
+        StartCoroutine(ChangeCustomerAfterDelay(randomizer, reaction));
     }
 
     // Se llama cuando se entrega mal un pedido (si se llama 3 veces con elmismo cliente, se va)
@@ -581,12 +577,15 @@ public class CustomerSpawner : MonoBehaviour
 
         if (type.stealsAllMoney)
         {
-            Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + " pabo");
-
-            tipPopup.MostrarPropinaPerdida(GameManager.Instance.dailyTips);
-
-            GameManager.Instance.dailyTips = 0; // Te quita las propinas que llevabas
-            GameManager.Instance.currentTip = 0; // No te da propina obv
+            int stolen = Mathf.Min(Random.Range(type.minSteal, type.maxSteal + 1), GameManager.Instance.dailyTips);
+            if (stolen > 0)
+            {
+                Debug.Log(type.customerName + " te ha robado toda la propina! " + GameManager.Instance.totalMoney + " pabo");
+                tipPopup.MostrarPropinaPerdida(stolen);
+                GameManager.Instance.dailyTips -= stolen; // Te quita las propinas que llevabas
+                GameManager.Instance.totalMoney -= stolen; ; // No te da propina obv
+            }
+            GameManager.Instance.currentTip = 0;    // Si la propina ya era 0 o menor que el numero de robo de propina, se queda en 0 para no ser negativo
         }
 
 
@@ -649,11 +648,17 @@ public class CustomerSpawner : MonoBehaviour
         int wrong = GameManager.Instance.wrongDeliveries;
         int tip;
 
-        if (wrong == 0) tip = Random.Range(7, 11);
-        else if (wrong == 1) tip = Random.Range(4, 8);
-        else if (wrong == 2) tip = Random.Range(1, 5);
-        else tip = 0;
-
+        if (type.givesFixedTip) {
+            tip = type.fixedTip;
+        }
+        else
+        {
+            if (wrong == 0) tip = Random.Range(7, 11);
+            else if (wrong == 1) tip = Random.Range(4, 8);
+            else if (wrong == 2) tip = Random.Range(1, 5);
+            else tip = 0;
+        }
+        
         // Mostrar el texto de la propina
         if (tip > 0 && tipPopup != null)
         {
@@ -667,6 +672,22 @@ public class CustomerSpawner : MonoBehaviour
         Debug.Log("CLIENTE: " + type.customerName);
         Debug.Log("PROPINA: " + tip + " €");
         Debug.Log("DINERO TOTAL: " + GameManager.Instance.totalMoney + " €");
+    }
+
+    // Comprueba elfinal del dia
+    private void GoToEndOfDayScene()
+    {
+        GameManager gm = GameManager.Instance;
+        gm.timerRunning = false;
+        gm.dayTimerRunning = false;
+
+        if (gm.IsLastDay() && gm.DidPassDay())
+        {
+            EndGame();   // tu EndGame actual, que ya decide victoria/derrota final
+            return;
+        }
+
+        SceneManager.LoadScene(gm.GetEndOfDayScene());
     }
 
     // Este metodo termina el juego y cambia la escena para mostrar los resultados
@@ -715,7 +736,7 @@ public class CustomerSpawner : MonoBehaviour
     }
 
     // Al cambiar de cliente se espera un poco
-    private IEnumerator ChangeCustomerAfterDelay(RecipeRandomizer randomizer)
+    private IEnumerator ChangeCustomerAfterDelay(RecipeRandomizer randomizer, RecipeReaction reaction)
     {
         GameObject customer = currentCustomer;
         var clientComp = currentCustomer.GetComponent<ClientComponent>();
@@ -729,7 +750,16 @@ public class CustomerSpawner : MonoBehaviour
         yield return new WaitForSeconds(eatingDuration);
 
         // Se pone de nuevo el sprite normal
-        if (clientComp != null) { clientComp.ShowHappy(); }
+        if (clientComp != null) 
+        { 
+            if (reaction != null && reaction.happySprite != null)
+            {
+                clientComp.ShowReaction(reaction);
+            }
+            else { 
+                clientComp.ShowHappy(); 
+            }
+        }
 
         // Mostrarlo otra vez con el diálogo de acierto
         if (randomizer != null)
@@ -939,15 +969,7 @@ public class CustomerSpawner : MonoBehaviour
 
         if (GameManager.Instance.dayCompleted) // Si ha terminado el tiempo del dia
         {
-            GameManager.Instance.timerRunning = false;
-            GameManager.Instance.dayTimerRunning = false;
-
-            if (GameManager.Instance.IsLastDay()) // Si es el ultimo dia -> pantalla victoria o derrota
-                EndGame();
-
-            else
-                SceneManager.LoadScene(GameManager.Instance.dayResultsSceneName);
-
+            GoToEndOfDayScene();
             yield break;
         }
 
