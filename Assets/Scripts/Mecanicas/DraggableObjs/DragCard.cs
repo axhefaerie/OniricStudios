@@ -5,6 +5,9 @@ public class DragCard : Draggable
     [HideInInspector]
     public MissionManager missionManager;
 
+    [HideInInspector]
+    public CardExchangeMissionManager exchangeMissionManager;
+
     protected override void OnDrop()
     {
         Vector3 position = GetMouseWorldPosAtZ(-0.1f);
@@ -14,11 +17,14 @@ public class DragCard : Draggable
         {
             ClientComponent client = hit.GetComponentInParent<ClientComponent>();
 
-            if (client != null && missionManager != null &&
-                missionManager.TryDeliverCard(client))
-            {
+            if (client == null)
+                continue;
+
+            if (missionManager != null && missionManager.TryDeliverCard(client))
                 return;
-            }
+
+            if (exchangeMissionManager != null && exchangeMissionManager.TryDeliverCard(client))
+                return;
         }
 
         ReturnToOrigin();

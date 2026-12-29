@@ -4014,6 +4014,39 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &646730950
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 646730951}
+  m_Layer: 0
+  m_Name: MissionElements
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &646730951
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 646730950}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -5.9960003, y: -0.44899988, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1401222975}
+  - {fileID: 1100868813}
+  m_Father: {fileID: 1346210860}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &695210651
 GameObject:
   m_ObjectHideFlags: 0
@@ -5314,7 +5347,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b4fcb054644b0474582ed8f54333f4fd, type: 2}
   - {fileID: 11400000, guid: 1953daf1d665ebf40b7d148e93826d41, type: 2}
   - {fileID: 11400000, guid: b04a6498ad395b144b095f05c9496b95, type: 2}
-  missionManager: {fileID: 0}
+  missionManager: {fileID: 1891610308}
+  cardExchangeMissionManager: {fileID: 1473290570}
   minNormals: 1
   maxNormals: 3
   timerBar: {fileID: 1145942397}
@@ -7177,6 +7211,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sfxSound: magicSauceSound
   playOnClick: 0
+--- !u!1 &1100868812
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1100868813}
+  m_Layer: 0
+  m_Name: CardPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1100868813
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1100868812}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 5.98, y: -0.28, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 646730951}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1105086558
 GameObject:
   m_ObjectHideFlags: 0
@@ -7385,8 +7450,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d2be551496556ae489a6288146a72c7e, type: 2}
-  m_sharedMaterial: {fileID: -9070263305472212645, guid: d2be551496556ae489a6288146a72c7e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: bb4487a9bdee1c647bde8ff36f369e02, type: 2}
+  m_sharedMaterial: {fileID: -9070263305472212645, guid: bb4487a9bdee1c647bde8ff36f369e02, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9016,6 +9081,7 @@ Transform:
   - {fileID: 1680314696}
   - {fileID: 1105086561}
   - {fileID: 837124200}
+  - {fileID: 646730951}
   - {fileID: 1049704544}
   - {fileID: 1624010994}
   - {fileID: 5725529}
@@ -9707,11 +9773,11 @@ Transform:
   m_GameObject: {fileID: 1401222974}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.19, y: -1.64, z: 0}
+  m_LocalPosition: {x: 4.97, y: -0.6656561, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 646730951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1409410612
 MonoBehaviour:
@@ -10218,6 +10284,77 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1473290569
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1473290571}
+  - component: {fileID: 1473290570}
+  m_Layer: 0
+  m_Name: CardMission
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1473290570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473290569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7af78c4026322f41a216f0f6919d4ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  firstCustomer: {fileID: 11400000, guid: b04a6498ad395b144b095f05c9496b95, type: 2}
+  secondCustomer: {fileID: 11400000, guid: ac37c8665542ed047bb006958c72297d, type: 2}
+  cardAPrefab: {fileID: 1274672146051654438, guid: 7a3c0535a46053241adc25fb540054f4, type: 3}
+  cardAPosition: {fileID: 1100868813}
+  cardBPrefab: {fileID: 7427265830530165277, guid: b3318da98823a23468e58fd22e562981, type: 3}
+  cardBPosition: {fileID: 1100868813}
+  firstCustomerDialogues:
+  - "Oye... Estoy coleccionando unas cartas...y estoy buscando una en espec\xEDfico..."
+  - "Me ayudar\xEDas a encontrarla? Es de un poni llamado Kamil"
+  - Te doy esta carta para que la intercambies si encuentras la que quiero...
+  - Gracias guapa!
+  secondCustomerDialogues:
+  - Por cierto... Tengo una carta que creo que tiene el mismo valor que una que estoy
+    buscando...
+  - "No tendr\xE1s una carta de un poni con pelo morado por casualidad...?"
+  secondCustomerThanks:
+  - Que dices?! Que fuerte!
+  - "Te la intercambio por esta! Much\xEDsimas gracias!"
+  - "...y perd\xF3n por las molestias..."
+  firstCustomerThanks:
+  - Woaaaaahhh!! TE AMO!
+  - "Much\xEDsimas gracias!!"
+  - Venga esta vez si que te voy a pagar un extra...
+  rewardForFirstExchange: 50
+  rewardForCompletingMission: 100
+  dialogueDuration: 2.5
+  missionDay: 2
+--- !u!4 &1473290571
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473290569}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1112.5988, y: 643.4223, z: 4.203762}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1488617460
 GameObject:
   m_ObjectHideFlags: 0
@@ -14526,7 +14663,6 @@ SceneRoots:
   - {fileID: 7786513058620463653}
   - {fileID: 740614054}
   - {fileID: 1591886556}
-  - {fileID: 1401222975}
   - {fileID: 1346210860}
   - {fileID: 1834585200}
   - {fileID: 1111622249}
@@ -14538,3 +14674,4 @@ SceneRoots:
   - {fileID: 1218065456}
   - {fileID: 1891610309}
   - {fileID: 77473442}
+  - {fileID: 1473290571}

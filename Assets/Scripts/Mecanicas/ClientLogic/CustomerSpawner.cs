@@ -16,11 +16,9 @@ public class CustomerSpawner : MonoBehaviour
     public List<CustomerType> normalCustomers;     // los normales disponibles
     public List<CustomerType> specialCustomers;    // los especiales disponibles
 
-    [Header("EASTER EGG PAREJITA")]
+    [Header("MISIONES")]
     public MissionManager missionManager;
-    //public CustomerType firstMissionCustomer; // Santi
-    //public CustomerType secondMissionCustomer; // Antonio
-    //public CustomerType joinedMissionCustomer; // Parejita
+    public CardExchangeMissionManager cardExchangeMissionManager;
 
     [Header("CONFIGURACION CLIENTES")]
     // Clientes normales min y max para cliente especial
@@ -448,6 +446,85 @@ public class CustomerSpawner : MonoBehaviour
 
         SpriteRenderer sr = customer.GetComponent<SpriteRenderer>();
         yield return StartCoroutine(DespawnAnimation(customer, sr));
+    }
+
+    public bool OnExchangeDialogueSequence(List<string> dialogues, float duration, bool continueOrderAfter)
+    {
+        if (changingCustomer || currentCustomer == null)
+            return false;
+
+        missionDialogueActive = true;
+        changingCustomer = true;
+
+        GameManager.Instance.timerRunning = false;
+
+        GameObject customer = currentCustomer;
+        RecipeRandomizer randomizer = customer.GetComponent<RecipeRandomizer>();
+
+        if (randomizer != null)
+        {
+            randomizer.CancelRestore();
+
+            if (randomizer.balloon != null)
+                randomizer.balloon.SetActive(true);
+        }
+
+        StartCoroutine(ShowExchangeDialogues(customer, randomizer, dialogues, duration, continueOrderAfter));
+
+        return true;
+    }
+
+    private IEnumerator ShowExchangeDialogues(GameObject customer,RecipeRandomizer randomizer,List<string> dialogues,float duration,bool continueOrderAfter)
+    {
+        foreach (string dialogue in dialogues)
+        {
+            if (customer == null)
+                yield break;
+
+            if (randomizer != null && randomizer.recipeText != null)
+                randomizer.recipeText.text = dialogue;
+
+            if (recipeText != null)
+            {
+                recipeText.gameObject.SetActive(true);
+                recipeText.text = dialogue;
+            }
+
+            yield return new WaitForSeconds(duration);
+        }
+
+        if (continueOrderAfter)
+            ContinueAfterExchange();
+    }
+
+    public void ContinueAfterExchange()
+    {
+        if (currentCustomer == null)
+            return;
+
+        missionDialogueActive = false;
+        changingCustomer = false;
+
+        GameManager.Instance.hasCustomer = true;
+        GameManager.Instance.timerRunning = true;
+
+        RecipeRandomizer randomizer = currentCustomer.GetComponent<RecipeRandomizer>();
+
+        if (randomizer != null)
+        {
+            randomizer.DisplayOrder();
+
+            if (randomizer.balloon != null)
+                randomizer.balloon.SetActive(true);
+        }
+
+        if (recipeText != null)
+        {
+            recipeText.gameObject.SetActive(true);
+
+            if (randomizer != null)
+                recipeText.text = randomizer.orderText;
+        }
     }
 
     // Se llama cuando el cliente recibe su pedido
@@ -881,30 +958,37 @@ public class CustomerSpawner : MonoBehaviour
             }
 
             yield return new WaitForSeconds(introDialogueDuration);
-            
+        }
             if (customer == null)
                 yield break;
 
             if (missionDialogueActive || changingCustomer)
                 yield break;
 
-            // Mostrar el pedido después del diálogo de presentación
-            if (randomizer != null)
-            {
-                randomizer.DisplayOrder();
+        // Comprobar si comienza la misión de intercambio
+        if (cardExchangeMissionManager != null && randomizer != null)
+        {
+            if (cardExchangeMissionManager.OnCustomerSpawned(randomizer.customerType))
+                yield break;
+        }
 
-                if (randomizer.balloon != null)
-                    randomizer.balloon.SetActive(true);
-            }
+        // Si no comienza ninguna misión, mostrar el pedido normal
+        if (randomizer != null)
+        {
+            randomizer.DisplayOrder();
 
-            if (recipeText != null)
+            if (randomizer.balloon != null)
+                randomizer.balloon.SetActive(true);
+        }
+
+        if (recipeText != null)
             {
                 recipeText.gameObject.SetActive(true);
 
                 if (randomizer != null)
                     recipeText.text = randomizer.orderText;
             }
-        }
+        
     }
 
     // Método que ejecuta la animación de salida de los personajes

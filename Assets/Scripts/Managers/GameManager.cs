@@ -293,6 +293,8 @@ public class GameManager : MonoBehaviour
         currentTip = 0;
 
         introDialogueIndexes.Clear();
+
+        CardExchangeMissionManager.ResetProgress();
     }
 
     // Metodos de desbloqueo de dias
